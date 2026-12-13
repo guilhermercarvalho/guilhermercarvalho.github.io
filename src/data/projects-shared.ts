@@ -1,33 +1,35 @@
 import featured from './featured.json';
 
-export interface RepoInfo {
-  title: string;
-  blogPost: string | null;
+export interface FeaturedInfo {
   imageUrl: string;
+  stack: string[];
+  demo: string | null;
 }
 
-interface RepoInfoFallback {
-  title: string;
-  blogPost: null;
-  imageUrl: string;
-}
+const FALLBACK_IMAGE = '/covers/trackland.svg';
 
-const PLACEHOLDER_IMAGE = 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=600';
-
-// Order matters: the first four entries are the cards rendered on the site.
-// `featured.json` is also read by `scripts/generate-github-data.mjs`, which
-// produces `public/api/projects.json` at build time.
-export const projectShared: Record<string, RepoInfo> = Object.fromEntries(
+const byRepo = new Map(
   featured.map((item) => [
     item.repo,
-    { title: item.title, blogPost: item.blogPost, imageUrl: item.imageUrl } satisfies RepoInfo,
+    {
+      imageUrl: item.imageUrl,
+      stack: item.stack,
+      demo: item.demo,
+    } satisfies FeaturedInfo,
   ])
 );
 
-export const getProjectInfo = (repoName: string): RepoInfo | RepoInfoFallback => {
-  return projectShared[repoName] ?? {
-    title: repoName.replace(/-/g, ' '),
-    blogPost: null,
-    imageUrl: PLACEHOLDER_IMAGE,
-  };
+/**
+ * Presentation metadata for a featured repository, defined in `featured.json`.
+ * The file is also read by `scripts/generate-github-data.mjs`, which writes
+ * `public/api/projects.json` at build time.
+ */
+export const getFeaturedInfo = (repoName: string): FeaturedInfo => {
+  return (
+    byRepo.get(repoName) ?? {
+      imageUrl: FALLBACK_IMAGE,
+      stack: [],
+      demo: null,
+    }
+  );
 };

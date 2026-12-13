@@ -63,8 +63,8 @@ export function Contributions() {
 
               <div className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-neutral-500 dark:text-neutral-400">
                 {item.language && <span>{item.language}</span>}
-                <span className="text-emerald-600 dark:text-emerald-400">+{item.additions}</span>
-                <span className="text-rose-600 dark:text-rose-400">−{item.deletions}</span>
+                <span className="text-emerald-700 dark:text-emerald-400">+{item.additions}</span>
+                <span className="text-rose-700 dark:text-rose-400">−{item.deletions}</span>
                 <span>{dateFormat.format(new Date(item.mergedAt))}</span>
                 <span className="ml-auto inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">
                   {t('contributions.viewPr')}

@@ -1,43 +1,47 @@
 export default {
   translation: {
+    site: {
+      title: 'Guilherme Carvalho · Backend Engineer',
+      description:
+        'Portfolio of Guilherme Carvalho, backend engineer specialized in distributed systems: TypeScript/NestJS, PostgreSQL, RabbitMQ and observability.',
+    },
     navigation: {
-      work: 'Work',
+      work: 'Projects',
       contributions: 'Open Source',
       about: 'About',
       contact: 'Contact',
     },
     hero: {
-      line1: 'Crafting digital',
-      line2: 'experiences',
-      line3: 'with code.',
-      role: 'Backend Engineer',
-      cta1: 'View work',
+      line1: 'Backend engineer',
+      line2: 'for distributed',
+      line3: 'systems.',
+      pitch:
+        'Services that stay correct when a message is duplicated, the broker goes down or a reservation expires.',
+      availability: 'Open to remote roles · UTC-3',
+      cta1: 'View projects',
       cta2: 'Contact',
       location: 'Based in',
       remote: 'Remote worldwide',
       stack: 'Core stack',
       connect: 'Connect',
-      available: 'Open for collaborations',
+      available: 'Open for conversations',
     },
     work: {
-      title: 'Selected Work',
-      view: 'View Project',
+      title: 'Selected projects',
+      viewCode: 'Code',
+      viewDemo: 'Demo',
       loadError: 'Failed to load projects. Please try again later.',
-      proj1: {
-        title: 'Track Land',
-        desc: 'Order and stock microservices integrated through events, with transactional outbox and idempotency.',
-      },
-      proj2: {
-        title: 'Personal Portfolio',
-        desc: 'Bilingual site built with React, Vite and Tailwind, light/dark themes and automated deploys via GitHub Actions.',
-      },
-      proj3: {
-        title: 'Producer-Consumer',
-        desc: 'Interactive concurrency simulation around a bounded buffer.',
-      },
-      proj4: {
-        title: 'RESTful Student API',
-        desc: 'REST API with Swagger documentation for student management.',
+      cards: {
+        trackland: {
+          title: 'Track Land',
+          description:
+            'Two microservices with their own databases, integrated through events, with transactional outbox, idempotency and DLQ.',
+        },
+        simulator: {
+          title: 'Producer–Consumer',
+          description:
+            'Interactive concurrency simulator: queueing, blocking and backpressure visible in real time.',
+        },
       },
     },
     contributions: {
@@ -54,6 +58,7 @@ export default {
       invite: 'Have a project in mind or want to chat? Pick whichever channel you prefer.',
       whatsappMessage: 'Hi Guilherme! I saw your portfolio and would like to chat.',
       whatsappCta: 'Start a chat',
+      cvCta: 'Download CV (PDF)',
     },
     footer: {
       rights: 'All rights reserved.',

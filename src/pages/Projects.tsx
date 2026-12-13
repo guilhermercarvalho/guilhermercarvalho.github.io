@@ -1,10 +1,13 @@
 import { useEffect, useState } from 'react';
-import { ExternalLink } from 'lucide-react';
+import { ArrowUpRight, ExternalLink } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { fetchProjects, type ProjectSummary } from '../data/github-api';
-import { getProjectInfo } from '../data/projects-shared';
+import { getFeaturedInfo } from '../data/projects-shared';
 
-const MAX_PROJECTS = 4;
+const CARD_KEYS: Record<string, string> = {
+  'technical-test_track-land': 'trackland',
+  'producer-consumer-hid': 'simulator',
+};
 
 export function Projects() {
   const { t } = useTranslation();
@@ -18,7 +21,7 @@ export function Projects() {
       try {
         const repos = await fetchProjects();
         if (!cancelled) {
-          setProjects(repos.slice(0, MAX_PROJECTS));
+          setProjects(repos);
           setError(null);
         }
       } catch (err) {
@@ -32,7 +35,9 @@ export function Projects() {
       }
     }
     load();
-    return () => { cancelled = true; };
+    return () => {
+      cancelled = true;
+    };
   }, [t]);
 
   if (loading) {
@@ -59,46 +64,50 @@ export function Projects() {
         </h2>
         <div className="grid gap-8 md:grid-cols-2">
           {projects.map((project) => {
-            const info = getProjectInfo(project.name);
-            const tags = Object.entries(project.programmingLanguages || {})
-              .filter(([language]) => !['Dockerfile', 'Makefile'].includes(language))
-              .sort(([, a], [, b]) => b - a)
-              .slice(0, 3)
-              .map(([language]) => language);
+            const key = CARD_KEYS[project.name];
+            const info = getFeaturedInfo(project.name);
+            const title = key
+              ? t(`work.cards.${key}.title`)
+              : project.name.replace(/-/g, ' ');
+            const description = key
+              ? t(`work.cards.${key}.description`)
+              : (project.description ?? '');
 
             return (
-              <div
+              <article
                 key={project.name}
-                className="rounded-3xl bg-white dark:bg-neutral-900 shadow-sm hover:shadow-md transition-shadow overflow-hidden border border-neutral-200/50 dark:border-neutral-700/50"
+                className="flex flex-col rounded-3xl bg-white dark:bg-neutral-900 shadow-sm hover:shadow-md transition-shadow overflow-hidden border border-neutral-200/50 dark:border-neutral-700/50"
               >
                 <img
                   src={info.imageUrl}
-                  alt={info.title}
-                  width={600}
-                  height={400}
+                  alt={`${title} — ${description}`}
+                  width={1200}
+                  height={800}
                   loading="lazy"
-                  className="w-full h-48 object-cover"
+                  className="w-full aspect-[3/2] object-cover"
                 />
-                <div className="p-6">
+                <div className="p-6 flex flex-col flex-1">
                   <h3 className="text-xl font-semibold text-neutral-900 dark:text-white">
-                    {info.title}
+                    {title}
                   </h3>
                   <p className="mt-2 text-neutral-600 dark:text-neutral-400">
-                    {project.description || t(`work.${getProjectKey(project.name)}.desc`)}
+                    {description}
                   </p>
-                  {tags.length > 0 && (
+
+                  {info.stack.length > 0 && (
                     <div className="flex flex-wrap gap-2 mt-4">
-                      {tags.map((tag) => (
+                      {info.stack.map((tech) => (
                         <span
-                          key={tag}
+                          key={tech}
                           className="rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 px-3 py-1 text-xs font-medium"
                         >
-                          {tag}
+                          {tech}
                         </span>
                       ))}
                     </div>
                   )}
-                  <div className="mt-6">
+
+                  <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2">
                     <a
                       href={project.html_url}
                       target="_blank"
@@ -106,25 +115,26 @@ export function Projects() {
                       className="inline-flex items-center gap-2 text-blue-600 dark:text-blue-400 hover:underline font-medium"
                     >
                       <ExternalLink size={16} />
-                      {t('work.view')}
+                      {t('work.viewCode')}
                     </a>
+                    {info.demo && (
+                      <a
+                        href={info.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 text-blue-600 dark:text-blue-400 hover:underline font-medium"
+                      >
+                        <ArrowUpRight size={16} />
+                        {t('work.viewDemo')}
+                      </a>
+                    )}
                   </div>
                 </div>
-              </div>
+              </article>
             );
           })}
         </div>
       </div>
     </section>
   );
-}
-
-function getProjectKey(name: string): string {
-  const map: Record<string, string> = {
-    'technical-test_track-land': 'proj1',
-    'guilhermercarvalho.github.io': 'proj2',
-    'producer-consumer-hid': 'proj3',
-    'ufms-tdsoft-restful-students': 'proj4',
-  };
-  return map[name] || 'proj1';
 }

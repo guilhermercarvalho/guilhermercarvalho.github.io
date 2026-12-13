@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T03:15:12.740Z",
+  "generatedAt": "2026-12-13T03:36:20.172Z",
   "source": "github-repos",
-  "count": 4,
+  "count": 2,
   "items": [
     {
       "name": "technical-test_track-land",
@@ -28,19 +28,6 @@
       }
     },
     {
-      "name": "guilhermercarvalho.github.io",
-      "description": "My Portfolio",
-      "html_url": "https://github.com/guilhermercarvalho/guilhermercarvalho.github.io",
-      "stargazers_count": 0,
-      "topics": [],
-      "programmingLanguages": {
-        "TypeScript": 38227,
-        "HTML": 6649,
-        "JavaScript": 966,
-        "CSS": 59
-      }
-    },
-    {
       "name": "producer-consumer-hid",
       "description": "Dispositivo de interface para interação prática com os processos produtores e consumidores",
       "html_url": "https://github.com/guilhermercarvalho/producer-consumer-hid",
@@ -53,21 +40,6 @@
         "JavaScript": 990,
         "HTML": 408,
         "CSS": 59
-      }
-    },
-    {
-      "name": "ufms-tdsoft-restful-students",
-      "description": "RESTful API to fetch student data",
-      "html_url": "https://github.com/guilhermercarvalho/ufms-tdsoft-restful-students",
-      "stargazers_count": 1,
-      "topics": [
-        "portfolio"
-      ],
-      "programmingLanguages": {
-        "TypeScript": 412378,
-        "Dockerfile": 1395,
-        "JavaScript": 461,
-        "Shell": 442
       }
     }
   ]

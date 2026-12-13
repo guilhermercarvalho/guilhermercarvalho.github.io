@@ -1,10 +1,13 @@
 import { useTranslation } from 'react-i18next';
-import { ArrowUpRight, Github, Linkedin, Mail, MapPin, MessageCircle } from 'lucide-react';
+import { ArrowUpRight, Download, Github, Linkedin, Mail, MapPin, MessageCircle } from 'lucide-react';
 import { person } from '../data/person';
 
 export function Contact() {
   const { t, i18n } = useTranslation();
   const whatsappHref = `https://wa.me/${person.whatsapp}?text=${encodeURIComponent(t('contact.whatsappMessage'))}`;
+  const cvHref = i18n.language.startsWith('pt')
+    ? '/cv/guilherme-carvalho-cv-pt.pdf'
+    : '/cv/guilherme-carvalho-cv-en.pdf';
 
   return (
     <section id="contact" className="py-20 bg-neutral-50 dark:bg-neutral-950">
@@ -49,6 +52,19 @@ export function Contact() {
             </span>
           </a>
         </div>
+
+        <a
+          href={cvHref}
+          className="mt-4 flex items-center justify-between gap-4 rounded-3xl border border-neutral-200/70 dark:border-neutral-700/70 bg-white dark:bg-neutral-900 px-6 py-4 text-left hover:border-blue-500/60 dark:hover:border-blue-400/60 hover:shadow-md transition-all"
+        >
+          <span>
+            <span className="block text-sm text-neutral-500 dark:text-neutral-400">CV</span>
+            <span className="mt-1 block font-medium text-neutral-900 dark:text-white">
+              {t('contact.cvCta')}
+            </span>
+          </span>
+          <Download size={20} className="shrink-0 text-blue-600 dark:text-blue-400" />
+        </a>
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-neutral-600 dark:text-neutral-400">
           <a

@@ -10,11 +10,15 @@ import { Footer } from './pages/Footer';
 import { initGA, trackPageView } from './lib/analytics';
 
 function App() {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   useEffect(() => {
     document.documentElement.lang = i18n.language;
-  }, [i18n.language]);
+    document.title = t('site.title');
+    document
+      .querySelector('meta[name="description"]')
+      ?.setAttribute('content', t('site.description'));
+  }, [i18n.language, t]);
 
   useEffect(() => {
     initGA();
