@@ -1,43 +1,47 @@
 export default {
   translation: {
+    site: {
+      title: 'Guilherme Carvalho · Engenheiro Backend',
+      description:
+        'Portfólio de Guilherme Carvalho, engenheiro backend especializado em sistemas distribuídos: TypeScript/NestJS, PostgreSQL, RabbitMQ e observabilidade.',
+    },
     navigation: {
-      work: 'Trabalho',
+      work: 'Projetos',
       contributions: 'Open Source',
       about: 'Sobre',
       contact: 'Contato',
     },
     hero: {
-      line1: 'Construindo',
-      line2: 'experiências',
-      line3: 'digitais.',
-      role: 'Engenheiro Backend',
+      line1: 'Engenheiro backend',
+      line2: 'em sistemas',
+      line3: 'distribuídos.',
+      pitch:
+        'Serviços que continuam corretos quando a mensagem duplica, o broker cai ou a reserva expira.',
+      availability: 'Aberto a vagas remotas · UTC-3',
       cta1: 'Ver projetos',
       cta2: 'Contato',
       location: 'Localização',
       remote: 'Atuação remota',
       stack: 'Stack principal',
       connect: 'Conecte-se',
-      available: 'Disponível para colaborações',
+      available: 'Disponível para conversas',
     },
     work: {
-      title: 'Projetos Selecionados',
-      view: 'Ver Projeto',
+      title: 'Projetos selecionados',
+      viewCode: 'Código',
+      viewDemo: 'Demo',
       loadError: 'Falha ao carregar projetos. Tente novamente mais tarde.',
-      proj1: {
-        title: 'Track Land',
-        desc: 'Microsserviços de ordens de serviço e estoque integrados por eventos, com outbox transacional e idempotência.',
-      },
-      proj2: {
-        title: 'Portfólio Pessoal',
-        desc: 'Site bilíngue com React, Vite e Tailwind, tema claro/escuro e deploy automático via GitHub Actions.',
-      },
-      proj3: {
-        title: 'Produtor-Consumidor',
-        desc: 'Simulação interativa de concorrência em torno de um buffer limitado.',
-      },
-      proj4: {
-        title: 'RESTful API de Estudantes',
-        desc: 'API REST documentada com Swagger para gerenciamento de estudantes.',
+      cards: {
+        trackland: {
+          title: 'Track Land',
+          description:
+            'Dois microsserviços com banco próprio, integrados por eventos, com outbox transacional, idempotência e DLQ.',
+        },
+        simulator: {
+          title: 'Produtor–Consumidor',
+          description:
+            'Simulador interativo de concorrência: fila, bloqueio e backpressure visíveis em tempo real.',
+        },
       },
     },
     contributions: {
@@ -55,6 +59,7 @@ export default {
         'Tem um projeto em mente ou quer trocar uma ideia? Escolha por onde prefere falar.',
       whatsappMessage: 'Olá Guilherme! Vi seu portfólio e gostaria de conversar.',
       whatsappCta: 'Abrir conversa',
+      cvCta: 'Baixar CV (PDF)',
     },
     footer: {
       rights: 'Todos os direitos reservados.',

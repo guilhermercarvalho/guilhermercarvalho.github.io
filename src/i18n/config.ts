@@ -8,8 +8,11 @@ i18n
     .use(initReactI18next)
     .init({
         resources,
-        lng: 'pt-BR',
         fallbackLng: 'en',
+        detection: {
+            order: ['localStorage', 'navigator'],
+            caches: ['localStorage'],
+        },
         interpolation: {
             escapeValue: false,
         }

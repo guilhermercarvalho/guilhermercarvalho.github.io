@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Guilherme Carvalho — Backend Engineer · Distributed Systems</title>
+<meta name="description" content="Backend engineer focused on distributed systems: services that stay correct when a message is delivered twice, the broker restarts or a reservation expires. I work with TypeScript/NestJS on top of PostgreSQL and RabbitMQ, including transactional outbox, idempotency, dead letters and reconciliation. Observability with OpenTelemetry, Prometheus/Grafana and SLOs; testing with Testcontainers, Pact contracts and k6 performance gates." />
+<link rel="alternate" hreflang="pt-BR" href="index.html" />
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 28px 20px 56px;
+    font: 10pt/1.38 Inter, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: #111827; background: #f8fafc;
+  }
+  main { max-width: 190mm; margin: 0 auto; background: #fff; padding: 12mm 13mm; border-radius: 6px; }
+  header { border-bottom: 2px solid #1d4ed8; padding-bottom: 10px; }
+  h1 { margin: 0; font-size: 23pt; letter-spacing: -0.6px; }
+  .role { margin: 4px 0 6px; font-size: 12.5pt; font-weight: 600; color: #1d4ed8; }
+  .contact { margin: 0; font-size: 9.3pt; color: #4b5563; }
+  .contact a { color: #4b5563; text-decoration: none; }
+  h2 {
+    margin: 12px 0 6px; font-size: 8.8pt; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: #1d4ed8; border-bottom: 1px solid #dbeafe; padding-bottom: 3px;
+  }
+  p { margin: 0; }
+  dl { display: grid; grid-template-columns: 105px 1fr; gap: 2px 10px; margin: 0; }
+  dt { font-weight: 600; }
+  dd { margin: 0; color: #374151; }
+  section { break-inside: avoid; }
+  .project { margin-bottom: 7px; }
+  .project h3 { margin: 0 0 3px; font-size: 10.8pt; }
+  .stack { font-weight: 400; font-size: 8.8pt; color: #6b7280; }
+  ul { margin: 0; padding-left: 15px; }
+  li { margin: 1px 0; }
+  .project-link { font-size: 8.6pt; color: #1d4ed8; margin-top: 2px; }
+  .project-link a { color: #1d4ed8; text-decoration: none; }
+  li .meta { color: #6b7280; font-size: 8.8pt; }
+  .print-btn {
+    position: fixed; right: 20px; bottom: 20px; border: 0; border-radius: 999px;
+    background: #1d4ed8; color: #fff; padding: 12px 20px; font: inherit; font-weight: 600;
+    cursor: pointer; box-shadow: 0 6px 20px rgba(29, 78, 216, 0.35);
+  }
+  @media print {
+    body { padding: 0; background: #fff; }
+    main { max-width: none; padding: 0; border-radius: 0; }
+    .print-btn { display: none; }
+    a { color: inherit !important; }
+  }
+  @page { size: A4; margin: 11mm 14mm; }
+</style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Guilherme Carvalho</h1>
+      <p class="role">Backend Engineer · Distributed Systems</p>
+      <p class="contact">
+        Franca, SP, Brazil · remote (UTC-3) · <a href="mailto:dev.gcarvalho@gmail.com">dev.gcarvalho@gmail.com</a> ·
+        <a href="https://guilhermercarvalho.github.io">guilhermercarvalho.github.io</a> · <a href="https://github.com/guilhermercarvalho">github.com/guilhermercarvalho</a> ·
+        <a href="https://www.linkedin.com/in/guilhermercarvalho/">linkedin.com/in/guilhermercarvalho</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p>Backend engineer focused on distributed systems: services that stay correct when a message is delivered twice, the broker restarts or a reservation expires. I work with TypeScript/NestJS on top of PostgreSQL and RabbitMQ, including transactional outbox, idempotency, dead letters and reconciliation. Observability with OpenTelemetry, Prometheus/Grafana and SLOs; testing with Testcontainers, Pact contracts and k6 performance gates.</p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <dl>
+        <dt>Languages</dt><dd>TypeScript, Java, Python, PHP, Shell</dd>
+        <dt>Backend</dt><dd>Node.js, NestJS, REST, RabbitMQ, Redis</dd>
+        <dt>Data</dt><dd>PostgreSQL, MySQL, SQL</dd>
+        <dt>Infra &amp; CI/CD</dt><dd>Docker, Podman, GitHub Actions, Linux, Ansible</dd>
+        <dt>Observability</dt><dd>OpenTelemetry, Prometheus, Grafana, Loki, SLOs</dd>
+        <dt>Frontend</dt><dd>React, Vite, Tailwind CSS</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Selected projects</h2>
+      
+      <article class="project">
+        <h3>Track Land <span class="stack">NestJS · RabbitMQ · PostgreSQL · Redis · OpenTelemetry</span></h3>
+        <ul>
+          <li>Two microservices, each with its own database, integrated only through events: create order, reserve stock, allocate or backorder, cancel.</li>
+          <li>Transactional outbox on both sides, idempotency, DLQ, reconciliation and reservation expiry; safe concurrency with FOR UPDATE SKIP LOCKED.</li>
+          <li>Client-scoped RBAC, refresh-token rotation with reuse detection and a persistent audit trail.</li>
+          <li>OpenTelemetry, Prometheus/Grafana and SLOs; Pact contracts, Testcontainers and k6 performance gates in CI.</li>
+        </ul>
+        <p class="project-link"><a href="https://github.com/guilhermercarvalho/technical-test_track-land">github.com/guilhermercarvalho/technical-test_track-land</a></p>
+      </article>
+      <article class="project">
+        <h3>Produtor–Consumidor <span class="stack">React · TypeScript · Python</span></h3>
+        <ul>
+          <li>Interactive concurrency simulator around a bounded buffer, with a public demo.</li>
+          <li>The UI exposes queueing, blocking and backpressure in real time instead of hiding the problem behind logs.</li>
+          <li>Python core with lint (flake8, black, mypy) and pytest tests.</li>
+        </ul>
+        <p class="project-link"><a href="https://guilhermercarvalho.github.io/producer-consumer-hid/">guilhermercarvalho.github.io/producer-consumer-hid</a></p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Open source (merged into third-party repositories)</h2>
+      <ul class="oss">
+        <li><strong>Setup check flow</strong> — LibreSign/libresign #7070
+        <span class="meta">+2,782 / −707 · 32 files · Jun 2026</span></li>
+        <li><strong>Pull request template refactor</strong> — LibreSign/libresign #7072
+        <span class="meta">+85 / −27 · Mar 2026</span></li>
+        <li><strong>Task list ordering in the UI session</strong> — LibreSign/libresign #7086
+        <span class="meta">+4 / −4 · Mar 2026</span></li>
+        <li><strong>SSRF DNS validation off the event loop</strong> — vesaias/JobNavigator #59
+        <span class="meta">+95 / −9 · Nov 2026</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <p>Portuguese — native · English — professional</p>
+    </section>
+
+    <section>
+      <h2>Availability</h2>
+      <p>Open to remote roles. Full work history and education on LinkedIn.</p>
+    </section>
+  </main>
+
+  <button class="print-btn" type="button" onclick="window.print()">Save PDF</button>
+</body>
+</html>

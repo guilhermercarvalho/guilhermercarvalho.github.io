@@ -8,17 +8,22 @@ export function Header() {
   const { theme, toggleTheme } = useTheme();
   const [isOpen, setIsOpen] = useState(false);
 
+  const isPt = i18n.resolvedLanguage?.startsWith('pt') ?? false;
+
   const toggleLanguage = () => {
-    const newLang = i18n.language === 'en' ? 'pt-BR' : 'en';
-    i18n.changeLanguage(newLang);
+    i18n.changeLanguage(isPt ? 'en' : 'pt-BR');
   };
+
+  const cvHref = isPt
+    ? '/cv/guilherme-carvalho-cv-pt.pdf'
+    : '/cv/guilherme-carvalho-cv-en.pdf';
 
   const navLinks = [
     { href: '#work', label: t('navigation.work') },
     { href: '#contributions', label: t('navigation.contributions') },
     { href: '#about', label: t('navigation.about') },
     { href: '#contact', label: t('navigation.contact') },
-    { href: 'https://guilhermercarvalho.github.io/blog/', label: 'Blog', external: true },
+    { href: cvHref, label: 'CV', external: true },
   ];
 
   return (
@@ -66,10 +71,10 @@ export function Header() {
             {/* Language toggle */}
             <button
               onClick={toggleLanguage}
-              aria-label="Switch language"
+              aria-label={isPt ? 'EN — switch to English' : 'PT — mudar para português'}
               className="text-sm font-semibold px-3 py-1 rounded-full border border-neutral-300 dark:border-neutral-600 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
             >
-              {i18n.language === 'en' ? 'PT' : 'EN'}
+              {isPt ? 'EN' : 'PT'}
             </button>
           </div>
         </nav>
@@ -121,10 +126,10 @@ export function Header() {
               </button>
               <button
                 onClick={toggleLanguage}
-                aria-label="Switch language"
+                aria-label={isPt ? 'EN — switch to English' : 'PT — mudar para português'}
                 className="text-sm font-semibold px-3 py-1 rounded-full border border-neutral-300 dark:border-neutral-600 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
               >
-                {i18n.language === 'en' ? 'PT' : 'EN'}
+                {isPt ? 'EN' : 'PT'}
               </button>
             </div>
           </div>

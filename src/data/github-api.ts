@@ -3,8 +3,6 @@ export interface ProjectSummary {
   description: string | null;
   html_url: string;
   stargazers_count: number;
-  topics: string[];
-  programmingLanguages: Record<string, number>;
 }
 
 interface ProjectsPayload {

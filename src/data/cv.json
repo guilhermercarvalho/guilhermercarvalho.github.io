@@ -1,0 +1,117 @@
+{
+  "name": "Guilherme Carvalho",
+  "email": "dev.gcarvalho@gmail.com",
+  "site": "https://guilhermercarvalho.github.io",
+  "github": "https://github.com/guilhermercarvalho",
+  "linkedin": "https://www.linkedin.com/in/guilhermercarvalho/",
+  "location": {
+    "pt-BR": "Franca, SP, Brasil · remoto (UTC-3)",
+    "en": "Franca, SP, Brazil · remote (UTC-3)"
+  },
+  "role": {
+    "pt-BR": "Engenheiro Backend · Sistemas Distribuídos",
+    "en": "Backend Engineer · Distributed Systems"
+  },
+  "profile": {
+    "pt-BR": "Engenheiro backend focado em sistemas distribuídos: serviços que continuam corretos quando uma mensagem é entregue duas vezes, o broker reinicia ou uma reserva expira. Trabalho com TypeScript/NestJS sobre PostgreSQL e RabbitMQ, incluindo outbox transacional, idempotência, dead letters e reconciliação. Observabilidade com OpenTelemetry, Prometheus/Grafana e SLOs; testes com Testcontainers, contratos Pact e gates de performance com k6.",
+    "en": "Backend engineer focused on distributed systems: services that stay correct when a message is delivered twice, the broker restarts or a reservation expires. I work with TypeScript/NestJS on top of PostgreSQL and RabbitMQ, including transactional outbox, idempotency, dead letters and reconciliation. Observability with OpenTelemetry, Prometheus/Grafana and SLOs; testing with Testcontainers, Pact contracts and k6 performance gates."
+  },
+  "skills": {
+    "pt-BR": [
+      { "label": "Linguagens", "value": "TypeScript, Java, Python, PHP, Shell" },
+      { "label": "Backend", "value": "Node.js, NestJS, REST, RabbitMQ, Redis" },
+      { "label": "Dados", "value": "PostgreSQL, MySQL, SQL" },
+      { "label": "Infra & CI/CD", "value": "Docker, Podman, GitHub Actions, Linux, Ansible" },
+      { "label": "Observabilidade", "value": "OpenTelemetry, Prometheus, Grafana, Loki, SLOs" },
+      { "label": "Frontend", "value": "React, Vite, Tailwind CSS" }
+    ],
+    "en": [
+      { "label": "Languages", "value": "TypeScript, Java, Python, PHP, Shell" },
+      { "label": "Backend", "value": "Node.js, NestJS, REST, RabbitMQ, Redis" },
+      { "label": "Data", "value": "PostgreSQL, MySQL, SQL" },
+      { "label": "Infra & CI/CD", "value": "Docker, Podman, GitHub Actions, Linux, Ansible" },
+      { "label": "Observability", "value": "OpenTelemetry, Prometheus, Grafana, Loki, SLOs" },
+      { "label": "Frontend", "value": "React, Vite, Tailwind CSS" }
+    ]
+  },
+  "projects": [
+    {
+      "name": "Track Land",
+      "url": "https://github.com/guilhermercarvalho/technical-test_track-land",
+      "stack": "NestJS · RabbitMQ · PostgreSQL · Redis · OpenTelemetry",
+      "bullets": {
+        "pt-BR": [
+          "Dois microsserviços com banco próprio, integrados exclusivamente por eventos: criar OS, reservar estoque, alocar ou deixar pendente e cancelar.",
+          "Outbox transacional nos dois lados, idempotência, DLQ, reconciliação e expiração de reservas; concorrência segura com FOR UPDATE SKIP LOCKED.",
+          "RBAC por escopo de cliente, rotação de refresh token com detecção de reuso e auditoria persistente.",
+          "OpenTelemetry, Prometheus/Grafana e SLOs; contratos Pact, Testcontainers e gates de performance com k6 no CI."
+        ],
+        "en": [
+          "Two microservices, each with its own database, integrated only through events: create order, reserve stock, allocate or backorder, cancel.",
+          "Transactional outbox on both sides, idempotency, DLQ, reconciliation and reservation expiry; safe concurrency with FOR UPDATE SKIP LOCKED.",
+          "Client-scoped RBAC, refresh-token rotation with reuse detection and a persistent audit trail.",
+          "OpenTelemetry, Prometheus/Grafana and SLOs; Pact contracts, Testcontainers and k6 performance gates in CI."
+        ]
+      }
+    },
+    {
+      "name": "Produtor–Consumidor",
+      "url": "https://guilhermercarvalho.github.io/producer-consumer-hid/",
+      "stack": "React · TypeScript · Python",
+      "bullets": {
+        "pt-BR": [
+          "Simulador interativo de concorrência em torno de um buffer limitado, com demo pública.",
+          "Interface expõe fila, bloqueio e backpressure em tempo real, em vez de esconder o problema atrás de logs.",
+          "Núcleo em Python com lint (flake8, black, mypy) e testes com pytest."
+        ],
+        "en": [
+          "Interactive concurrency simulator around a bounded buffer, with a public demo.",
+          "The UI exposes queueing, blocking and backpressure in real time instead of hiding the problem behind logs.",
+          "Python core with lint (flake8, black, mypy) and pytest tests."
+        ]
+      }
+    }
+  ],
+  "openSource": {
+    "pt-BR": [
+      { "title": "Setup check flow", "repo": "LibreSign/libresign", "num": "#7070", "meta": "+2.782 / −707 · 32 arquivos · jun 2026" },
+      { "title": "Pull request template refactor", "repo": "LibreSign/libresign", "num": "#7072", "meta": "+85 / −27 · mar 2026" },
+      { "title": "Task list ordering in the UI session", "repo": "LibreSign/libresign", "num": "#7086", "meta": "+4 / −4 · mar 2026" },
+      { "title": "SSRF DNS validation off the event loop", "repo": "vesaias/JobNavigator", "num": "#59", "meta": "+95 / −9 · nov 2026" }
+    ],
+    "en": [
+      { "title": "Setup check flow", "repo": "LibreSign/libresign", "num": "#7070", "meta": "+2,782 / −707 · 32 files · Jun 2026" },
+      { "title": "Pull request template refactor", "repo": "LibreSign/libresign", "num": "#7072", "meta": "+85 / −27 · Mar 2026" },
+      { "title": "Task list ordering in the UI session", "repo": "LibreSign/libresign", "num": "#7086", "meta": "+4 / −4 · Mar 2026" },
+      { "title": "SSRF DNS validation off the event loop", "repo": "vesaias/JobNavigator", "num": "#59", "meta": "+95 / −9 · Nov 2026" }
+    ]
+  },
+  "languages": {
+    "pt-BR": "Português — nativo · Inglês — profissional",
+    "en": "Portuguese — native · English — professional"
+  },
+  "availability": {
+    "pt-BR": "Aberto a oportunidades remotas. Experiência profissional e formação no LinkedIn.",
+    "en": "Open to remote roles. Full work history and education on LinkedIn."
+  },
+  "labels": {
+    "pt-BR": {
+      "profile": "Perfil",
+      "skills": "Competências",
+      "projects": "Projetos selecionados",
+      "openSource": "Open source (merges aceitos em repositórios de terceiros)",
+      "languages": "Idiomas",
+      "availability": "Disponibilidade",
+      "print": "Salvar como PDF"
+    },
+    "en": {
+      "profile": "Profile",
+      "skills": "Skills",
+      "projects": "Selected projects",
+      "openSource": "Open source (merged into third-party repositories)",
+      "languages": "Languages",
+      "availability": "Availability",
+      "print": "Save as PDF"
+    }
+  }
+}
