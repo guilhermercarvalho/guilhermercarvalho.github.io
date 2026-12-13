@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Menu, X, Sun, Moon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import cvVersion from '../data/cv-version.json';
 import { useTheme } from '../context/ThemeContext';
 
 export function Header() {
@@ -15,8 +16,8 @@ export function Header() {
   };
 
   const cvHref = isPt
-    ? '/cv/guilherme-carvalho-cv-pt.pdf'
-    : '/cv/guilherme-carvalho-cv-en.pdf';
+    ? `/cv/?v=${cvVersion.version}`
+    : `/cv/en.html?v=${cvVersion.version}`;
 
   const navLinks = [
     { href: '#work', label: t('navigation.work') },

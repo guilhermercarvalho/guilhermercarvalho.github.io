@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import cvVersion from '../data/cv-version.json';
 import { ArrowUpRight, Download, Github, Linkedin, Mail, MapPin, MessageCircle } from 'lucide-react';
 import { person } from '../data/person';
 import { Reveal } from '../components/Reveal';
@@ -7,8 +8,8 @@ export function Contact() {
   const { t, i18n } = useTranslation();
   const whatsappHref = `https://wa.me/${person.whatsapp}?text=${encodeURIComponent(t('contact.whatsappMessage'))}`;
   const cvHref = i18n.language.startsWith('pt')
-    ? '/cv/guilherme-carvalho-cv-pt.pdf'
-    : '/cv/guilherme-carvalho-cv-en.pdf';
+    ? `/cv/?v=${cvVersion.version}`
+    : `/cv/en.html?v=${cvVersion.version}`;
 
   return (
     <section id="contact" className="py-20 bg-neutral-50 dark:bg-neutral-950">

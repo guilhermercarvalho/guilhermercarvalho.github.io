@@ -6,6 +6,7 @@
  *   npm run cv
  */
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,6 +14,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const OUT_DIR = join(ROOT, 'public', 'cv');
 const cv = JSON.parse(await readFile(join(ROOT, 'src', 'data', 'cv.json'), 'utf8'));
+// Content hash used to bust browser caches when the PDF changes.
+const VERSION = createHash('sha1').update(JSON.stringify(cv)).digest('hex').slice(0, 8);
 
 const escape = (value) =>
   String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -78,6 +81,9 @@ function render(lang) {
     )
     .join('\n        ');
 
+  const pdfFile = isPt ? 'guilherme-carvalho-cv-pt.pdf' : 'guilherme-carvalho-cv-en.pdf';
+  const downloadLabel = isPt ? 'Baixar PDF' : 'Download PDF';
+
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -123,15 +129,23 @@ function render(lang) {
   .project-link { font-size: 8.6pt; color: #1d4ed8; margin-top: 2px; }
   .project-link a { color: #1d4ed8; text-decoration: none; }
   li .meta { color: #6b7280; font-size: 8.8pt; }
+  .actions {
+    position: fixed; right: 20px; bottom: 20px; display: flex; gap: 10px; align-items: center;
+  }
+  .print-btn, .pdf-btn {
+    display: inline-block; border: 0; border-radius: 999px; padding: 12px 20px;
+    font: inherit; font-weight: 600; cursor: pointer; text-decoration: none;
+  }
   .print-btn {
-    position: fixed; right: 20px; bottom: 20px; border: 0; border-radius: 999px;
-    background: #1d4ed8; color: #fff; padding: 12px 20px; font: inherit; font-weight: 600;
-    cursor: pointer; box-shadow: 0 6px 20px rgba(29, 78, 216, 0.35);
+    background: #1d4ed8; color: #fff; box-shadow: 0 6px 20px rgba(29, 78, 216, 0.35);
+  }
+  .pdf-btn {
+    background: #fff; color: #1d4ed8; border: 1px solid #bfdbfe;
   }
   @media print {
     body { padding: 0; background: #fff; }
     main { max-width: none; padding: 0; border-radius: 0; }
-    .print-btn { display: none; }
+    .actions { display: none; }
     a { color: inherit !important; }
   }
   @page { size: A4; margin: 11mm 14mm; }
@@ -194,13 +208,17 @@ function render(lang) {
     </section>
   </main>
 
-  <button class="print-btn" type="button" onclick="window.print()">${isPt ? 'Salvar' : 'Save'} PDF</button>
+  <div class="actions">
+    <a class="pdf-btn" href="${pdfFile}?v=${VERSION}" download>${downloadLabel}</a>
+    <button class="print-btn" type="button" onclick="window.print()">${isPt ? 'Salvar' : 'Save'} PDF</button>
+  </div>
 </body>
 </html>
 `;
 }
 
 await mkdir(OUT_DIR, { recursive: true });
+await writeFile(join(ROOT, 'src', 'data', 'cv-version.json'), `${JSON.stringify({ version: VERSION }, null, 2)}\n`);
 const pages = [
   { lang: 'pt-BR', file: 'index.html', pdf: 'guilherme-carvalho-cv-pt.pdf' },
   { lang: 'en', file: 'en.html', pdf: 'guilherme-carvalho-cv-en.pdf' },
