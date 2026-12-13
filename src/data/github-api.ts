@@ -96,7 +96,7 @@ function shortReadmeContent(readme: string): string {
   return readme.split('\n').slice(0, 3).join('\n');
 }
 
-function decodeReadme(content: any) {
+function decodeReadme(content: string) {
   const binaryString = atob(content);
   const bytes = new Uint8Array(binaryString.length);
   for (let i = 0; i < binaryString.length; i++) {
