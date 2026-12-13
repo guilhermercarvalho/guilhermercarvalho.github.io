@@ -10,7 +10,7 @@ export function Hero() {
   return (
     <section className="pt-24 pb-20 min-h-screen flex items-center">
       <div className="max-w-7xl mx-auto px-4 w-full">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div className="hero-grid grid grid-cols-1 md:grid-cols-4 gap-6">
           {/* Main card */}
           <div className="md:col-span-3 rounded-3xl bg-white dark:bg-neutral-900 p-8 shadow-sm hover:shadow-md transition-shadow border border-neutral-200/50 dark:border-neutral-700/50">
             <h1 className="text-[2rem] sm:text-5xl lg:text-6xl font-extrabold leading-tight text-neutral-900 dark:text-white">
@@ -22,7 +22,7 @@ export function Hero() {
               {t('hero.pitch')}
             </p>
             <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-emerald-50 dark:bg-emerald-900/20 px-3 py-1 text-sm font-medium text-emerald-700 dark:text-emerald-300">
-              <span className="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true" />
+              <span className="pulse-dot h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true" />
               {t('hero.availability')}
             </p>
             <div className="mt-8 flex flex-wrap gap-4">

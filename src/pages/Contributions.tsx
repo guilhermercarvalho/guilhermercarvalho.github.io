@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowUpRight, GitMerge, Star } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { fetchContributions, type Contribution } from '../data/contributions';
+import { Reveal } from '../components/Reveal';
 
 export function Contributions() {
   const { t, i18n } = useTranslation();
@@ -38,13 +39,13 @@ export function Contributions() {
         </p>
 
         <div className="mt-12 grid gap-4 md:grid-cols-2">
-          {items.map((item) => (
+          {items.map((item, index) => (
+            <Reveal key={`${item.repo}#${item.number}`} delay={index * 70} className="h-full">
             <a
-              key={`${item.repo}#${item.number}`}
               href={item.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group rounded-2xl border border-neutral-200/70 dark:border-neutral-700/70 bg-neutral-50 dark:bg-neutral-950 p-5 flex flex-col gap-3 hover:border-blue-500/60 dark:hover:border-blue-400/60 hover:shadow-sm transition-all"
+              className="group flex h-full flex-col gap-3 rounded-2xl border border-neutral-200/70 dark:border-neutral-700/70 bg-neutral-50 dark:bg-neutral-950 p-5 hover:border-blue-500/60 dark:hover:border-blue-400/60 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300"
             >
               <div className="flex items-center justify-between gap-3 text-sm">
                 <span className="flex items-center gap-2 font-medium text-neutral-700 dark:text-neutral-200 truncate">
@@ -72,6 +73,7 @@ export function Contributions() {
                 </span>
               </div>
             </a>
+            </Reveal>
           ))}
         </div>
       </div>

@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { ArrowUpRight, Download, Github, Linkedin, Mail, MapPin, MessageCircle } from 'lucide-react';
 import { person } from '../data/person';
+import { Reveal } from '../components/Reveal';
 
 export function Contact() {
   const { t, i18n } = useTranslation();
@@ -11,7 +12,7 @@ export function Contact() {
 
   return (
     <section id="contact" className="py-20 bg-neutral-50 dark:bg-neutral-950">
-      <div className="max-w-3xl mx-auto px-4 text-center">
+      <Reveal className="max-w-3xl mx-auto px-4 text-center">
         <h2 className="text-3xl font-bold text-neutral-900 dark:text-white">
           {t('contact.title')}
         </h2>
@@ -91,7 +92,7 @@ export function Contact() {
             {person.location.country[i18n.language as keyof typeof person.location.country]}
           </span>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }

@@ -3,6 +3,7 @@ import { ArrowUpRight, ExternalLink } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { fetchProjects, type ProjectSummary } from '../data/github-api';
 import { getFeaturedInfo } from '../data/projects-shared';
+import { Reveal } from '../components/Reveal';
 
 const CARD_KEYS: Record<string, string> = {
   'technical-test_track-land': 'trackland',
@@ -63,7 +64,7 @@ export function Projects() {
           {t('work.title')}
         </h2>
         <div className="grid gap-8 md:grid-cols-2">
-          {projects.map((project) => {
+          {projects.map((project, index) => {
             const key = CARD_KEYS[project.name];
             const info = getFeaturedInfo(project.name);
             const title = key
@@ -74,10 +75,8 @@ export function Projects() {
               : (project.description ?? '');
 
             return (
-              <article
-                key={project.name}
-                className="flex flex-col rounded-3xl bg-white dark:bg-neutral-900 shadow-sm hover:shadow-md transition-shadow overflow-hidden border border-neutral-200/50 dark:border-neutral-700/50"
-              >
+              <Reveal key={project.name} delay={index * 90} className="h-full">
+                <article className="flex h-full flex-col rounded-3xl bg-white dark:bg-neutral-900 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-neutral-200/50 dark:border-neutral-700/50">
                 {info.imageUrl && (
                   <img
                     src={info.imageUrl}
@@ -132,7 +131,8 @@ export function Projects() {
                     )}
                   </div>
                 </div>
-              </article>
+                </article>
+              </Reveal>
             );
           })}
         </div>
