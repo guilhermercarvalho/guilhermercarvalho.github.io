@@ -51,19 +51,9 @@ export default {
     },
     contact: {
       title: 'Get in touch',
-      talk: "Let's talk",
-      invite:
-        'Have a project in mind or want to chat? Feel free to reach out.',
+      invite: 'Have a project in mind or want to chat? Pick whichever channel you prefer.',
       whatsappMessage: 'Hi Guilherme! I saw your portfolio and would like to chat.',
-      form: {
-        name: 'Name',
-        email: 'Email',
-        message: 'Message',
-        send: 'Send Message',
-        sending: 'Sending...',
-        success: 'Message sent successfully!',
-        error: 'Error sending. Please try again.',
-      },
+      whatsappCta: 'Start a chat',
     },
     footer: {
       rights: 'All rights reserved.',

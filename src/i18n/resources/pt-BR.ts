@@ -51,19 +51,10 @@ export default {
     },
     contact: {
       title: 'Vamos conversar',
-      talk: 'Fale comigo',
       invite:
-        'Tem um projeto em mente ou quer trocar uma ideia? Fique à vontade para entrar em contato.',
+        'Tem um projeto em mente ou quer trocar uma ideia? Escolha por onde prefere falar.',
       whatsappMessage: 'Olá Guilherme! Vi seu portfólio e gostaria de conversar.',
-      form: {
-        name: 'Nome',
-        email: 'Email',
-        message: 'Mensagem',
-        send: 'Enviar Mensagem',
-        sending: 'Enviando...',
-        success: 'Mensagem enviada com sucesso!',
-        error: 'Erro ao enviar. Tente novamente.',
-      },
+      whatsappCta: 'Abrir conversa',
     },
     footer: {
       rights: 'Todos os direitos reservados.',
