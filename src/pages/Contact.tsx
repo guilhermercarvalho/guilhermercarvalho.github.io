@@ -12,7 +12,7 @@ export function Contact() {
     : `/cv/en.html?v=${cvVersion.version}`;
 
   return (
-    <section id="contact" className="py-20 bg-neutral-50 dark:bg-neutral-950">
+    <section id="contact" className="py-20 bg-neutral-50/65 dark:bg-neutral-950/65">
       <Reveal className="max-w-3xl mx-auto px-4 text-center">
         <h2 className="text-3xl font-bold text-neutral-900 dark:text-white">
           {t('contact.title')}

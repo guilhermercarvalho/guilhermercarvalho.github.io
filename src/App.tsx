@@ -8,6 +8,7 @@ import { Contributions } from './pages/Contributions';
 import { Contact } from './pages/Contact';
 import { Footer } from './pages/Footer';
 import { initGA, trackPageView } from './lib/analytics';
+import { NetworkBackground } from './components/NetworkBackground';
 
 function App() {
   const { t, i18n } = useTranslation();
@@ -36,16 +37,19 @@ function App() {
   }, []);
 
   return (
-    <div>
-      <Header />
-      <main>
-        <Hero />
-        <Projects />
-        <Contributions />
-        <About />
-        <Contact />
-      </main>
-      <Footer />
+    <div className="relative">
+      <NetworkBackground />
+      <div className="relative z-10">
+        <Header />
+        <main>
+          <Hero />
+          <Projects />
+          <Contributions />
+          <About />
+          <Contact />
+        </main>
+        <Footer />
+      </div>
     </div>
   );
 }

@@ -30,9 +30,8 @@ export function NetworkBackground() {
 
   useEffect(() => {
     const canvas = canvasRef.current;
-    const container = canvas?.parentElement;
     const ctx = canvas?.getContext('2d');
-    if (!canvas || !container || !ctx) return;
+    if (!canvas || !ctx) return;
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const isDark = theme === 'dark';
@@ -106,7 +105,7 @@ export function NetworkBackground() {
     };
 
     const resize = () => {
-      const rect = container.getBoundingClientRect();
+      const rect = canvas.getBoundingClientRect();
       width = rect.width;
       height = rect.height;
       if (width === 0 || height === 0) return;
@@ -156,7 +155,7 @@ export function NetworkBackground() {
     if (!reducedMotion) frame = requestAnimationFrame(step);
 
     const observer = new ResizeObserver(resize);
-    observer.observe(container);
+    observer.observe(canvas);
 
     const onVisibilityChange = () => {
       if (document.hidden) {
@@ -181,7 +180,7 @@ export function NetworkBackground() {
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      className="pointer-events-none absolute inset-0 h-full w-full opacity-80"
+      className="pointer-events-none fixed inset-0 z-0 h-full w-full opacity-85"
     />
   );
 }

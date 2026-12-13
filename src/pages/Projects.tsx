@@ -58,7 +58,7 @@ export function Projects() {
   }
 
   return (
-    <section id="work" className="py-20 bg-neutral-50 dark:bg-neutral-950">
+    <section id="work" className="py-20 bg-neutral-50/65 dark:bg-neutral-950/65">
       <div className="max-w-7xl mx-auto px-4">
         <h2 className="text-3xl font-bold text-center mb-12 text-neutral-900 dark:text-white">
           {t('work.title')}

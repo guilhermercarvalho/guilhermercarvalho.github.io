@@ -1,7 +1,6 @@
 import { MapPin, Code2, Share2, Github, Linkedin, Mail, ArrowRight, MessageCircle } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { person } from '../data/person';
-import { NetworkBackground } from '../components/NetworkBackground';
 
 const technologies = ['TypeScript', 'NestJS', 'PostgreSQL', 'RabbitMQ', 'Docker'];
 
@@ -10,11 +9,10 @@ export function Hero() {
 
   return (
     <section className="relative overflow-hidden pt-24 pb-20 min-h-screen flex items-center">
-      <NetworkBackground />
       <div className="relative z-10 max-w-7xl mx-auto px-4 w-full">
         <div className="hero-grid grid grid-cols-1 md:grid-cols-4 gap-6">
           {/* Main card */}
-          <div className="md:col-span-3 rounded-3xl bg-white/85 dark:bg-neutral-900/85 backdrop-blur-md p-8 shadow-sm hover:shadow-md transition-shadow border border-neutral-200/50 dark:border-neutral-700/50">
+          <div className="md:col-span-3 rounded-3xl bg-white/85 dark:bg-neutral-900/85 backdrop-blur-sm md:backdrop-blur-md p-8 shadow-sm hover:shadow-md transition-shadow border border-neutral-200/50 dark:border-neutral-700/50">
             <h1 className="text-[2rem] sm:text-5xl lg:text-6xl font-extrabold leading-tight text-neutral-900 dark:text-white">
               {t('hero.line1')}<br />
               {t('hero.line2')}<br />
@@ -44,7 +42,7 @@ export function Hero() {
           </div>
 
           {/* Location card */}
-          <div className="rounded-3xl bg-white/85 dark:bg-neutral-900/85 backdrop-blur-md p-8 shadow-sm hover:shadow-md transition-shadow border border-neutral-200/50 dark:border-neutral-700/50">
+          <div className="rounded-3xl bg-white/85 dark:bg-neutral-900/85 backdrop-blur-sm md:backdrop-blur-md p-8 shadow-sm hover:shadow-md transition-shadow border border-neutral-200/50 dark:border-neutral-700/50">
             <MapPin className="text-blue-600 mb-4" size={24} />
             <h2 className="text-lg font-semibold text-neutral-900 dark:text-white">
               {t('hero.location')}
@@ -58,7 +56,7 @@ export function Hero() {
           </div>
 
           {/* Tech stack card */}
-          <div className="rounded-3xl bg-white/85 dark:bg-neutral-900/85 backdrop-blur-md p-8 shadow-sm hover:shadow-md transition-shadow border border-neutral-200/50 dark:border-neutral-700/50">
+          <div className="rounded-3xl bg-white/85 dark:bg-neutral-900/85 backdrop-blur-sm md:backdrop-blur-md p-8 shadow-sm hover:shadow-md transition-shadow border border-neutral-200/50 dark:border-neutral-700/50">
             <Code2 className="text-blue-600 mb-4" size={24} />
             <h2 className="text-lg font-semibold text-neutral-900 dark:text-white">
               {t('hero.stack')}
@@ -76,7 +74,7 @@ export function Hero() {
           </div>
 
           {/* Social card */}
-          <div className="md:col-span-3 rounded-3xl bg-white/85 dark:bg-neutral-900/85 backdrop-blur-md p-8 shadow-sm hover:shadow-md transition-shadow border border-neutral-200/50 dark:border-neutral-700/50">
+          <div className="md:col-span-3 rounded-3xl bg-white/85 dark:bg-neutral-900/85 backdrop-blur-sm md:backdrop-blur-md p-8 shadow-sm hover:shadow-md transition-shadow border border-neutral-200/50 dark:border-neutral-700/50">
             <Share2 className="text-blue-600 mb-4" size={24} />
             <h2 className="text-lg font-semibold text-neutral-900 dark:text-white">
               {t('hero.connect')}

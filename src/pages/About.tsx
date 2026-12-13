@@ -5,7 +5,7 @@ export function About() {
   const { t } = useTranslation();
 
   return (
-    <section id="about" className="py-20 bg-white dark:bg-neutral-900">
+    <section id="about" className="py-20 bg-white/65 dark:bg-neutral-900/65">
       <Reveal className="max-w-3xl mx-auto px-4 text-center">
         <h2 className="text-3xl font-bold text-neutral-900 dark:text-white">
           {t('about.title')}

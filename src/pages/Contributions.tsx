@@ -28,7 +28,7 @@ export function Contributions() {
   return (
     <section
       id="contributions"
-      className="py-20 border-t border-neutral-200/50 dark:border-neutral-700/50 bg-white dark:bg-neutral-900"
+      className="py-20 border-t border-neutral-200/50 dark:border-neutral-700/50 bg-white/65 dark:bg-neutral-900/65"
     >
       <div className="max-w-7xl mx-auto px-4">
         <h2 className="text-3xl font-bold text-center text-neutral-900 dark:text-white">
