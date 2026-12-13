@@ -22,6 +22,7 @@ export function Header() {
   const navLinks = [
     { href: '#work', label: t('navigation.work') },
     { href: '#contributions', label: t('navigation.contributions') },
+    { href: 'https://guilhermercarvalho.github.io/blog/', label: 'Blog', external: true },
     { href: '#about', label: t('navigation.about') },
     { href: '#contact', label: t('navigation.contact') },
     { href: cvHref, label: 'CV', external: true },
