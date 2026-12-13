@@ -42,7 +42,7 @@ export default {
     },
     contributions: {
       title: 'Open Source contributions',
-      subtitle: 'My pull requests already merged into repositories I do not own.',
+      subtitle: 'Recent pull requests of mine merged into repositories I do not own.',
       viewPr: 'View PR',
     },
     about: {

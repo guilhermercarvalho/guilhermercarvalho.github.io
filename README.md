@@ -14,7 +14,7 @@
 - **Responsive layout** – Tailwind CSS with dark/light mode toggle.
 - **Bilingual (PT‑BR / EN)** – i18next + LanguageDetector.
 - **Featured projects** – Cards built from a JSON snapshot generated at build time.
-- **Open Source section** – Merged pull requests authored by the owner in third-party repositories.
+- **Open Source section** – Merged pull requests authored by the owner in third-party repositories (last 3 years).
 - **Static JSON API** – `public/api/*.json`, regenerated on every deploy (no token in the browser).
 - **Contact form** – Web3Forms integration with validation.
 - **Analytics** – Google Analytics 4 (optional).
@@ -85,7 +85,8 @@ GITHUB_TOKEN=... npm run data   # rewrites public/api/contributions.json + proje
 
 The same script runs in `deploy.yml` on every push and once a day (cron). It selects
 pull requests authored by `guilhermercarvalho` that were merged outside his own
-repositories, plus the repositories listed in `src/data/featured.json`. If the API
+repositories in the last **3 years** (edit `RECENT_YEARS` in the script to widen or
+narrow the window), plus the repositories listed in `src/data/featured.json`. If the API
 call fails, the committed snapshot is kept and the deploy still succeeds.
 
 ### Development Server

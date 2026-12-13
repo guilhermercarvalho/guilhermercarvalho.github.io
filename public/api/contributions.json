@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-13T03:15:12.272Z",
+  "generatedAt": "2026-12-13T03:18:32.437Z",
   "user": "guilhermercarvalho",
   "source": "github-search",
-  "count": 6,
+  "windowYears": 3,
+  "since": "2023-12-13T03:18:30.812Z",
+  "count": 4,
   "items": [
     {
       "repo": "vesaias/JobNavigator",
@@ -55,32 +57,6 @@
       "changedFiles": 1,
       "language": "PHP",
       "stars": 850
-    },
-    {
-      "repo": "MarioCarvalhoBr/easybash",
-      "repoUrl": "https://github.com/MarioCarvalhoBr/easybash",
-      "title": "Adição do script aos binários do usuário.",
-      "number": 1,
-      "url": "https://github.com/MarioCarvalhoBr/easybash/pull/1",
-      "mergedAt": "2019-05-27T04:35:29Z",
-      "additions": 22,
-      "deletions": 31,
-      "changedFiles": 2,
-      "language": "Shell",
-      "stars": 2
-    },
-    {
-      "repo": "rafael-junio/Padaria-Trem-Bom-So",
-      "repoUrl": "https://github.com/rafael-junio/Padaria-Trem-Bom-So",
-      "title": "Testes",
-      "number": 1,
-      "url": "https://github.com/rafael-junio/Padaria-Trem-Bom-So/pull/1",
-      "mergedAt": "2018-10-09T01:36:17Z",
-      "additions": 142,
-      "deletions": 107,
-      "changedFiles": 4,
-      "language": "Java",
-      "stars": 0
     }
   ]
 }

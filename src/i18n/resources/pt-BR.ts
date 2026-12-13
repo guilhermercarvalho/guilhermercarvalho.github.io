@@ -42,7 +42,7 @@ export default {
     },
     contributions: {
       title: 'Contribuições open source',
-      subtitle: 'Pull requests meus já aceitos em repositórios de terceiros.',
+      subtitle: 'Pull requests recentes meus já aceitos em repositórios de terceiros.',
       viewPr: 'Ver PR',
     },
     about: {

@@ -17,6 +17,10 @@ const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const API = 'https://api.github.com';
 const USER = 'guilhermercarvalho';
 const MAX_CONTRIBUTIONS = 12;
+// Only surface recent activity; older merges stay out of the API payload.
+const RECENT_YEARS = 3;
+const SINCE = new Date();
+SINCE.setFullYear(SINCE.getFullYear() - RECENT_YEARS);
 const OUT_DIR = join(ROOT, 'public', 'api');
 
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || process.env.VITE_GITHUB_TOKEN || '';
@@ -60,12 +64,18 @@ async function writeJson(name, payload) {
 }
 
 async function buildContributions() {
-  const query = encodeURIComponent(`author:${USER} type:pr is:merged`);
+  const sinceDate = SINCE.toISOString().slice(0, 10);
+  const query = encodeURIComponent(`author:${USER} type:pr is:merged merged:>=${sinceDate}`);
   const search = await api(`/search/issues?q=${query}&sort=updated&order=desc&per_page=50`);
 
   const ownRepos = (item) => item.repository_url?.includes(`/repos/${USER}/`);
   const merged = (search.items ?? [])
-    .filter((item) => item.pull_request?.merged_at && !ownRepos(item))
+    .filter(
+      (item) =>
+        item.pull_request?.merged_at &&
+        new Date(item.pull_request.merged_at) >= SINCE &&
+        !ownRepos(item)
+    )
     .sort((a, b) => new Date(b.pull_request.merged_at) - new Date(a.pull_request.merged_at))
     .slice(0, MAX_CONTRIBUTIONS);
 
@@ -110,6 +120,8 @@ async function buildContributions() {
     generatedAt: new Date().toISOString(),
     user: USER,
     source: 'github-search',
+    windowYears: RECENT_YEARS,
+    since: SINCE.toISOString(),
     count: items.length,
     items,
   });
