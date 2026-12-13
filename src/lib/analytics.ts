@@ -2,22 +2,31 @@ import ReactGA from "react-ga4";
 
 const MEASUREMENT_ID = import.meta.env.VITE_GA_MEASUREMENT_ID;
 
+let enabled = false;
+
+/**
+ * Only called after the visitor accepts analytics cookies, so nothing is
+ * loaded (and no cookie is written) before consent.
+ */
 export const initGA = () => {
-  if (MEASUREMENT_ID) {
-    ReactGA.initialize(MEASUREMENT_ID);
-  } else {
-    console.warn("Google Analytics Measurement ID não definido.");
-  }
+  if (enabled || !MEASUREMENT_ID) return;
+
+  ReactGA.initialize(MEASUREMENT_ID, {
+    gtagOptions: { send_page_view: false },
+  });
+  enabled = true;
 };
 
+export const isAnalyticsEnabled = () => enabled;
+
 export const trackPageView = (pagePath: string) => {
-  if (MEASUREMENT_ID) {
+  if (enabled && MEASUREMENT_ID) {
     ReactGA.send({ hitType: "pageview", page: pagePath });
   }
 };
 
 export const trackEvent = (category: string, action: string, label?: string) => {
-  if (MEASUREMENT_ID) {
+  if (enabled && MEASUREMENT_ID) {
     ReactGA.event({
       category,
       action,

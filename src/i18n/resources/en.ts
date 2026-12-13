@@ -60,10 +60,24 @@ export default {
       whatsappCta: 'Start a chat',
       cvCta: 'Download CV (PDF)',
     },
+    cookies: {
+      message:
+        'I use Google Analytics to understand how the site is used. Nothing loads before you accept.',
+      policy: 'Cookie policy',
+      policyUrl: '/cookies-en.html',
+      accept: 'Accept analytics',
+      reject: 'Essential only',
+      bannerLabel: 'Cookie preferences',
+    },
     footer: {
       rights: 'All rights reserved.',
-      privacy: 'Privacy Policy',
+      privacy: 'Privacy',
       privacyUrl: '/privacy-en.html',
+      cookies: 'Cookies',
+      cookiesUrl: '/cookies-en.html',
+      terms: 'Terms',
+      termsUrl: '/terms-en.html',
+      settings: 'Cookie preferences',
     },
   },
 };

@@ -61,10 +61,24 @@ export default {
       whatsappCta: 'Abrir conversa',
       cvCta: 'Baixar CV (PDF)',
     },
+    cookies: {
+      message:
+        'Uso o Google Analytics para entender como o site é usado. Nada é carregado antes do seu aceite.',
+      policy: 'Política de cookies',
+      policyUrl: '/cookies.html',
+      accept: 'Aceitar análise',
+      reject: 'Somente essenciais',
+      bannerLabel: 'Preferências de cookies',
+    },
     footer: {
       rights: 'Todos os direitos reservados.',
-      privacy: 'Política de Privacidade',
+      privacy: 'Privacidade',
       privacyUrl: '/privacy.html',
+      cookies: 'Cookies',
+      cookiesUrl: '/cookies.html',
+      terms: 'Termos',
+      termsUrl: '/terms.html',
+      settings: 'Preferências de cookies',
     },
   },
 };

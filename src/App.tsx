@@ -8,6 +8,8 @@ import { Contributions } from './pages/Contributions';
 import { Contact } from './pages/Contact';
 import { Footer } from './pages/Footer';
 import { initGA, trackPageView } from './lib/analytics';
+import { CONSENT_EVENT, getConsent, type ConsentValue } from './lib/consent';
+import { CookieBanner } from './components/CookieBanner';
 import { NetworkBackground } from './components/NetworkBackground';
 
 function App() {
@@ -22,18 +24,30 @@ function App() {
   }, [i18n.language, t]);
 
   useEffect(() => {
-    initGA();
-
     const handleRoute = () => {
       const page = window.location.pathname + window.location.hash;
       trackPageView(page);
     };
 
-    // Rastreia a rota inicial
-    handleRoute();
+    const startAnalytics = () => {
+      initGA();
+      handleRoute();
+    };
 
+    // Nothing is loaded before the visitor accepts analytics cookies.
+    if (getConsent() === 'granted') startAnalytics();
+
+    const onConsentChange = (event: Event) => {
+      const value = (event as CustomEvent<ConsentValue>).detail;
+      if (value === 'granted') startAnalytics();
+    };
+
+    window.addEventListener(CONSENT_EVENT, onConsentChange);
     window.addEventListener('hashchange', handleRoute);
-    return () => window.removeEventListener('hashchange', handleRoute);
+    return () => {
+      window.removeEventListener(CONSENT_EVENT, onConsentChange);
+      window.removeEventListener('hashchange', handleRoute);
+    };
   }, []);
 
   return (
@@ -49,6 +63,7 @@ function App() {
           <Contact />
         </main>
         <Footer />
+        <CookieBanner />
       </div>
     </div>
   );
