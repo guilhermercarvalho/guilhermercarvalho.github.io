@@ -9,7 +9,7 @@ export default {
       line1: 'Construindo',
       line2: 'experiências',
       line3: 'digitais.',
-      role: 'Desenvolvedor Full‑stack',
+      role: 'Engenheiro Backend',
       cta1: 'Ver projetos',
       cta2: 'Contato',
       location: 'Localização',
@@ -23,25 +23,25 @@ export default {
       view: 'Ver Projeto',
       loadError: 'Falha ao carregar projetos. Tente novamente mais tarde.',
       proj1: {
-        title: 'Sistema de Gerenciamento de BD',
-        desc: 'Interface web para administração de bancos de dados relacionais.',
+        title: 'Track Land',
+        desc: 'Microsserviços de ordens de serviço e estoque integrados por eventos, com outbox transacional e idempotência.',
       },
       proj2: {
-        title: 'Venda de Carros',
-        desc: 'Plataforma de anúncio e gestão de veículos com arquitetura MVC.',
+        title: 'Portfólio Pessoal',
+        desc: 'Site bilíngue com React, Vite e Tailwind, tema claro/escuro e deploy automático via GitHub Actions.',
       },
       proj3: {
-        title: 'RESTful API de Estudantes',
-        desc: 'API REST documentada com Swagger para gerenciamento de estudantes.',
+        title: 'Produtor-Consumidor',
+        desc: 'Simulação interativa de concorrência em torno de um buffer limitado.',
       },
       proj4: {
-        title: 'Produtor-Consumidor',
-        desc: 'Simulação de concorrência com threads e sincronização em Java.',
+        title: 'RESTful API de Estudantes',
+        desc: 'API REST documentada com Swagger para gerenciamento de estudantes.',
       },
     },
     about: {
       title: 'Sobre Mim',
-      text: 'Sou um desenvolvedor full‑stack com foco em criar soluções web eficientes e escaláveis. Minha abordagem combina um design limpo com um código robusto, sempre buscando a melhor experiência para o usuário. Atualmente, exploro o ecossistema React/Node.js e tenho um interesse especial por arquitetura de software.',
+      text: 'Trabalho com sistemas distribuídos em TypeScript/NestJS sobre PostgreSQL e RabbitMQ, cuidando do que costuma quebrar em produção: idempotência, outbox transacional, dead letters e reconciliação. Gosto de serviços observáveis — OpenTelemetry, Prometheus/Grafana e SLOs — e de testes que pegam regressão de verdade: Testcontainers, contratos Pact e gates de performance com k6. Também construo a interface quando o produto pede: React, TypeScript e Tailwind.',
     },
     contact: {
       title: 'Vamos conversar',

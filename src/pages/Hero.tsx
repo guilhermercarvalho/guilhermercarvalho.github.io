@@ -2,7 +2,7 @@ import { MapPin, Code2, Share2, Github, Linkedin, Mail, ArrowRight, MessageCircl
 import { useTranslation } from 'react-i18next';
 import { person } from '../data/person';
 
-const technologies = ['TypeScript', 'React', 'Node.js', 'Python', 'PostgreSQL'];
+const technologies = ['TypeScript', 'NestJS', 'PostgreSQL', 'RabbitMQ', 'Docker'];
 
 export function Hero() {
   const { t, i18n } = useTranslation();

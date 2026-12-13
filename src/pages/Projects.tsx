@@ -118,10 +118,10 @@ export function Projects() {
 
 function getProjectKey(name: string): string {
   const map: Record<string, string> = {
-    'ufms-lbd-web-sgbd': 'proj1',
-    'ufms-apsoo-venda-carros': 'proj2',
-    'ufms-tdsoft-restful-students': 'proj3',
-    'producer-consumer-hid': 'proj4',
+    'technical-test_track-land': 'proj1',
+    'guilhermercarvalho.github.io': 'proj2',
+    'producer-consumer-hid': 'proj3',
+    'ufms-tdsoft-restful-students': 'proj4',
   };
   return map[name] || 'proj1';
 }

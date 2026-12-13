@@ -9,7 +9,7 @@ export default {
       line1: 'Crafting digital',
       line2: 'experiences',
       line3: 'with code.',
-      role: 'Full‑stack Developer',
+      role: 'Backend Engineer',
       cta1: 'View work',
       cta2: 'Contact',
       location: 'Based in',
@@ -23,25 +23,25 @@ export default {
       view: 'View Project',
       loadError: 'Failed to load projects. Please try again later.',
       proj1: {
-        title: 'Database Management System',
-        desc: 'Web interface for relational database administration.',
+        title: 'Track Land',
+        desc: 'Order and stock microservices integrated through events, with transactional outbox and idempotency.',
       },
       proj2: {
-        title: 'Car Sales Platform',
-        desc: 'Vehicle listing and management platform using MVC architecture.',
+        title: 'Personal Portfolio',
+        desc: 'Bilingual site built with React, Vite and Tailwind, light/dark themes and automated deploys via GitHub Actions.',
       },
       proj3: {
-        title: 'RESTful Student API',
-        desc: 'REST API with Swagger documentation for student management.',
+        title: 'Producer-Consumer',
+        desc: 'Interactive concurrency simulation around a bounded buffer.',
       },
       proj4: {
-        title: 'Producer-Consumer',
-        desc: 'Concurrency simulation with threads and synchronization in Java.',
+        title: 'RESTful Student API',
+        desc: 'REST API with Swagger documentation for student management.',
       },
     },
     about: {
       title: 'About Me',
-      text: "I'm a full‑stack developer focused on building efficient and scalable web solutions. My approach combines clean design with robust code, always aiming for the best user experience. Currently, I'm exploring the React/Node.js ecosystem and have a special interest in software architecture.",
+      text: "I build distributed systems in TypeScript/NestJS on top of PostgreSQL and RabbitMQ, handling what usually breaks in production: idempotency, transactional outbox, dead letters and reconciliation. I like services that are observable — OpenTelemetry, Prometheus/Grafana and SLOs — and tests that actually catch regressions: Testcontainers, Pact contracts and k6 performance gates. I also build the interface when the product calls for it: React, TypeScript and Tailwind.",
     },
     contact: {
       title: 'Get in touch',

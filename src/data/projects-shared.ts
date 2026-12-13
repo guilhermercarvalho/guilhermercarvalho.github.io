@@ -12,21 +12,22 @@ interface RepoInfoFallback {
 
 const PLACEHOLDER_IMAGE = 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=600';
 
+// Order matters: the first four entries are the cards rendered on the site.
 export const projectShared: Record<string, RepoInfo> = {
-  'ufms-lbd-web-sgbd': {
-    title: 'Sistema de Gerenciamento de Bancos de Dados',
+  'technical-test_track-land': {
+    title: 'Track Land',
     blogPost: null,
     imageUrl: 'https://images.unsplash.com/photo-1604335398980-ededcadcc37d',
+  },
+  'guilhermercarvalho.github.io': {
+    title: 'Portfólio Pessoal',
+    blogPost: null,
+    imageUrl: 'https://images.unsplash.com/photo-1517180102446-f3ece451e9d8',
   },
   'producer-consumer-hid': {
     title: 'Produtor-Consumidor',
     blogPost: null,
     imageUrl: 'https://images.unsplash.com/photo-1642516303080-431f6681f864',
-  },
-  'ufms-apsoo-venda-carros': {
-    title: 'Venda de Carros',
-    blogPost: null,
-    imageUrl: 'https://images.unsplash.com/photo-1495435229349-e86db7bfa013',
   },
   'ufms-tdsoft-restful-students': {
     title: 'RESTful API de Estudantes',
