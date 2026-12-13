@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2026-12-13T03:15:12.272Z",
+  "user": "guilhermercarvalho",
+  "source": "github-search",
+  "count": 6,
+  "items": [
+    {
+      "repo": "vesaias/JobNavigator",
+      "repoUrl": "https://github.com/vesaias/JobNavigator",
+      "title": "Keep SSRF DNS validation off the event loop",
+      "number": 59,
+      "url": "https://github.com/vesaias/JobNavigator/pull/59",
+      "mergedAt": "2026-11-23T17:03:08Z",
+      "additions": 95,
+      "deletions": 9,
+      "changedFiles": 5,
+      "language": "Python",
+      "stars": 213
+    },
+    {
+      "repo": "LibreSign/libresign",
+      "repoUrl": "https://github.com/LibreSign/libresign",
+      "title": "feat: setup check implementation",
+      "number": 7070,
+      "url": "https://github.com/LibreSign/libresign/pull/7070",
+      "mergedAt": "2026-06-28T20:20:32Z",
+      "additions": 2782,
+      "deletions": 707,
+      "changedFiles": 32,
+      "language": "PHP",
+      "stars": 850
+    },
+    {
+      "repo": "LibreSign/libresign",
+      "repoUrl": "https://github.com/LibreSign/libresign",
+      "title": "chore: move tasks to the end of UI session",
+      "number": 7086,
+      "url": "https://github.com/LibreSign/libresign/pull/7086",
+      "mergedAt": "2026-03-05T03:55:36Z",
+      "additions": 4,
+      "deletions": 4,
+      "changedFiles": 1,
+      "language": "PHP",
+      "stars": 850
+    },
+    {
+      "repo": "LibreSign/libresign",
+      "repoUrl": "https://github.com/LibreSign/libresign",
+      "title": "chore: refactor pull request template for better structure and guidance",
+      "number": 7072,
+      "url": "https://github.com/LibreSign/libresign/pull/7072",
+      "mergedAt": "2026-03-05T03:14:13Z",
+      "additions": 85,
+      "deletions": 27,
+      "changedFiles": 1,
+      "language": "PHP",
+      "stars": 850
+    },
+    {
+      "repo": "MarioCarvalhoBr/easybash",
+      "repoUrl": "https://github.com/MarioCarvalhoBr/easybash",
+      "title": "Adição do script aos binários do usuário.",
+      "number": 1,
+      "url": "https://github.com/MarioCarvalhoBr/easybash/pull/1",
+      "mergedAt": "2019-05-27T04:35:29Z",
+      "additions": 22,
+      "deletions": 31,
+      "changedFiles": 2,
+      "language": "Shell",
+      "stars": 2
+    },
+    {
+      "repo": "rafael-junio/Padaria-Trem-Bom-So",
+      "repoUrl": "https://github.com/rafael-junio/Padaria-Trem-Bom-So",
+      "title": "Testes",
+      "number": 1,
+      "url": "https://github.com/rafael-junio/Padaria-Trem-Bom-So/pull/1",
+      "mergedAt": "2018-10-09T01:36:17Z",
+      "additions": 142,
+      "deletions": 107,
+      "changedFiles": 4,
+      "language": "Java",
+      "stars": 0
+    }
+  ]
+}

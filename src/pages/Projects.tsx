@@ -1,15 +1,14 @@
 import { useEffect, useState } from 'react';
 import { ExternalLink } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { GitHubProject } from '../types/github';
-import { fetchProjects } from '../data/github-api';
+import { fetchProjects, type ProjectSummary } from '../data/github-api';
 import { getProjectInfo } from '../data/projects-shared';
 
 const MAX_PROJECTS = 4;
 
 export function Projects() {
   const { t } = useTranslation();
-  const [projects, setProjects] = useState<GitHubProject[]>([]);
+  const [projects, setProjects] = useState<ProjectSummary[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
@@ -61,7 +60,11 @@ export function Projects() {
         <div className="grid gap-8 md:grid-cols-2">
           {projects.map((project) => {
             const info = getProjectInfo(project.name);
-            const tags = Object.keys(project.programmingLanguages || {}).slice(0, 3);
+            const tags = Object.entries(project.programmingLanguages || {})
+              .filter(([language]) => !['Dockerfile', 'Makefile'].includes(language))
+              .sort(([, a], [, b]) => b - a)
+              .slice(0, 3)
+              .map(([language]) => language);
 
             return (
               <div
