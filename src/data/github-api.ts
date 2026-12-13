@@ -12,7 +12,7 @@ interface ProjectsPayload {
 }
 
 const CACHE_TTL = 60 * 60 * 1000; // 1 hora
-const CACHE_KEY = 'portfolio_projects_cache_v2';
+const CACHE_KEY = 'portfolio_projects_cache_v3';
 const DATA_URL = `${import.meta.env.BASE_URL}api/projects.json`;
 
 /**

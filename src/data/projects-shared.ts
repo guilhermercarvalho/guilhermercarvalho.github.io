@@ -1,12 +1,10 @@
 import featured from './featured.json';
 
 export interface FeaturedInfo {
-  imageUrl: string;
+  imageUrl: string | null;
   stack: string[];
   demo: string | null;
 }
-
-const FALLBACK_IMAGE = '/covers/trackland.svg';
 
 const byRepo = new Map(
   featured.map((item) => [
@@ -27,7 +25,7 @@ const byRepo = new Map(
 export const getFeaturedInfo = (repoName: string): FeaturedInfo => {
   return (
     byRepo.get(repoName) ?? {
-      imageUrl: FALLBACK_IMAGE,
+      imageUrl: null,
       stack: [],
       demo: null,
     }

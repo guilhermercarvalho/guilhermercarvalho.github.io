@@ -78,14 +78,16 @@ export function Projects() {
                 key={project.name}
                 className="flex flex-col rounded-3xl bg-white dark:bg-neutral-900 shadow-sm hover:shadow-md transition-shadow overflow-hidden border border-neutral-200/50 dark:border-neutral-700/50"
               >
-                <img
-                  src={info.imageUrl}
-                  alt={`${title} — ${description}`}
-                  width={1200}
-                  height={800}
-                  loading="lazy"
-                  className="w-full aspect-[3/2] object-cover"
-                />
+                {info.imageUrl && (
+                  <img
+                    src={info.imageUrl}
+                    alt={`${title} — ${description}`}
+                    width={1200}
+                    height={800}
+                    loading="lazy"
+                    className="w-full aspect-[3/2] object-cover"
+                  />
+                )}
                 <div className="p-6 flex flex-col flex-1">
                   <h3 className="text-xl font-semibold text-neutral-900 dark:text-white">
                     {title}
