@@ -9,6 +9,7 @@
     "build": "vite build",
     "build:clean": "rm -rf dist",
     "dev": "vite",
+    "data": "node scripts/generate-github-data.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

@@ -2,6 +2,7 @@ export default {
   translation: {
     navigation: {
       work: 'Work',
+      contributions: 'Open Source',
       about: 'About',
       contact: 'Contact',
     },
@@ -38,6 +39,11 @@ export default {
         title: 'RESTful Student API',
         desc: 'REST API with Swagger documentation for student management.',
       },
+    },
+    contributions: {
+      title: 'Open Source contributions',
+      subtitle: 'My pull requests already merged into repositories I do not own.',
+      viewPr: 'View PR',
     },
     about: {
       title: 'About Me',
