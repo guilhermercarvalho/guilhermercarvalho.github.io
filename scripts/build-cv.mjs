@@ -42,6 +42,35 @@ function render(lang) {
     )
     .join('');
 
+  const experience = cv.experience
+    .map(
+      (job) => `
+      <div class="job">
+        <div class="job-head">
+          <h3>${escape(job.title[lang])} <span class="company">· ${escape(job.company)}</span></h3>
+          <span class="date">${escape(job.date[lang])}</span>
+        </div>
+        <p class="meta">${escape(job.location[lang])}</p>
+        <ul>
+          ${job.bullets[lang].map((bullet) => `<li>${escape(bullet)}</li>`).join('\n          ')}
+        </ul>
+      </div>`
+    )
+    .join('');
+
+  const education = cv.education[lang]
+    .map(
+      (item) => `
+      <div class="edu">
+        <div class="job-head">
+          <h3>${escape(item.degree)}</h3>
+          <span class="date">${escape(item.meta)}</span>
+        </div>
+        <p class="meta">${escape(item.school)}</p>
+      </div>`
+    )
+    .join('');
+
   const oss = cv.openSource[lang]
     .map(
       (item) => `<li><strong>${escape(item.title)}</strong> — ${escape(item.repo)} ${escape(item.num)}
@@ -80,6 +109,12 @@ function render(lang) {
   dt { font-weight: 600; }
   dd { margin: 0; color: #374151; }
   section { break-inside: avoid; }
+  .job, .edu { margin-bottom: 7px; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .job-head h3 { margin: 0; font-size: 10.4pt; }
+  .job-head .company { font-weight: 500; color: #374151; }
+  .job-head .date { font-size: 8.8pt; color: #4b5563; white-space: nowrap; }
+  .job .meta, .edu .meta { font-size: 8.7pt; color: #6b7280; }
   .project { margin-bottom: 7px; }
   .project h3 { margin: 0 0 3px; font-size: 10.8pt; }
   .stack { font-weight: 400; font-size: 8.8pt; color: #6b7280; }
@@ -120,6 +155,11 @@ function render(lang) {
     </section>
 
     <section>
+      <h2>${escape(labels.experience)}</h2>
+      ${experience}
+    </section>
+
+    <section>
       <h2>${escape(labels.skills)}</h2>
       <dl>
         ${skills}
@@ -136,6 +176,11 @@ function render(lang) {
       <ul class="oss">
         ${oss}
       </ul>
+    </section>
+
+    <section>
+      <h2>${escape(labels.education)}</h2>
+      ${education}
     </section>
 
     <section>

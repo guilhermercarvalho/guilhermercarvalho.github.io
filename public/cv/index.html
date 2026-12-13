@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Guilherme Carvalho — Engenheiro Backend · Sistemas Distribuídos</title>
-<meta name="description" content="Engenheiro backend focado em sistemas distribuídos: serviços que continuam corretos quando uma mensagem é entregue duas vezes, o broker reinicia ou uma reserva expira. Trabalho com TypeScript/NestJS sobre PostgreSQL e RabbitMQ, incluindo outbox transacional, idempotência, dead letters e reconciliação. Observabilidade com OpenTelemetry, Prometheus/Grafana e SLOs; testes com Testcontainers, contratos Pact e gates de performance com k6." />
+<title>Guilherme Carvalho — Desenvolvedor Full Stack · Backend &amp; Sistemas Distribuídos</title>
+<meta name="description" content="Desenvolvedor full stack com 5+ anos, com foco em backend, construindo e operando sistemas em produção. Trabalho de ponta a ponta: modelagem de dados, APIs, mensageria e a infraestrutura que mantém tudo rodando. Experiência em modernização de legado, em um sistema crítico sobre Oracle e na stack completa de uma operação de varejo. Nos últimos projetos, outbox transacional, idempotência, observabilidade e testes de contrato." />
 <link rel="alternate" hreflang="en" href="en.html" />
 <style>
   :root { color-scheme: light; }
@@ -29,6 +29,12 @@
   dt { font-weight: 600; }
   dd { margin: 0; color: #374151; }
   section { break-inside: avoid; }
+  .job, .edu { margin-bottom: 7px; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .job-head h3 { margin: 0; font-size: 10.4pt; }
+  .job-head .company { font-weight: 500; color: #374151; }
+  .job-head .date { font-size: 8.8pt; color: #4b5563; white-space: nowrap; }
+  .job .meta, .edu .meta { font-size: 8.7pt; color: #6b7280; }
   .project { margin-bottom: 7px; }
   .project h3 { margin: 0 0 3px; font-size: 10.8pt; }
   .stack { font-weight: 400; font-size: 8.8pt; color: #6b7280; }
@@ -55,7 +61,7 @@
   <main>
     <header>
       <h1>Guilherme Carvalho</h1>
-      <p class="role">Engenheiro Backend · Sistemas Distribuídos</p>
+      <p class="role">Desenvolvedor Full Stack · Backend &amp; Sistemas Distribuídos</p>
       <p class="contact">
         Franca, SP, Brasil · remoto (UTC-3) · <a href="mailto:dev.gcarvalho@gmail.com">dev.gcarvalho@gmail.com</a> ·
         <a href="https://guilhermercarvalho.github.io">guilhermercarvalho.github.io</a> · <a href="https://github.com/guilhermercarvalho">github.com/guilhermercarvalho</a> ·
@@ -65,18 +71,71 @@
 
     <section>
       <h2>Perfil</h2>
-      <p>Engenheiro backend focado em sistemas distribuídos: serviços que continuam corretos quando uma mensagem é entregue duas vezes, o broker reinicia ou uma reserva expira. Trabalho com TypeScript/NestJS sobre PostgreSQL e RabbitMQ, incluindo outbox transacional, idempotência, dead letters e reconciliação. Observabilidade com OpenTelemetry, Prometheus/Grafana e SLOs; testes com Testcontainers, contratos Pact e gates de performance com k6.</p>
+      <p>Desenvolvedor full stack com 5+ anos, com foco em backend, construindo e operando sistemas em produção. Trabalho de ponta a ponta: modelagem de dados, APIs, mensageria e a infraestrutura que mantém tudo rodando. Experiência em modernização de legado, em um sistema crítico sobre Oracle e na stack completa de uma operação de varejo. Nos últimos projetos, outbox transacional, idempotência, observabilidade e testes de contrato.</p>
+    </section>
+
+    <section>
+      <h2>Experiência</h2>
+      
+      <div class="job">
+        <div class="job-head">
+          <h3>Desenvolvedor Full Stack <span class="company">· Freelance · Nossa Ótica</span></h3>
+          <span class="date">jan 2024 – atual</span>
+        </div>
+        <p class="meta">Franca, SP · remoto</p>
+        <ul>
+          <li>Assumi toda a stack de uma operação de varejo em vez de assinar mais um SaaS: identidade self-hosted (Nextcloud, Authelia, LDAP), arquivos e backup com restore testado, não apenas agendado.</li>
+          <li>PDV e analytics em caminhos separados do site e da fila de atendimento, para uma consulta pesada de relatório não derrubar a operação de vendas.</li>
+          <li>Automações em Python (CLI e API REST) para conferência de notas e políticas de desconto; plataforma de campanhas em React/FastAPI.</li>
+          <li>Arquitetura da nova plataforma com Turborepo, NestJS, React, PostgreSQL, Redis e MongoDB.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h3>Desenvolvedor Full Stack <span class="company">· EddyData Tecnologia e Gestão</span></h3>
+          <span class="date">fev 2023 – ago 2024</span>
+        </div>
+        <p class="meta">Franca, SP</p>
+        <ul>
+          <li>Migrei um sistema legado Java módulo a módulo, com o legado ainda servindo leitura, porque não havia janela de downtime; cada módulo só era trocado após paridade demonstrável.</li>
+          <li>Padronizei ambientes com Docker e cluster Swarm interno; provisionamento com Ansible reduziu o setup de uma máquina nova de 8 horas para 15 minutos.</li>
+          <li>Reduzi o bundle da aplicação Angular em 40% otimizando barrel files, acelerando a publicação de versões em homologação.</li>
+          <li>Mantive o legado Java (Firebird e SQL Server) durante a transição, com testes, CI/CD e monitoramento Prometheus/Grafana.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h3>Desenvolvedor Java <span class="company">· Objective</span></h3>
+          <span class="date">nov 2021 – dez 2022</span>
+        </div>
+        <p class="meta">Maringá, PR</p>
+        <ul>
+          <li>Priorizei diagnóstico de código e de queries Oracle antes de novas features: o gargalo estava em rotinas específicas, e empilhar features sobre uma query lenta só espalharia o problema.</li>
+          <li>Rotinas críticas com menor tempo de resposta; correções validadas com testes funcionais e de integração antes de produção.</li>
+          <li>Suporte a incidentes em produção e documentação técnica para usuários e time.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h3>Desenvolvedor de Software <span class="company">· EddyData Tecnologia e Gestão</span></h3>
+          <span class="date">jul 2021 – nov 2021</span>
+        </div>
+        <p class="meta">Franca, SP</p>
+        <ul>
+          <li>Manutenção de sistema legado e migração web: features full stack em Java, TypeScript, Express, Angular e PostgreSQL.</li>
+        </ul>
+      </div>
     </section>
 
     <section>
       <h2>Competências</h2>
       <dl>
-        <dt>Linguagens</dt><dd>TypeScript, Java, Python, PHP, Shell</dd>
-        <dt>Backend</dt><dd>Node.js, NestJS, REST, RabbitMQ, Redis</dd>
-        <dt>Dados</dt><dd>PostgreSQL, MySQL, SQL</dd>
-        <dt>Infra &amp; CI/CD</dt><dd>Docker, Podman, GitHub Actions, Linux, Ansible</dd>
+        <dt>Backend</dt><dd>Node.js, NestJS, TypeScript, Java (Spring Boot), Python (Flask), REST, RabbitMQ</dd>
+        <dt>Dados</dt><dd>PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis</dd>
+        <dt>Frontend</dt><dd>React, Angular, TypeScript, Vite, Tailwind CSS</dd>
+        <dt>Infra &amp; CI/CD</dt><dd>Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux</dd>
         <dt>Observabilidade</dt><dd>OpenTelemetry, Prometheus, Grafana, Loki, SLOs</dd>
-        <dt>Frontend</dt><dd>React, Vite, Tailwind CSS</dd>
+        <dt>Testes</dt><dd>Jest, Testcontainers, Pact, k6</dd>
       </dl>
     </section>
 
@@ -98,7 +157,6 @@
         <ul>
           <li>Simulador interativo de concorrência em torno de um buffer limitado, com demo pública.</li>
           <li>Interface expõe fila, bloqueio e backpressure em tempo real, em vez de esconder o problema atrás de logs.</li>
-          <li>Núcleo em Python com lint (flake8, black, mypy) e testes com pytest.</li>
         </ul>
         <p class="project-link"><a href="https://guilhermercarvalho.github.io/producer-consumer-hid/">guilhermercarvalho.github.io/producer-consumer-hid</a></p>
       </article>
@@ -119,13 +177,32 @@
     </section>
 
     <section>
+      <h2>Formação</h2>
+      
+      <div class="edu">
+        <div class="job-head">
+          <h3>Análise de Sistemas de Computação — incompleto</h3>
+          <span class="date">Campo Grande, MS · 2018 – 2022</span>
+        </div>
+        <p class="meta">Universidade Federal de Mato Grosso do Sul (UFMS)</p>
+      </div>
+      <div class="edu">
+        <div class="job-head">
+          <h3>Bolsista PET Sistemas — UFMS</h3>
+          <span class="date">Atividade acadêmica</span>
+        </div>
+        <p class="meta">APIs REST, clusters Linux e monitoramento</p>
+      </div>
+    </section>
+
+    <section>
       <h2>Idiomas</h2>
       <p>Português — nativo · Inglês — profissional</p>
     </section>
 
     <section>
       <h2>Disponibilidade</h2>
-      <p>Aberto a oportunidades remotas. Experiência profissional e formação no LinkedIn.</p>
+      <p>Aberto a oportunidades remotas. Experiência completa e recomendações no LinkedIn.</p>
     </section>
   </main>
 

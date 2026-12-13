@@ -9,29 +9,129 @@
     "en": "Franca, SP, Brazil · remote (UTC-3)"
   },
   "role": {
-    "pt-BR": "Engenheiro Backend · Sistemas Distribuídos",
-    "en": "Backend Engineer · Distributed Systems"
+    "pt-BR": "Desenvolvedor Full Stack · Backend & Sistemas Distribuídos",
+    "en": "Full Stack Developer · Backend & Distributed Systems"
   },
   "profile": {
-    "pt-BR": "Engenheiro backend focado em sistemas distribuídos: serviços que continuam corretos quando uma mensagem é entregue duas vezes, o broker reinicia ou uma reserva expira. Trabalho com TypeScript/NestJS sobre PostgreSQL e RabbitMQ, incluindo outbox transacional, idempotência, dead letters e reconciliação. Observabilidade com OpenTelemetry, Prometheus/Grafana e SLOs; testes com Testcontainers, contratos Pact e gates de performance com k6.",
-    "en": "Backend engineer focused on distributed systems: services that stay correct when a message is delivered twice, the broker restarts or a reservation expires. I work with TypeScript/NestJS on top of PostgreSQL and RabbitMQ, including transactional outbox, idempotency, dead letters and reconciliation. Observability with OpenTelemetry, Prometheus/Grafana and SLOs; testing with Testcontainers, Pact contracts and k6 performance gates."
+    "pt-BR": "Desenvolvedor full stack com 5+ anos, com foco em backend, construindo e operando sistemas em produção. Trabalho de ponta a ponta: modelagem de dados, APIs, mensageria e a infraestrutura que mantém tudo rodando. Experiência em modernização de legado, em um sistema crítico sobre Oracle e na stack completa de uma operação de varejo. Nos últimos projetos, outbox transacional, idempotência, observabilidade e testes de contrato.",
+    "en": "Full stack developer with 5+ years, backend-leaning, building and operating production systems. I work end to end: data modeling, APIs, messaging and the infrastructure that keeps it running. Experience with legacy modernization, a critical Oracle system and the whole stack of a retail operation. Recent work covers transactional outbox, idempotency, observability and contract testing."
   },
   "skills": {
     "pt-BR": [
-      { "label": "Linguagens", "value": "TypeScript, Java, Python, PHP, Shell" },
-      { "label": "Backend", "value": "Node.js, NestJS, REST, RabbitMQ, Redis" },
-      { "label": "Dados", "value": "PostgreSQL, MySQL, SQL" },
-      { "label": "Infra & CI/CD", "value": "Docker, Podman, GitHub Actions, Linux, Ansible" },
+      { "label": "Backend", "value": "Node.js, NestJS, TypeScript, Java (Spring Boot), Python (Flask), REST, RabbitMQ" },
+      { "label": "Dados", "value": "PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis" },
+      { "label": "Frontend", "value": "React, Angular, TypeScript, Vite, Tailwind CSS" },
+      { "label": "Infra & CI/CD", "value": "Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux" },
       { "label": "Observabilidade", "value": "OpenTelemetry, Prometheus, Grafana, Loki, SLOs" },
-      { "label": "Frontend", "value": "React, Vite, Tailwind CSS" }
+      { "label": "Testes", "value": "Jest, Testcontainers, Pact, k6" }
     ],
     "en": [
-      { "label": "Languages", "value": "TypeScript, Java, Python, PHP, Shell" },
-      { "label": "Backend", "value": "Node.js, NestJS, REST, RabbitMQ, Redis" },
-      { "label": "Data", "value": "PostgreSQL, MySQL, SQL" },
-      { "label": "Infra & CI/CD", "value": "Docker, Podman, GitHub Actions, Linux, Ansible" },
+      { "label": "Backend", "value": "Node.js, NestJS, TypeScript, Java (Spring Boot), Python (Flask), REST, RabbitMQ" },
+      { "label": "Data", "value": "PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis" },
+      { "label": "Frontend", "value": "React, Angular, TypeScript, Vite, Tailwind CSS" },
+      { "label": "Infra & CI/CD", "value": "Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux" },
       { "label": "Observability", "value": "OpenTelemetry, Prometheus, Grafana, Loki, SLOs" },
-      { "label": "Frontend", "value": "React, Vite, Tailwind CSS" }
+      { "label": "Testing", "value": "Jest, Testcontainers, Pact, k6" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Freelance · Nossa Ótica",
+      "title": { "pt-BR": "Desenvolvedor Full Stack", "en": "Full Stack Developer" },
+      "date": { "pt-BR": "jan 2024 – atual", "en": "Jan 2024 – Present" },
+      "location": { "pt-BR": "Franca, SP · remoto", "en": "Franca, SP · remote" },
+      "bullets": {
+        "pt-BR": [
+          "Assumi toda a stack de uma operação de varejo em vez de assinar mais um SaaS: identidade self-hosted (Nextcloud, Authelia, LDAP), arquivos e backup com restore testado, não apenas agendado.",
+          "PDV e analytics em caminhos separados do site e da fila de atendimento, para uma consulta pesada de relatório não derrubar a operação de vendas.",
+          "Automações em Python (CLI e API REST) para conferência de notas e políticas de desconto; plataforma de campanhas em React/FastAPI.",
+          "Arquitetura da nova plataforma com Turborepo, NestJS, React, PostgreSQL, Redis e MongoDB."
+        ],
+        "en": [
+          "Took over the whole stack of a retail operation instead of signing up for one more SaaS: self-hosted identity (Nextcloud, Authelia, LDAP), files and backups with a tested restore, not just a schedule.",
+          "POS and analytics as separate paths from the site and the support queue, so a heavy reporting query cannot take down the sales operation.",
+          "Python automation (CLI and REST API) for invoice checks and discount policies; a campaign platform in React/FastAPI.",
+          "Architected the new platform with Turborepo, NestJS, React, PostgreSQL, Redis and MongoDB."
+        ]
+      }
+    },
+    {
+      "company": "EddyData Tecnologia e Gestão",
+      "title": { "pt-BR": "Desenvolvedor Full Stack", "en": "Full Stack Developer" },
+      "date": { "pt-BR": "fev 2023 – ago 2024", "en": "Feb 2023 – Aug 2024" },
+      "location": { "pt-BR": "Franca, SP", "en": "Franca, SP, Brazil" },
+      "bullets": {
+        "pt-BR": [
+          "Migrei um sistema legado Java módulo a módulo, com o legado ainda servindo leitura, porque não havia janela de downtime; cada módulo só era trocado após paridade demonstrável.",
+          "Padronizei ambientes com Docker e cluster Swarm interno; provisionamento com Ansible reduziu o setup de uma máquina nova de 8 horas para 15 minutos.",
+          "Reduzi o bundle da aplicação Angular em 40% otimizando barrel files, acelerando a publicação de versões em homologação.",
+          "Mantive o legado Java (Firebird e SQL Server) durante a transição, com testes, CI/CD e monitoramento Prometheus/Grafana."
+        ],
+        "en": [
+          "Migrated a legacy Java system module by module while it kept serving reads, since there was no downtime window; each module was only switched after demonstrable parity.",
+          "Standardized environments with Docker and an internal Swarm cluster; Ansible provisioning cut new-machine setup from 8 hours to 15 minutes.",
+          "Cut the Angular bundle by 40% by optimizing barrel files, speeding up releases to staging.",
+          "Kept the Java legacy (Firebird and SQL Server) running during the transition, with tests, CI/CD and Prometheus/Grafana monitoring."
+        ]
+      }
+    },
+    {
+      "company": "Objective",
+      "title": { "pt-BR": "Desenvolvedor Java", "en": "Java Developer" },
+      "date": { "pt-BR": "nov 2021 – dez 2022", "en": "Nov 2021 – Dec 2022" },
+      "location": { "pt-BR": "Maringá, PR", "en": "Maringá, PR, Brazil" },
+      "bullets": {
+        "pt-BR": [
+          "Priorizei diagnóstico de código e de queries Oracle antes de novas features: o gargalo estava em rotinas específicas, e empilhar features sobre uma query lenta só espalharia o problema.",
+          "Rotinas críticas com menor tempo de resposta; correções validadas com testes funcionais e de integração antes de produção.",
+          "Suporte a incidentes em produção e documentação técnica para usuários e time."
+        ],
+        "en": [
+          "Prioritized code and Oracle query diagnosis before new features: the bottleneck was in specific routines, and stacking features on a slow query would only spread the problem.",
+          "Critical routines with lower response time; fixes validated with functional and integration tests before production.",
+          "Production incident support and technical documentation for users and the team."
+        ]
+      }
+    },
+    {
+      "company": "EddyData Tecnologia e Gestão",
+      "title": { "pt-BR": "Desenvolvedor de Software", "en": "Software Developer" },
+      "date": { "pt-BR": "jul 2021 – nov 2021", "en": "Jul 2021 – Nov 2021" },
+      "location": { "pt-BR": "Franca, SP", "en": "Franca, SP, Brazil" },
+      "bullets": {
+        "pt-BR": [
+          "Manutenção de sistema legado e migração web: features full stack em Java, TypeScript, Express, Angular e PostgreSQL."
+        ],
+        "en": [
+          "Legacy system maintenance and web migration: full stack features in Java, TypeScript, Express, Angular and PostgreSQL."
+        ]
+      }
+    }
+  ],
+  "education": {
+    "pt-BR": [
+      {
+        "degree": "Análise de Sistemas de Computação — incompleto",
+        "school": "Universidade Federal de Mato Grosso do Sul (UFMS)",
+        "meta": "Campo Grande, MS · 2018 – 2022"
+      },
+      {
+        "degree": "Bolsista PET Sistemas — UFMS",
+        "school": "APIs REST, clusters Linux e monitoramento",
+        "meta": "Atividade acadêmica"
+      }
+    ],
+    "en": [
+      {
+        "degree": "Computer Systems Analysis — incomplete",
+        "school": "Universidade Federal de Mato Grosso do Sul (UFMS)",
+        "meta": "Campo Grande, MS · 2018 – 2022"
+      },
+      {
+        "degree": "PET Systems scholarship — UFMS",
+        "school": "REST APIs, Linux clusters and monitoring",
+        "meta": "Academic activity"
+      }
     ]
   },
   "projects": [
@@ -61,13 +161,11 @@
       "bullets": {
         "pt-BR": [
           "Simulador interativo de concorrência em torno de um buffer limitado, com demo pública.",
-          "Interface expõe fila, bloqueio e backpressure em tempo real, em vez de esconder o problema atrás de logs.",
-          "Núcleo em Python com lint (flake8, black, mypy) e testes com pytest."
+          "Interface expõe fila, bloqueio e backpressure em tempo real, em vez de esconder o problema atrás de logs."
         ],
         "en": [
           "Interactive concurrency simulator around a bounded buffer, with a public demo.",
-          "The UI exposes queueing, blocking and backpressure in real time instead of hiding the problem behind logs.",
-          "Python core with lint (flake8, black, mypy) and pytest tests."
+          "The UI exposes queueing, blocking and backpressure in real time instead of hiding the problem behind logs."
         ]
       }
     }
@@ -91,24 +189,28 @@
     "en": "Portuguese — native · English — professional"
   },
   "availability": {
-    "pt-BR": "Aberto a oportunidades remotas. Experiência profissional e formação no LinkedIn.",
-    "en": "Open to remote roles. Full work history and education on LinkedIn."
+    "pt-BR": "Aberto a oportunidades remotas. Experiência completa e recomendações no LinkedIn.",
+    "en": "Open to remote roles. Full work history and recommendations on LinkedIn."
   },
   "labels": {
     "pt-BR": {
       "profile": "Perfil",
+      "experience": "Experiência",
       "skills": "Competências",
       "projects": "Projetos selecionados",
       "openSource": "Open source (merges aceitos em repositórios de terceiros)",
+      "education": "Formação",
       "languages": "Idiomas",
       "availability": "Disponibilidade",
       "print": "Salvar como PDF"
     },
     "en": {
       "profile": "Profile",
+      "experience": "Experience",
       "skills": "Skills",
       "projects": "Selected projects",
       "openSource": "Open source (merged into third-party repositories)",
+      "education": "Education",
       "languages": "Languages",
       "availability": "Availability",
       "print": "Save as PDF"

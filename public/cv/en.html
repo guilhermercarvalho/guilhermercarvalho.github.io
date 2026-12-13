@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Guilherme Carvalho — Backend Engineer · Distributed Systems</title>
-<meta name="description" content="Backend engineer focused on distributed systems: services that stay correct when a message is delivered twice, the broker restarts or a reservation expires. I work with TypeScript/NestJS on top of PostgreSQL and RabbitMQ, including transactional outbox, idempotency, dead letters and reconciliation. Observability with OpenTelemetry, Prometheus/Grafana and SLOs; testing with Testcontainers, Pact contracts and k6 performance gates." />
+<title>Guilherme Carvalho — Full Stack Developer · Backend &amp; Distributed Systems</title>
+<meta name="description" content="Full stack developer with 5+ years, backend-leaning, building and operating production systems. I work end to end: data modeling, APIs, messaging and the infrastructure that keeps it running. Experience with legacy modernization, a critical Oracle system and the whole stack of a retail operation. Recent work covers transactional outbox, idempotency, observability and contract testing." />
 <link rel="alternate" hreflang="pt-BR" href="index.html" />
 <style>
   :root { color-scheme: light; }
@@ -29,6 +29,12 @@
   dt { font-weight: 600; }
   dd { margin: 0; color: #374151; }
   section { break-inside: avoid; }
+  .job, .edu { margin-bottom: 7px; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .job-head h3 { margin: 0; font-size: 10.4pt; }
+  .job-head .company { font-weight: 500; color: #374151; }
+  .job-head .date { font-size: 8.8pt; color: #4b5563; white-space: nowrap; }
+  .job .meta, .edu .meta { font-size: 8.7pt; color: #6b7280; }
   .project { margin-bottom: 7px; }
   .project h3 { margin: 0 0 3px; font-size: 10.8pt; }
   .stack { font-weight: 400; font-size: 8.8pt; color: #6b7280; }
@@ -55,7 +61,7 @@
   <main>
     <header>
       <h1>Guilherme Carvalho</h1>
-      <p class="role">Backend Engineer · Distributed Systems</p>
+      <p class="role">Full Stack Developer · Backend &amp; Distributed Systems</p>
       <p class="contact">
         Franca, SP, Brazil · remote (UTC-3) · <a href="mailto:dev.gcarvalho@gmail.com">dev.gcarvalho@gmail.com</a> ·
         <a href="https://guilhermercarvalho.github.io">guilhermercarvalho.github.io</a> · <a href="https://github.com/guilhermercarvalho">github.com/guilhermercarvalho</a> ·
@@ -65,18 +71,71 @@
 
     <section>
       <h2>Profile</h2>
-      <p>Backend engineer focused on distributed systems: services that stay correct when a message is delivered twice, the broker restarts or a reservation expires. I work with TypeScript/NestJS on top of PostgreSQL and RabbitMQ, including transactional outbox, idempotency, dead letters and reconciliation. Observability with OpenTelemetry, Prometheus/Grafana and SLOs; testing with Testcontainers, Pact contracts and k6 performance gates.</p>
+      <p>Full stack developer with 5+ years, backend-leaning, building and operating production systems. I work end to end: data modeling, APIs, messaging and the infrastructure that keeps it running. Experience with legacy modernization, a critical Oracle system and the whole stack of a retail operation. Recent work covers transactional outbox, idempotency, observability and contract testing.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      
+      <div class="job">
+        <div class="job-head">
+          <h3>Full Stack Developer <span class="company">· Freelance · Nossa Ótica</span></h3>
+          <span class="date">Jan 2024 – Present</span>
+        </div>
+        <p class="meta">Franca, SP · remote</p>
+        <ul>
+          <li>Took over the whole stack of a retail operation instead of signing up for one more SaaS: self-hosted identity (Nextcloud, Authelia, LDAP), files and backups with a tested restore, not just a schedule.</li>
+          <li>POS and analytics as separate paths from the site and the support queue, so a heavy reporting query cannot take down the sales operation.</li>
+          <li>Python automation (CLI and REST API) for invoice checks and discount policies; a campaign platform in React/FastAPI.</li>
+          <li>Architected the new platform with Turborepo, NestJS, React, PostgreSQL, Redis and MongoDB.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h3>Full Stack Developer <span class="company">· EddyData Tecnologia e Gestão</span></h3>
+          <span class="date">Feb 2023 – Aug 2024</span>
+        </div>
+        <p class="meta">Franca, SP, Brazil</p>
+        <ul>
+          <li>Migrated a legacy Java system module by module while it kept serving reads, since there was no downtime window; each module was only switched after demonstrable parity.</li>
+          <li>Standardized environments with Docker and an internal Swarm cluster; Ansible provisioning cut new-machine setup from 8 hours to 15 minutes.</li>
+          <li>Cut the Angular bundle by 40% by optimizing barrel files, speeding up releases to staging.</li>
+          <li>Kept the Java legacy (Firebird and SQL Server) running during the transition, with tests, CI/CD and Prometheus/Grafana monitoring.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h3>Java Developer <span class="company">· Objective</span></h3>
+          <span class="date">Nov 2021 – Dec 2022</span>
+        </div>
+        <p class="meta">Maringá, PR, Brazil</p>
+        <ul>
+          <li>Prioritized code and Oracle query diagnosis before new features: the bottleneck was in specific routines, and stacking features on a slow query would only spread the problem.</li>
+          <li>Critical routines with lower response time; fixes validated with functional and integration tests before production.</li>
+          <li>Production incident support and technical documentation for users and the team.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h3>Software Developer <span class="company">· EddyData Tecnologia e Gestão</span></h3>
+          <span class="date">Jul 2021 – Nov 2021</span>
+        </div>
+        <p class="meta">Franca, SP, Brazil</p>
+        <ul>
+          <li>Legacy system maintenance and web migration: full stack features in Java, TypeScript, Express, Angular and PostgreSQL.</li>
+        </ul>
+      </div>
     </section>
 
     <section>
       <h2>Skills</h2>
       <dl>
-        <dt>Languages</dt><dd>TypeScript, Java, Python, PHP, Shell</dd>
-        <dt>Backend</dt><dd>Node.js, NestJS, REST, RabbitMQ, Redis</dd>
-        <dt>Data</dt><dd>PostgreSQL, MySQL, SQL</dd>
-        <dt>Infra &amp; CI/CD</dt><dd>Docker, Podman, GitHub Actions, Linux, Ansible</dd>
+        <dt>Backend</dt><dd>Node.js, NestJS, TypeScript, Java (Spring Boot), Python (Flask), REST, RabbitMQ</dd>
+        <dt>Data</dt><dd>PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis</dd>
+        <dt>Frontend</dt><dd>React, Angular, TypeScript, Vite, Tailwind CSS</dd>
+        <dt>Infra &amp; CI/CD</dt><dd>Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux</dd>
         <dt>Observability</dt><dd>OpenTelemetry, Prometheus, Grafana, Loki, SLOs</dd>
-        <dt>Frontend</dt><dd>React, Vite, Tailwind CSS</dd>
+        <dt>Testing</dt><dd>Jest, Testcontainers, Pact, k6</dd>
       </dl>
     </section>
 
@@ -98,7 +157,6 @@
         <ul>
           <li>Interactive concurrency simulator around a bounded buffer, with a public demo.</li>
           <li>The UI exposes queueing, blocking and backpressure in real time instead of hiding the problem behind logs.</li>
-          <li>Python core with lint (flake8, black, mypy) and pytest tests.</li>
         </ul>
         <p class="project-link"><a href="https://guilhermercarvalho.github.io/producer-consumer-hid/">guilhermercarvalho.github.io/producer-consumer-hid</a></p>
       </article>
@@ -119,13 +177,32 @@
     </section>
 
     <section>
+      <h2>Education</h2>
+      
+      <div class="edu">
+        <div class="job-head">
+          <h3>Computer Systems Analysis — incomplete</h3>
+          <span class="date">Campo Grande, MS · 2018 – 2022</span>
+        </div>
+        <p class="meta">Universidade Federal de Mato Grosso do Sul (UFMS)</p>
+      </div>
+      <div class="edu">
+        <div class="job-head">
+          <h3>PET Systems scholarship — UFMS</h3>
+          <span class="date">Academic activity</span>
+        </div>
+        <p class="meta">REST APIs, Linux clusters and monitoring</p>
+      </div>
+    </section>
+
+    <section>
       <h2>Languages</h2>
       <p>Portuguese — native · English — professional</p>
     </section>
 
     <section>
       <h2>Availability</h2>
-      <p>Open to remote roles. Full work history and education on LinkedIn.</p>
+      <p>Open to remote roles. Full work history and recommendations on LinkedIn.</p>
     </section>
   </main>
 
