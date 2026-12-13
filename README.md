@@ -171,6 +171,7 @@ npm run lint
 │   ├── i18n/                  # translation resources (en, pt-BR)
 │   ├── lib/                   # analytics helper
 │   ├── pages/                 # components: Hero, Projects, Contributions, About, Contact, Header, Footer
+│   ├── types/                 # shared TypeScript interfaces
 │   ├── App.tsx
 │   ├── main.tsx
 │   └── index.css
