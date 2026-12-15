@@ -36,14 +36,14 @@
   },
   "experience": [
     {
-      "company": "Freelance · Nossa Ótica",
+      "company": "Freelance · Varejo",
       "title": { "pt-BR": "Desenvolvedor Full Stack", "en": "Full Stack Developer" },
       "date": { "pt-BR": "jan 2024 – atual", "en": "Jan 2024 – Present" },
       "location": { "pt-BR": "Franca, SP · remoto", "en": "Franca, SP · remote" },
       "bullets": {
         "pt-BR": [
           "Assumi toda a stack de uma operação de varejo em vez de assinar mais um SaaS: identidade self-hosted (Nextcloud, Authelia, LDAP), arquivos e backup com restore testado, não apenas agendado.",
-          "PDV e analytics em caminhos separados do site e da fila de atendimento, para uma consulta pesada de relatório não derrubar a operação de vendas.",
+          "PDV e analytics em caminhos separados do site e do suporte, para uma consulta pesada de relatório não derrubar a operação de vendas.",
           "Automações em Python (CLI e API REST) para conferência de notas e políticas de desconto; plataforma de campanhas em React/FastAPI.",
           "Arquitetura da nova plataforma com Turborepo, NestJS, React, PostgreSQL, Redis e MongoDB."
         ],
