@@ -3,12 +3,12 @@ import { Person } from "../types/person";
 export const person: Person = {
   name: 'Guilherme Carvalho',
   role: {
-    'pt-BR': 'Engenheiro Backend',
-    en: 'Backend Engineer'
+    'pt-BR': 'Engenheiro de Software · Backend, Full Stack, DevOps & Arquitetura',
+    en: 'Software Engineer · Backend, Full Stack, DevOps & Architecture'
   },
   description: {
-    'pt-BR': 'Engenheiro backend especializado em sistemas distribuídos — do desenho do serviço à observabilidade em produção.',
-    en: 'Backend engineer specialized in distributed systems — from service design to observability in production.'
+    'pt-BR': 'Engenheiro de software com atuação de ponta a ponta — backend, full stack, DevOps e arquitetura — do desenho do sistema à operação em produção.',
+    en: 'Software engineer working end to end — backend, full stack, DevOps and architecture — from system design to production operations.'
   },
   social: {
     github: 'https://github.com/guilhermercarvalho',

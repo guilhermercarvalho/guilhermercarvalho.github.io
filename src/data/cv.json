@@ -9,29 +9,33 @@
     "en": "Franca, SP, Brazil · remote (UTC-3)"
   },
   "role": {
-    "pt-BR": "Desenvolvedor Full Stack · Backend & Sistemas Distribuídos",
-    "en": "Full Stack Developer · Backend & Distributed Systems"
+    "pt-BR": "Engenheiro de Software · Backend, Full Stack, DevOps & Arquitetura",
+    "en": "Software Engineer · Backend, Full Stack, DevOps & Architecture"
   },
   "profile": {
-    "pt-BR": "Desenvolvedor full stack com 5+ anos, com foco em backend, construindo e operando sistemas em produção. Trabalho de ponta a ponta: modelagem de dados, APIs, mensageria e a infraestrutura que mantém tudo rodando. Experiência em modernização de legado, em um sistema crítico sobre Oracle e na stack completa de uma operação de varejo. Nos últimos projetos, outbox transacional, idempotência, observabilidade e testes de contrato.",
-    "en": "Full stack developer with 5+ years, backend-leaning, building and operating production systems. I work end to end: data modeling, APIs, messaging and the infrastructure that keeps it running. Experience with legacy modernization, a critical Oracle system and the whole stack of a retail operation. Recent work covers transactional outbox, idempotency, observability and contract testing."
+    "pt-BR": "Engenheiro de software com 5+ anos e atuação de ponta a ponta em backend, full stack, DevOps e arquitetura. Construo e opero sistemas em produção — da modelagem de dados e APIs à interface, mensageria, infraestrutura e observabilidade. Experiência em modernização de legado, sistema crítico sobre Oracle e na stack completa de uma operação de varejo. Nos últimos projetos, arquitetura de plataformas e sistemas distribuídos com outbox transacional, idempotência, contratos, automação de entrega e cultura de qualidade.",
+    "en": "Software engineer with 5+ years of end-to-end experience across backend, full stack, DevOps and architecture. I build and operate production systems — from data modeling and APIs to user interfaces, messaging, infrastructure and observability. Experience with legacy modernization, a critical Oracle system and the full stack of a retail operation. Recent work includes platform architecture and distributed systems with transactional outbox, idempotency, contracts, delivery automation and a quality culture."
   },
   "skills": {
     "pt-BR": [
+      { "label": "Arquitetura", "value": "Microsserviços, arquitetura orientada a eventos, DDD, outbox transacional, monorepo (Turborepo/pnpm), contratos" },
       { "label": "Backend", "value": "Node.js, NestJS, TypeScript, Java (Spring Boot), Python (Flask), REST, RabbitMQ" },
-      { "label": "Dados", "value": "PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis" },
       { "label": "Frontend", "value": "React, Angular, TypeScript, Vite, Tailwind CSS" },
-      { "label": "Infra & CI/CD", "value": "Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux" },
+      { "label": "Dados", "value": "PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis" },
+      { "label": "DevOps & CI/CD", "value": "Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux, self-hosting, backup/restore" },
       { "label": "Observabilidade", "value": "OpenTelemetry, Prometheus, Grafana, Loki, SLOs" },
-      { "label": "Testes", "value": "Jest, Testcontainers, Pact, k6" }
+      { "label": "Qualidade & testes", "value": "Jest, Testcontainers, Pact, k6, gates de qualidade no CI" },
+      { "label": "Segurança", "value": "JWT, RBAC, rotação de refresh token, LDAP/Authelia, validação de SSRF" }
     ],
     "en": [
+      { "label": "Architecture", "value": "Microservices, event-driven architecture, DDD, transactional outbox, monorepo (Turborepo/pnpm), contracts" },
       { "label": "Backend", "value": "Node.js, NestJS, TypeScript, Java (Spring Boot), Python (Flask), REST, RabbitMQ" },
-      { "label": "Data", "value": "PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis" },
       { "label": "Frontend", "value": "React, Angular, TypeScript, Vite, Tailwind CSS" },
-      { "label": "Infra & CI/CD", "value": "Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux" },
+      { "label": "Data", "value": "PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis" },
+      { "label": "DevOps & CI/CD", "value": "Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux, self-hosting, backup/restore" },
       { "label": "Observability", "value": "OpenTelemetry, Prometheus, Grafana, Loki, SLOs" },
-      { "label": "Testing", "value": "Jest, Testcontainers, Pact, k6" }
+      { "label": "Quality & testing", "value": "Jest, Testcontainers, Pact, k6, quality gates in CI" },
+      { "label": "Security", "value": "JWT, RBAC, refresh-token rotation, LDAP/Authelia, SSRF validation" }
     ]
   },
   "experience": [
@@ -42,16 +46,16 @@
       "location": { "pt-BR": "Franca, SP · remoto", "en": "Franca, SP · remote" },
       "bullets": {
         "pt-BR": [
-          "Assumi toda a stack de uma operação de varejo em vez de assinar mais um SaaS: identidade self-hosted (Nextcloud, Authelia, LDAP), arquivos e backup com restore testado, não apenas agendado.",
+          "Responsável pela arquitetura, desenvolvimento e operação de toda a stack de uma operação de varejo, em vez de assinar mais um SaaS: identidade self-hosted (Nextcloud, Authelia, LDAP), arquivos e backup com restore testado, não apenas agendado.",
           "PDV e analytics em caminhos separados do site e do suporte, para uma consulta pesada de relatório não derrubar a operação de vendas.",
           "Automações em Python (CLI e API REST) para conferência de notas e políticas de desconto; plataforma de campanhas em React/FastAPI.",
-          "Arquitetura da nova plataforma com Turborepo, NestJS, React, PostgreSQL, Redis e MongoDB."
+          "Arquitetei a nova plataforma com Turborepo, NestJS, React, PostgreSQL, Redis e MongoDB, unindo monorepo, frontend e backend em uma base reutilizável."
         ],
         "en": [
-          "Took over the whole stack of a retail operation instead of signing up for one more SaaS: self-hosted identity (Nextcloud, Authelia, LDAP), files and backups with a tested restore, not just a schedule.",
+          "Owned the architecture, development and operations of the whole stack of a retail operation instead of signing up for one more SaaS: self-hosted identity (Nextcloud, Authelia, LDAP), files and backups with a tested restore, not just a schedule.",
           "POS and analytics as separate paths from the site and the support queue, so a heavy reporting query cannot take down the sales operation.",
           "Python automation (CLI and REST API) for invoice checks and discount policies; a campaign platform in React/FastAPI.",
-          "Architected the new platform with Turborepo, NestJS, React, PostgreSQL, Redis and MongoDB."
+          "Architected the new platform with Turborepo, NestJS, React, PostgreSQL, Redis and MongoDB, bringing monorepo, frontend and backend into one reusable codebase."
         ]
       }
     },
@@ -63,13 +67,13 @@
       "bullets": {
         "pt-BR": [
           "Migrei um sistema legado Java módulo a módulo, com o legado ainda servindo leitura, porque não havia janela de downtime; cada módulo só era trocado após paridade demonstrável.",
-          "Padronizei ambientes com Docker e cluster Swarm interno; provisionamento com Ansible reduziu o setup de uma máquina nova de 8 horas para 15 minutos.",
+          "Padronizei ambientes e operação com Docker e cluster Swarm interno; provisionamento com Ansible reduziu o setup de uma máquina nova de 8 horas para 15 minutos.",
           "Reduzi o bundle da aplicação Angular em 40% otimizando barrel files, acelerando a publicação de versões em homologação.",
           "Mantive o legado Java (Firebird e SQL Server) durante a transição, com testes, CI/CD e monitoramento Prometheus/Grafana."
         ],
         "en": [
           "Migrated a legacy Java system module by module while it kept serving reads, since there was no downtime window; each module was only switched after demonstrable parity.",
-          "Standardized environments with Docker and an internal Swarm cluster; Ansible provisioning cut new-machine setup from 8 hours to 15 minutes.",
+          "Standardized environments and operations with Docker and an internal Swarm cluster; Ansible provisioning cut new-machine setup from 8 hours to 15 minutes.",
           "Cut the Angular bundle by 40% by optimizing barrel files, speeding up releases to staging.",
           "Kept the Java legacy (Firebird and SQL Server) running during the transition, with tests, CI/CD and Prometheus/Grafana monitoring."
         ]
@@ -189,8 +193,8 @@
     "en": "Portuguese — native · English — professional"
   },
   "availability": {
-    "pt-BR": "Aberto a oportunidades remotas. Experiência completa e recomendações no LinkedIn.",
-    "en": "Open to remote roles. Full work history and recommendations on LinkedIn."
+    "pt-BR": "Aberto a oportunidades remotas em backend, full stack, DevOps ou arquitetura. Experiência completa e recomendações no LinkedIn.",
+    "en": "Open to remote roles in backend, full stack, DevOps or architecture. Full work history and recommendations on LinkedIn."
   },
   "labels": {
     "pt-BR": {

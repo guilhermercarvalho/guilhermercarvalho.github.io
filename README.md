@@ -1,6 +1,6 @@
 # Guilherme Carvalho – Portfolio
 
-> Personal portfolio website for **Guilherme Carvalho**, a backend engineer working on distributed systems.
+> Personal portfolio website for **Guilherme Carvalho**, a software engineer working end to end across backend, full stack, DevOps and architecture.
 > Built to showcase selected projects, provide contact options, and reflect a modern, clean design with bilingual support (🇧🇷 PT‑BR / 🇺🇸 EN).
 
 [![Deploy to GitHub Pages](https://img.shields.io/github/actions/workflow/status/guilhermercarvalho/guilhermercarvalho.github.io/deploy.yml?branch=main&label=deploy&logo=github)](https://github.com/guilhermercarvalho/guilhermercarvalho.github.io/actions/workflows/deploy.yml)

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Guilherme Carvalho — Desenvolvedor Full Stack · Backend &amp; Sistemas Distribuídos</title>
-<meta name="description" content="Desenvolvedor full stack com 5+ anos, com foco em backend, construindo e operando sistemas em produção. Trabalho de ponta a ponta: modelagem de dados, APIs, mensageria e a infraestrutura que mantém tudo rodando. Experiência em modernização de legado, em um sistema crítico sobre Oracle e na stack completa de uma operação de varejo. Nos últimos projetos, outbox transacional, idempotência, observabilidade e testes de contrato." />
+<title>Guilherme Carvalho — Engenheiro de Software · Backend, Full Stack, DevOps &amp; Arquitetura</title>
+<meta name="description" content="Engenheiro de software com 5+ anos e atuação de ponta a ponta em backend, full stack, DevOps e arquitetura. Construo e opero sistemas em produção — da modelagem de dados e APIs à interface, mensageria, infraestrutura e observabilidade. Experiência em modernização de legado, sistema crítico sobre Oracle e na stack completa de uma operação de varejo. Nos últimos projetos, arquitetura de plataformas e sistemas distribuídos com outbox transacional, idempotência, contratos, automação de entrega e cultura de qualidade." />
 <link rel="alternate" hreflang="en" href="en.html" />
 <style>
   :root { color-scheme: light; }
@@ -69,7 +69,7 @@
   <main>
     <header>
       <h1>Guilherme Carvalho</h1>
-      <p class="role">Desenvolvedor Full Stack · Backend &amp; Sistemas Distribuídos</p>
+      <p class="role">Engenheiro de Software · Backend, Full Stack, DevOps &amp; Arquitetura</p>
       <p class="contact">
         Franca, SP, Brasil · remoto (UTC-3) · <a href="mailto:dev.gcarvalho@gmail.com">dev.gcarvalho@gmail.com</a> ·
         <a href="https://guilhermercarvalho.github.io">guilhermercarvalho.github.io</a> · <a href="https://github.com/guilhermercarvalho">github.com/guilhermercarvalho</a> ·
@@ -79,7 +79,7 @@
 
     <section>
       <h2>Perfil</h2>
-      <p>Desenvolvedor full stack com 5+ anos, com foco em backend, construindo e operando sistemas em produção. Trabalho de ponta a ponta: modelagem de dados, APIs, mensageria e a infraestrutura que mantém tudo rodando. Experiência em modernização de legado, em um sistema crítico sobre Oracle e na stack completa de uma operação de varejo. Nos últimos projetos, outbox transacional, idempotência, observabilidade e testes de contrato.</p>
+      <p>Engenheiro de software com 5+ anos e atuação de ponta a ponta em backend, full stack, DevOps e arquitetura. Construo e opero sistemas em produção — da modelagem de dados e APIs à interface, mensageria, infraestrutura e observabilidade. Experiência em modernização de legado, sistema crítico sobre Oracle e na stack completa de uma operação de varejo. Nos últimos projetos, arquitetura de plataformas e sistemas distribuídos com outbox transacional, idempotência, contratos, automação de entrega e cultura de qualidade.</p>
     </section>
 
     <section>
@@ -92,10 +92,10 @@
         </div>
         <p class="meta">Franca, SP · remoto</p>
         <ul>
-          <li>Assumi toda a stack de uma operação de varejo em vez de assinar mais um SaaS: identidade self-hosted (Nextcloud, Authelia, LDAP), arquivos e backup com restore testado, não apenas agendado.</li>
+          <li>Responsável pela arquitetura, desenvolvimento e operação de toda a stack de uma operação de varejo, em vez de assinar mais um SaaS: identidade self-hosted (Nextcloud, Authelia, LDAP), arquivos e backup com restore testado, não apenas agendado.</li>
           <li>PDV e analytics em caminhos separados do site e do suporte, para uma consulta pesada de relatório não derrubar a operação de vendas.</li>
           <li>Automações em Python (CLI e API REST) para conferência de notas e políticas de desconto; plataforma de campanhas em React/FastAPI.</li>
-          <li>Arquitetura da nova plataforma com Turborepo, NestJS, React, PostgreSQL, Redis e MongoDB.</li>
+          <li>Arquitetei a nova plataforma com Turborepo, NestJS, React, PostgreSQL, Redis e MongoDB, unindo monorepo, frontend e backend em uma base reutilizável.</li>
         </ul>
       </div>
       <div class="job">
@@ -106,7 +106,7 @@
         <p class="meta">Franca, SP</p>
         <ul>
           <li>Migrei um sistema legado Java módulo a módulo, com o legado ainda servindo leitura, porque não havia janela de downtime; cada módulo só era trocado após paridade demonstrável.</li>
-          <li>Padronizei ambientes com Docker e cluster Swarm interno; provisionamento com Ansible reduziu o setup de uma máquina nova de 8 horas para 15 minutos.</li>
+          <li>Padronizei ambientes e operação com Docker e cluster Swarm interno; provisionamento com Ansible reduziu o setup de uma máquina nova de 8 horas para 15 minutos.</li>
           <li>Reduzi o bundle da aplicação Angular em 40% otimizando barrel files, acelerando a publicação de versões em homologação.</li>
           <li>Mantive o legado Java (Firebird e SQL Server) durante a transição, com testes, CI/CD e monitoramento Prometheus/Grafana.</li>
         </ul>
@@ -138,12 +138,14 @@
     <section>
       <h2>Competências</h2>
       <dl>
+        <dt>Arquitetura</dt><dd>Microsserviços, arquitetura orientada a eventos, DDD, outbox transacional, monorepo (Turborepo/pnpm), contratos</dd>
         <dt>Backend</dt><dd>Node.js, NestJS, TypeScript, Java (Spring Boot), Python (Flask), REST, RabbitMQ</dd>
-        <dt>Dados</dt><dd>PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis</dd>
         <dt>Frontend</dt><dd>React, Angular, TypeScript, Vite, Tailwind CSS</dd>
-        <dt>Infra &amp; CI/CD</dt><dd>Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux</dd>
+        <dt>Dados</dt><dd>PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis</dd>
+        <dt>DevOps &amp; CI/CD</dt><dd>Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux, self-hosting, backup/restore</dd>
         <dt>Observabilidade</dt><dd>OpenTelemetry, Prometheus, Grafana, Loki, SLOs</dd>
-        <dt>Testes</dt><dd>Jest, Testcontainers, Pact, k6</dd>
+        <dt>Qualidade &amp; testes</dt><dd>Jest, Testcontainers, Pact, k6, gates de qualidade no CI</dd>
+        <dt>Segurança</dt><dd>JWT, RBAC, rotação de refresh token, LDAP/Authelia, validação de SSRF</dd>
       </dl>
     </section>
 
@@ -210,12 +212,12 @@
 
     <section>
       <h2>Disponibilidade</h2>
-      <p>Aberto a oportunidades remotas. Experiência completa e recomendações no LinkedIn.</p>
+      <p>Aberto a oportunidades remotas em backend, full stack, DevOps ou arquitetura. Experiência completa e recomendações no LinkedIn.</p>
     </section>
   </main>
 
   <div class="actions">
-    <a class="pdf-btn" href="guilherme-carvalho-cv-pt.pdf?v=fc794c9e" download>Baixar PDF</a>
+    <a class="pdf-btn" href="guilherme-carvalho-cv-pt.pdf?v=c93fa87e" download>Baixar PDF</a>
     <button class="print-btn" type="button" onclick="window.print()">Salvar PDF</button>
   </div>
 </body>

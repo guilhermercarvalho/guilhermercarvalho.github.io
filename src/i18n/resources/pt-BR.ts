@@ -1,9 +1,9 @@
 export default {
   translation: {
     site: {
-      title: 'Guilherme Carvalho · Engenheiro Backend',
+      title: 'Guilherme Carvalho · Engenheiro de Software',
       description:
-        'Portfólio de Guilherme Carvalho, engenheiro backend especializado em sistemas distribuídos: TypeScript/NestJS, PostgreSQL, RabbitMQ e observabilidade.',
+        'Portfólio de Guilherme Carvalho, engenheiro de software com atuação de ponta a ponta em backend, full stack, DevOps e arquitetura: sistemas distribuídos, TypeScript/NestJS, React, PostgreSQL, RabbitMQ, Docker e observabilidade.',
     },
     navigation: {
       work: 'Projetos',
@@ -12,11 +12,11 @@ export default {
       contact: 'Contato',
     },
     hero: {
-      line1: 'Engenheiro backend',
-      line2: 'em sistemas',
-      line3: 'distribuídos.',
+      line1: 'Engenheiro de software',
+      line2: 'backend, full stack',
+      line3: 'e DevOps.',
       pitch:
-        'Serviços que continuam corretos quando a mensagem duplica, o broker cai ou a reserva expira.',
+        'Arquitetura, desenvolvimento e operação de ponta a ponta: serviços que continuam corretos quando a mensagem duplica, o broker cai ou a reserva expira.',
       availability: 'Aberto a vagas remotas · UTC-3',
       cta1: 'Ver projetos',
       cta2: 'Contato',
@@ -57,7 +57,7 @@ export default {
     },
     about: {
       title: 'Sobre Mim',
-      text: 'Trabalho com sistemas distribuídos em TypeScript/NestJS sobre PostgreSQL e RabbitMQ, cuidando do que costuma quebrar em produção: idempotência, outbox transacional, dead letters e reconciliação. Gosto de serviços observáveis — OpenTelemetry, Prometheus/Grafana e SLOs — e de testes que pegam regressão de verdade: Testcontainers, contratos Pact e gates de performance com k6. Também construo a interface quando o produto pede: React, TypeScript e Tailwind.',
+      text: 'Atuo de ponta a ponta em sistemas em produção, conectando arquitetura, backend, frontend, DevOps e operação. No backend, construo serviços distribuídos em TypeScript/NestJS, Java e Python sobre PostgreSQL e RabbitMQ, cuidando do que costuma quebrar em produção: idempotência, outbox transacional, dead letters, reconciliação e contratos. Em DevOps, trabalho com containers, CI/CD, Linux e ambientes reproduzíveis; em observabilidade, com OpenTelemetry, Prometheus/Grafana e SLOs. Também construo interfaces em React, TypeScript e Tailwind e uso testes que pegam regressão de verdade: Testcontainers, Pact e k6. A arquitetura é o fio que conecta essas camadas: dados, mensageria, deploy e operação pensados em conjunto.',
     },
     contact: {
       title: 'Vamos conversar',

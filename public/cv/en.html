@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Guilherme Carvalho — Full Stack Developer · Backend &amp; Distributed Systems</title>
-<meta name="description" content="Full stack developer with 5+ years, backend-leaning, building and operating production systems. I work end to end: data modeling, APIs, messaging and the infrastructure that keeps it running. Experience with legacy modernization, a critical Oracle system and the whole stack of a retail operation. Recent work covers transactional outbox, idempotency, observability and contract testing." />
+<title>Guilherme Carvalho — Software Engineer · Backend, Full Stack, DevOps &amp; Architecture</title>
+<meta name="description" content="Software engineer with 5+ years of end-to-end experience across backend, full stack, DevOps and architecture. I build and operate production systems — from data modeling and APIs to user interfaces, messaging, infrastructure and observability. Experience with legacy modernization, a critical Oracle system and the full stack of a retail operation. Recent work includes platform architecture and distributed systems with transactional outbox, idempotency, contracts, delivery automation and a quality culture." />
 <link rel="alternate" hreflang="pt-BR" href="index.html" />
 <style>
   :root { color-scheme: light; }
@@ -69,7 +69,7 @@
   <main>
     <header>
       <h1>Guilherme Carvalho</h1>
-      <p class="role">Full Stack Developer · Backend &amp; Distributed Systems</p>
+      <p class="role">Software Engineer · Backend, Full Stack, DevOps &amp; Architecture</p>
       <p class="contact">
         Franca, SP, Brazil · remote (UTC-3) · <a href="mailto:dev.gcarvalho@gmail.com">dev.gcarvalho@gmail.com</a> ·
         <a href="https://guilhermercarvalho.github.io">guilhermercarvalho.github.io</a> · <a href="https://github.com/guilhermercarvalho">github.com/guilhermercarvalho</a> ·
@@ -79,7 +79,7 @@
 
     <section>
       <h2>Profile</h2>
-      <p>Full stack developer with 5+ years, backend-leaning, building and operating production systems. I work end to end: data modeling, APIs, messaging and the infrastructure that keeps it running. Experience with legacy modernization, a critical Oracle system and the whole stack of a retail operation. Recent work covers transactional outbox, idempotency, observability and contract testing.</p>
+      <p>Software engineer with 5+ years of end-to-end experience across backend, full stack, DevOps and architecture. I build and operate production systems — from data modeling and APIs to user interfaces, messaging, infrastructure and observability. Experience with legacy modernization, a critical Oracle system and the full stack of a retail operation. Recent work includes platform architecture and distributed systems with transactional outbox, idempotency, contracts, delivery automation and a quality culture.</p>
     </section>
 
     <section>
@@ -92,10 +92,10 @@
         </div>
         <p class="meta">Franca, SP · remote</p>
         <ul>
-          <li>Took over the whole stack of a retail operation instead of signing up for one more SaaS: self-hosted identity (Nextcloud, Authelia, LDAP), files and backups with a tested restore, not just a schedule.</li>
+          <li>Owned the architecture, development and operations of the whole stack of a retail operation instead of signing up for one more SaaS: self-hosted identity (Nextcloud, Authelia, LDAP), files and backups with a tested restore, not just a schedule.</li>
           <li>POS and analytics as separate paths from the site and the support queue, so a heavy reporting query cannot take down the sales operation.</li>
           <li>Python automation (CLI and REST API) for invoice checks and discount policies; a campaign platform in React/FastAPI.</li>
-          <li>Architected the new platform with Turborepo, NestJS, React, PostgreSQL, Redis and MongoDB.</li>
+          <li>Architected the new platform with Turborepo, NestJS, React, PostgreSQL, Redis and MongoDB, bringing monorepo, frontend and backend into one reusable codebase.</li>
         </ul>
       </div>
       <div class="job">
@@ -106,7 +106,7 @@
         <p class="meta">Franca, SP, Brazil</p>
         <ul>
           <li>Migrated a legacy Java system module by module while it kept serving reads, since there was no downtime window; each module was only switched after demonstrable parity.</li>
-          <li>Standardized environments with Docker and an internal Swarm cluster; Ansible provisioning cut new-machine setup from 8 hours to 15 minutes.</li>
+          <li>Standardized environments and operations with Docker and an internal Swarm cluster; Ansible provisioning cut new-machine setup from 8 hours to 15 minutes.</li>
           <li>Cut the Angular bundle by 40% by optimizing barrel files, speeding up releases to staging.</li>
           <li>Kept the Java legacy (Firebird and SQL Server) running during the transition, with tests, CI/CD and Prometheus/Grafana monitoring.</li>
         </ul>
@@ -138,12 +138,14 @@
     <section>
       <h2>Skills</h2>
       <dl>
+        <dt>Architecture</dt><dd>Microservices, event-driven architecture, DDD, transactional outbox, monorepo (Turborepo/pnpm), contracts</dd>
         <dt>Backend</dt><dd>Node.js, NestJS, TypeScript, Java (Spring Boot), Python (Flask), REST, RabbitMQ</dd>
-        <dt>Data</dt><dd>PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis</dd>
         <dt>Frontend</dt><dd>React, Angular, TypeScript, Vite, Tailwind CSS</dd>
-        <dt>Infra &amp; CI/CD</dt><dd>Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux</dd>
+        <dt>Data</dt><dd>PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis</dd>
+        <dt>DevOps &amp; CI/CD</dt><dd>Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux, self-hosting, backup/restore</dd>
         <dt>Observability</dt><dd>OpenTelemetry, Prometheus, Grafana, Loki, SLOs</dd>
-        <dt>Testing</dt><dd>Jest, Testcontainers, Pact, k6</dd>
+        <dt>Quality &amp; testing</dt><dd>Jest, Testcontainers, Pact, k6, quality gates in CI</dd>
+        <dt>Security</dt><dd>JWT, RBAC, refresh-token rotation, LDAP/Authelia, SSRF validation</dd>
       </dl>
     </section>
 
@@ -210,12 +212,12 @@
 
     <section>
       <h2>Availability</h2>
-      <p>Open to remote roles. Full work history and recommendations on LinkedIn.</p>
+      <p>Open to remote roles in backend, full stack, DevOps or architecture. Full work history and recommendations on LinkedIn.</p>
     </section>
   </main>
 
   <div class="actions">
-    <a class="pdf-btn" href="guilherme-carvalho-cv-en.pdf?v=fc794c9e" download>Download PDF</a>
+    <a class="pdf-btn" href="guilherme-carvalho-cv-en.pdf?v=c93fa87e" download>Download PDF</a>
     <button class="print-btn" type="button" onclick="window.print()">Save PDF</button>
   </div>
 </body>
