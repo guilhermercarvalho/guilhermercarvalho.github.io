@@ -96,18 +96,18 @@ function render(lang) {
   :root { color-scheme: light; }
   * { box-sizing: border-box; }
   body {
-    margin: 0; padding: 28px 20px 56px;
-    font: 10pt/1.38 Inter, "Segoe UI", Helvetica, Arial, sans-serif;
+    margin: 0; padding: 24px 20px 52px;
+    font: 9.6pt/1.32 Inter, "Segoe UI", Helvetica, Arial, sans-serif;
     color: #111827; background: #f8fafc;
   }
-  main { max-width: 190mm; margin: 0 auto; background: #fff; padding: 12mm 13mm; border-radius: 6px; }
-  header { border-bottom: 2px solid #1d4ed8; padding-bottom: 10px; }
+  main { max-width: 190mm; margin: 0 auto; background: #fff; padding: 9mm 11mm; border-radius: 6px; }
+  header { border-bottom: 2px solid #1d4ed8; padding-bottom: 8px; }
   h1 { margin: 0; font-size: 23pt; letter-spacing: -0.6px; }
   .role { margin: 4px 0 6px; font-size: 12.5pt; font-weight: 600; color: #1d4ed8; }
   .contact { margin: 0; font-size: 9.3pt; color: #4b5563; }
   .contact a { color: #4b5563; text-decoration: none; }
   h2 {
-    margin: 12px 0 6px; font-size: 8.8pt; font-weight: 700; letter-spacing: 0.14em;
+    margin: 10px 0 5px; font-size: 8.8pt; font-weight: 700; letter-spacing: 0.14em;
     text-transform: uppercase; color: #1d4ed8; border-bottom: 1px solid #dbeafe; padding-bottom: 3px;
   }
   p { margin: 0; }
@@ -115,13 +115,13 @@ function render(lang) {
   dt { font-weight: 600; }
   dd { margin: 0; color: #374151; }
   section { break-inside: avoid; }
-  .job, .edu { margin-bottom: 7px; break-inside: avoid; }
+  .job, .edu { margin-bottom: 6px; break-inside: avoid; }
   .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   .job-head h3 { margin: 0; font-size: 10.4pt; }
   .job-head .company { font-weight: 500; color: #374151; }
   .job-head .date { font-size: 8.8pt; color: #4b5563; white-space: nowrap; }
   .job .meta, .edu .meta { font-size: 8.7pt; color: #6b7280; }
-  .project { margin-bottom: 7px; }
+  .project { margin-bottom: 6px; }
   .project h3 { margin: 0 0 3px; font-size: 10.8pt; }
   .stack { font-weight: 400; font-size: 8.8pt; color: #6b7280; }
   ul { margin: 0; padding-left: 15px; }
@@ -148,7 +148,7 @@ function render(lang) {
     .actions { display: none; }
     a { color: inherit !important; }
   }
-  @page { size: A4; margin: 11mm 14mm; }
+  @page { size: A4; margin: 9mm 11mm; }
 </style>
 </head>
 <body>

@@ -1,7 +1,7 @@
 # Guilherme Carvalho – Portfolio
 
-> Personal portfolio website for **Guilherme Carvalho**, a software engineer working end to end across backend, full stack, DevOps and architecture.
-> Built to showcase selected projects, provide contact options, and reflect a modern, clean design with bilingual support (🇧🇷 PT‑BR / 🇺🇸 EN).
+> Personal portfolio website for **Guilherme Carvalho**, a software engineer focused on backend, full stack and DevOps, with a product, operations and architecture mindset.
+> Built to showcase selected projects, case studies, experience, open source and writing, with contact options in a modern, clean design with bilingual support (🇧🇷 PT‑BR / 🇺🇸 EN).
 
 [![Deploy to GitHub Pages](https://img.shields.io/github/actions/workflow/status/guilhermercarvalho/guilhermercarvalho.github.io/deploy.yml?branch=main&label=deploy&logo=github)](https://github.com/guilhermercarvalho/guilhermercarvalho.github.io/actions/workflows/deploy.yml)
 
@@ -14,6 +14,8 @@
 - **Responsive layout** – Tailwind CSS with dark/light mode toggle.
 - **Bilingual (PT‑BR / EN)** – i18next + LanguageDetector (visitor language is detected, EN fallback).
 - **Featured projects** – Cards with custom covers/stack from `src/data/featured.json` and data from a JSON snapshot generated at build time.
+- **Case studies** – Track Land, a multi-tenant SaaS and a sanitized legacy integration project, each with context, constraints, decisions, trade-offs, results and limits.
+- **Experience timeline and Now** – Career timeline rendered from `src/data/cv.json`, plus current focus, education, languages and LinkedIn recommendations.
 - **Open Source section** – Merged pull requests authored by the owner in third-party repositories (last 3 years).
 - **Recent posts** – Latest PT and EN blog posts from the blog RSS feed, shown according to the selected language.
 - **Static JSON API** – `public/api/*.json` (projects, contributions, posts), regenerated on every deploy (no token in the browser).

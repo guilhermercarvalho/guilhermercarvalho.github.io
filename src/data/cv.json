@@ -9,33 +9,37 @@
     "en": "Franca, SP, Brazil · remote (UTC-3)"
   },
   "role": {
-    "pt-BR": "Engenheiro de Software · Backend, Full Stack, DevOps & Arquitetura",
-    "en": "Software Engineer · Backend, Full Stack, DevOps & Architecture"
+    "pt-BR": "Engenheiro de Software · Backend, Full Stack & DevOps",
+    "en": "Software Engineer · Backend, Full Stack & DevOps"
   },
   "profile": {
-    "pt-BR": "Engenheiro de software com 5+ anos e atuação de ponta a ponta em backend, full stack, DevOps e arquitetura. Construo e opero sistemas em produção — da modelagem de dados e APIs à interface, mensageria, infraestrutura e observabilidade. Experiência em modernização de legado, sistema crítico sobre Oracle e na stack completa de uma operação de varejo. Nos últimos projetos, arquitetura de plataformas e sistemas distribuídos com outbox transacional, idempotência, contratos, automação de entrega e cultura de qualidade.",
-    "en": "Software engineer with 5+ years of end-to-end experience across backend, full stack, DevOps and architecture. I build and operate production systems — from data modeling and APIs to user interfaces, messaging, infrastructure and observability. Experience with legacy modernization, a critical Oracle system and the full stack of a retail operation. Recent work includes platform architecture and distributed systems with transactional outbox, idempotency, contracts, delivery automation and a quality culture."
+    "pt-BR": "Engenheiro de software com 5+ anos e atuação de ponta a ponta em backend, full stack e DevOps, com visão de produto, operação e arquitetura. Construo e opero sistemas em produção — de APIs e modelagem de dados a interfaces, mensageria, infraestrutura e observabilidade. Experiência em sistemas distribuídos (outbox, idempotência, DLQ, contratos), produtos SaaS multi-tenant (agendamento, billing e operação) e integração/modernização de legado sob restrições reais (ponte HTTP desacoplada, fila idempotente e automação de interface).",
+    "en": "Software engineer with 5+ years of end-to-end experience across backend, full stack and DevOps, with a product, operations and architecture mindset. I build and operate production systems — from APIs and data modeling to interfaces, messaging, infrastructure and observability. Experience with distributed systems (outbox, idempotency, DLQ, contracts), multi-tenant SaaS products (scheduling, billing and operations) and legacy integration/modernization under real constraints (decoupled HTTP bridge, idempotent queue and UI automation)."
   },
   "skills": {
     "pt-BR": [
-      { "label": "Arquitetura", "value": "Microsserviços, arquitetura orientada a eventos, DDD, outbox transacional, monorepo (Turborepo/pnpm), contratos" },
+      { "label": "Arquitetura", "value": "Microsserviços, eventos, DDD, outbox, monorepo (Turborepo/pnpm), contratos" },
       { "label": "Backend", "value": "Node.js, NestJS, TypeScript, Java (Spring Boot), Python (Flask), REST, RabbitMQ" },
       { "label": "Frontend", "value": "React, Angular, TypeScript, Vite, Tailwind CSS" },
       { "label": "Dados", "value": "PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis" },
-      { "label": "DevOps & CI/CD", "value": "Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux, self-hosting, backup/restore" },
+      { "label": "DevOps & CI/CD", "value": "Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux, backup/restore" },
       { "label": "Observabilidade", "value": "OpenTelemetry, Prometheus, Grafana, Loki, SLOs" },
-      { "label": "Qualidade & testes", "value": "Jest, Testcontainers, Pact, k6, gates de qualidade no CI" },
-      { "label": "Segurança", "value": "JWT, RBAC, rotação de refresh token, LDAP/Authelia, validação de SSRF" }
+      { "label": "Qualidade & testes", "value": "Jest, Testcontainers, Pact, k6, gates no CI" },
+      { "label": "Segurança", "value": "JWT, RBAC, rotação de refresh token, LDAP/Authelia, SSRF" },
+      { "label": "Integração & legado", "value": "Ponte HTTP, fila idempotente (SKIP LOCKED), automação de UI legada, contratos E2E" },
+      { "label": "Produto & operação", "value": "SaaS multi-tenant, assinaturas/billing, MRR/break-even, runbooks" }
     ],
     "en": [
-      { "label": "Architecture", "value": "Microservices, event-driven architecture, DDD, transactional outbox, monorepo (Turborepo/pnpm), contracts" },
+      { "label": "Architecture", "value": "Microservices, events, DDD, outbox, monorepo (Turborepo/pnpm), contracts" },
       { "label": "Backend", "value": "Node.js, NestJS, TypeScript, Java (Spring Boot), Python (Flask), REST, RabbitMQ" },
       { "label": "Frontend", "value": "React, Angular, TypeScript, Vite, Tailwind CSS" },
       { "label": "Data", "value": "PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis" },
-      { "label": "DevOps & CI/CD", "value": "Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux, self-hosting, backup/restore" },
+      { "label": "DevOps & CI/CD", "value": "Docker, Swarm, Kubernetes, Ansible, GitHub Actions, Linux, backup/restore" },
       { "label": "Observability", "value": "OpenTelemetry, Prometheus, Grafana, Loki, SLOs" },
-      { "label": "Quality & testing", "value": "Jest, Testcontainers, Pact, k6, quality gates in CI" },
-      { "label": "Security", "value": "JWT, RBAC, refresh-token rotation, LDAP/Authelia, SSRF validation" }
+      { "label": "Quality & testing", "value": "Jest, Testcontainers, Pact, k6, CI gates" },
+      { "label": "Security", "value": "JWT, RBAC, refresh-token rotation, LDAP/Authelia, SSRF" },
+      { "label": "Integration & legacy", "value": "HTTP bridge, idempotent queue (SKIP LOCKED), legacy UI automation, E2E contracts" },
+      { "label": "Product & operations", "value": "Multi-tenant SaaS, subscriptions/billing, MRR/break-even, runbooks" }
     ]
   },
   "experience": [
@@ -159,17 +163,32 @@
       }
     },
     {
-      "name": "Produtor–Consumidor",
-      "url": "https://guilhermercarvalho.github.io/producer-consumer-hid/",
-      "stack": "React · TypeScript · Python",
+      "name": "SaaS multi-tenant de agendamento",
+      "url": "https://guilhermercarvalho.github.io/#cases",
+      "stack": "NestJS · Prisma/PostgreSQL · Redis · Next.js · Docker Compose · Restic · Cloudflare",
       "bullets": {
         "pt-BR": [
-          "Simulador interativo de concorrência em torno de um buffer limitado, com demo pública.",
-          "Interface expõe fila, bloqueio e backpressure em tempo real, em vez de esconder o problema atrás de logs."
+          "Produto completo — API, site, booking público, dashboard, admin e billing — com cerca de 1.200 testes de API, 168 de web, E2E, migrations e seeds via API.",
+          "Operação enxuta em 1 VPS (Docker Compose, Caddy, Cloudflare, storage externo, restic/restore testado); billing separado de pagamentos, trial/carência/bloqueio, recibo assinado e custos/MRR/break-even; MVP pré-receita pausado, sem HA."
         ],
         "en": [
-          "Interactive concurrency simulator around a bounded buffer, with a public demo.",
-          "The UI exposes queueing, blocking and backpressure in real time instead of hiding the problem behind logs."
+          "Complete product — API, website, public booking, dashboard, admin and billing — with around 1,200 API tests, 168 web tests, E2E, migrations and API-driven seeds.",
+          "Lean operations on one VPS (Docker Compose, Caddy, Cloudflare, external storage, tested restic restore); billing separated from payments, trial/grace/blocking, signed receipt and cost/MRR/break-even panel; pre-revenue MVP paused, no HA."
+        ]
+      }
+    },
+    {
+      "name": "Integração e modernização de legado",
+      "url": "https://guilhermercarvalho.github.io/#cases",
+      "stack": "NestJS · Drizzle · PostgreSQL · Zod · Turborepo · FastAPI",
+      "bullets": {
+        "pt-BR": [
+          "Integração com sistema legado em produção sem código-fonte: ponte HTTP desacoplada, fila idempotente (FOR UPDATE SKIP LOCKED), fonte simulada/real intercambiável e automação controlada de interface em ambiente isolado.",
+          "API NestJS/Drizzle/Postgres/Zod em monorepo Turborepo, com agente FastAPI, exportação de relatórios em PDF, descoberta de schema, testes E2E e Testcontainers."
+        ],
+        "en": [
+          "Integration with a production legacy system without source code: decoupled HTTP bridge, idempotent queue (FOR UPDATE SKIP LOCKED), interchangeable mock/real source and controlled UI automation in an isolated environment.",
+          "NestJS/Drizzle/Postgres/Zod API in a Turborepo monorepo, with a FastAPI agent, PDF report export, schema discovery, E2E and Testcontainers tests."
         ]
       }
     }
@@ -193,8 +212,8 @@
     "en": "Portuguese — native · English — professional"
   },
   "availability": {
-    "pt-BR": "Aberto a oportunidades remotas em backend, full stack, DevOps ou arquitetura. Experiência completa e recomendações no LinkedIn.",
-    "en": "Open to remote roles in backend, full stack, DevOps or architecture. Full work history and recommendations on LinkedIn."
+    "pt-BR": "Aberto a oportunidades remotas em backend, full stack ou DevOps; foco em sistemas distribuídos, integração/legado e SaaS. Experiência completa e recomendações no LinkedIn.",
+    "en": "Open to remote roles in backend, full stack or DevOps, focused on distributed systems, legacy integration and SaaS products. Full work history and recommendations on LinkedIn."
   },
   "labels": {
     "pt-BR": {
