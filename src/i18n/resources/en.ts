@@ -49,6 +49,12 @@ export default {
       subtitle: 'Recent pull requests of mine merged into repositories I do not own.',
       viewPr: 'View PR',
     },
+    posts: {
+      title: 'Recent posts',
+      subtitle: 'Recent writing on software engineering, distributed systems and what I learn while building.',
+      read: 'Read post',
+      viewAll: 'View all posts',
+    },
     about: {
       title: 'About Me',
       text: "I build distributed systems in TypeScript/NestJS on top of PostgreSQL and RabbitMQ, handling what usually breaks in production: idempotency, transactional outbox, dead letters and reconciliation. I like services that are observable — OpenTelemetry, Prometheus/Grafana and SLOs — and tests that actually catch regressions: Testcontainers, Pact contracts and k6 performance gates. I also build the interface when the product calls for it: React, TypeScript and Tailwind.",

@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-12-15T03:17:59.784Z",
+  "source": "blog-rss",
+  "count": 6,
+  "items": [
+    {
+      "lang": "pt",
+      "title": "exports, types e tsconfig: pacotes reutilizáveis no monorepo",
+      "summary": "Como o campo exports do package.json conversa com Node.js e TypeScript, a diferença entre pacote just-in-time, compilado e publicável e um tsconfig base que funciona bem com Turborepo e futuros pacotes npm privados.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/exports-field-do-package-json/",
+      "date": "2026-12-15"
+    },
+    {
+      "lang": "pt",
+      "title": "pnpm workspace e o protocolo workspace:*",
+      "summary": "Como o protocolo workspace:* do pnpm conecta apps e pacotes internos no monorepo, o que muda no lockfile e no publish e por que ele prepara pacotes para um registry npm privado no futuro.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/workspace-protocol/",
+      "date": "2026-12-15"
+    },
+    {
+      "lang": "pt",
+      "title": "Scrum solo: rotina semanal e sprints de 5 dias",
+      "summary": "Como adaptar os eventos e artefatos do Scrum para trabalhar sozinho: planejamento na segunda, daily curta, revisão e retrospectiva na sexta, com limite de trabalho em andamento e definição de pronto por incremento.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/scrum-solo-rotina-semanal/",
+      "date": "2026-12-15"
+    },
+    {
+      "lang": "pt",
+      "title": "Turborepo: estruturando o monorepo para pacotes reutilizáveis",
+      "summary": "Anatomia de um workspace com pnpm e Turborepo: apps, packages, lockfile, fronteiras de código, estratégias de compilação e o caminho para publicar pacotes privados no futuro.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/turborepo/",
+      "date": "2026-12-15"
+    },
+    {
+      "lang": "en",
+      "title": "Barrel Files: The Hidden Cost of Code Organization in JavaScript",
+      "summary": "Understand why barrel files hurt the performance of your JavaScript project, how Vercel solved this in Next.js, and which tools to use to avoid this bottleneck",
+      "url": "https://guilhermercarvalho.github.io/blog/en/posts/barrel-files-custo-escondido-performance-javascript/",
+      "date": "2026-07-20"
+    },
+    {
+      "lang": "en",
+      "title": "Subpath Imports: The Robust Alternative to TypeScript paths in Monorepos",
+      "summary": "Learn how Node.js Subpath Imports (#imports) solve module resolution problems in monorepos, natively replacing fragile TypeScript paths.",
+      "url": "https://guilhermercarvalho.github.io/blog/en/posts/subpath-imports/",
+      "date": "2026-07-20"
+    }
+  ]
+}

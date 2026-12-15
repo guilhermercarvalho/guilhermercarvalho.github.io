@@ -5,6 +5,7 @@ import { Hero } from './pages/Hero';
 import { About } from './pages/About';
 import { Projects } from './pages/Projects';
 import { Contributions } from './pages/Contributions';
+import { BlogPosts } from './pages/BlogPosts';
 import { Contact } from './pages/Contact';
 import { Footer } from './pages/Footer';
 import { initGA, trackPageView } from './lib/analytics';
@@ -59,6 +60,7 @@ function App() {
           <Hero />
           <Projects />
           <Contributions />
+          <BlogPosts />
           <About />
           <Contact />
         </main>

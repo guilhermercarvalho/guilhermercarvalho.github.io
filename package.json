@@ -9,7 +9,8 @@
     "build": "vite build",
     "build:clean": "rm -rf dist",
     "dev": "vite",
-    "data": "node scripts/generate-github-data.mjs",
+    "data": "node scripts/generate-github-data.mjs && node scripts/generate-blog-posts.mjs",
+    "data:blog": "node scripts/generate-blog-posts.mjs",
     "cv": "node scripts/build-cv.mjs",
     "lint": "eslint .",
     "preview": "vite preview"

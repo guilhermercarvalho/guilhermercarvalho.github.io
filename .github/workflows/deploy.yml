@@ -41,6 +41,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generate blog posts
+        run: node scripts/generate-blog-posts.mjs
+
       - name: Build
         run: npm run build
         env:
