@@ -1,25 +1,27 @@
 export default {
   translation: {
     site: {
-      title: 'Guilherme Carvalho · Software Engineer',
+      title: 'Guilherme Carvalho · Senior Software Engineer',
       description:
-        'Portfolio of Guilherme Carvalho, software engineer working end to end across backend, full stack, DevOps and architecture: distributed systems, TypeScript/NestJS, React, PostgreSQL, RabbitMQ, Docker and observability.',
+        'Portfolio of Guilherme Carvalho, senior software engineer focused on TypeScript/Node.js backend: distributed systems, monorepos and legacy modernization, with observability and production operations.',
     },
     navigation: {
       work: 'Projects',
+      stack: 'Toolbox',
       contributions: 'Open Source',
       about: 'About',
       contact: 'Contact',
     },
     hero: {
-      line1: 'Software engineer',
-      line2: 'backend, full stack',
-      line3: 'and DevOps.',
+      line1: 'TypeScript backend',
+      line2: 'for production',
+      line3: 'systems.',
       pitch:
-        'End-to-end architecture, development and operations: services that stay correct when a message is duplicated, the broker goes down or a reservation expires.',
-      availability: 'Open to remote roles · UTC-3',
+        'Distributed systems, monorepos and legacy modernization — with explicit contracts, observability and operations to stay correct when a message is duplicated, the broker goes down or a reservation expires.',
+      availability: 'Senior · open to remote roles · UTC-3',
       cta1: 'View projects',
       cta2: 'Contact',
+      cta3: 'Download CV',
       location: 'Based in',
       remote: 'Remote worldwide',
       stack: 'Core stack',
@@ -55,9 +57,41 @@ export default {
       read: 'Read post',
       viewAll: 'View all posts',
     },
+    cases: {
+      title: 'Case studies',
+      subtitle: 'Context, decisions, trade-offs and limits behind the projects — not a feature list without justification.',
+      open: 'View case study',
+      context: 'Context',
+      constraints: 'Constraints',
+      decisions: 'Decisions and trade-offs',
+      results: 'Results',
+      limits: 'Limits and next steps',
+      reflection: 'What I would do differently',
+    },
+    toolbox: {
+      title: 'Toolbox',
+      subtitle:
+        'What I actually use day to day — from the editor and terminal to the dependencies that show up in my projects.',
+      method:
+        'List built from my real desktop usage (ActivityWatch, last 180 days) and the manifests of my repositories.',
+    },
     about: {
       title: 'About Me',
-      text: 'I work end to end on production systems, connecting architecture, backend, frontend, DevOps and operations. On the backend, I build distributed services in TypeScript/NestJS, Java and Python on top of PostgreSQL and RabbitMQ, handling what usually breaks in production: idempotency, transactional outbox, dead letters, reconciliation and contracts. In DevOps, I work with containers, CI/CD, Linux and reproducible environments; in observability, with OpenTelemetry, Prometheus/Grafana and SLOs. I also build interfaces in React, TypeScript and Tailwind and use tests that actually catch regressions: Testcontainers, Pact and k6. Architecture is the thread connecting these layers: data, messaging, deployment and operations designed together.',
+      text: 'Senior software engineer with 5+ years of experience focused on TypeScript/Node.js/NestJS backend. I build and operate production systems with PostgreSQL, RabbitMQ and Redis, handling what usually breaks: idempotency, transactional outbox, dead letters, reconciliation and contracts. I work with Turborepo/pnpm monorepos and with legacy integration and modernization — HTTP bridges, idempotent queues and controlled automation where no API exists. I also work with React and with operations on Docker/Ansible, using tests that actually catch regressions: Testcontainers, Pact and k6.',
+      experienceTitle: 'Experience',
+      educationLabel: 'Education',
+      languagesLabel: 'Languages',
+      recommendations: 'View recommendations on LinkedIn',
+      cvCta: 'Download full CV',
+    },
+    now: {
+      title: 'Now',
+      focusLabel: 'Focus',
+      focus: 'Distributed systems, monorepos and legacy modernization.',
+      buildingLabel: 'Building',
+      building: 'The Track Land architecture lab and a multi-tenant SaaS study covering scheduling, billing and lean operations.',
+      writingLabel: 'Writing',
+      writing: 'Articles on distributed systems, content validation and engineering on the blog.',
     },
     contact: {
       title: 'Get in touch',

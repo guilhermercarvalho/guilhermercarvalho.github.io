@@ -28,5 +28,5 @@ export interface Person {
         portfolio: string,
         blog: string
     },
-    whatsapp: string;
+    whatsapp?: string;
 }

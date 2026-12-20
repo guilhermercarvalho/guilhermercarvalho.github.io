@@ -3,12 +3,12 @@ import { Person } from "../types/person";
 export const person: Person = {
   name: 'Guilherme Carvalho',
   role: {
-    'pt-BR': 'Engenheiro de Software · Backend, Full Stack, DevOps & Arquitetura',
-    en: 'Software Engineer · Backend, Full Stack, DevOps & Architecture'
+    'pt-BR': 'Engenheiro de Software Sênior · Backend TypeScript/Node.js',
+    en: 'Senior Software Engineer · Backend TypeScript/Node.js'
   },
   description: {
-    'pt-BR': 'Engenheiro de software com atuação de ponta a ponta — backend, full stack, DevOps e arquitetura — do desenho do sistema à operação em produção.',
-    en: 'Software engineer working end to end — backend, full stack, DevOps and architecture — from system design to production operations.'
+    'pt-BR': 'Backend TypeScript/Node.js com foco em sistemas distribuídos, monorepo e modernização de legado — do contrato à operação em produção.',
+    en: 'TypeScript/Node.js backend focused on distributed systems, monorepos and legacy modernization — from contract to production operations.'
   },
   social: {
     github: 'https://github.com/guilhermercarvalho',
@@ -30,5 +30,5 @@ export const person: Person = {
     portfolio: 'https://guilhermercarvalho.github.io',
     blog: 'https://guilhermercarvalho.github.io/blog'
   },
-  whatsapp: (import.meta.env.VITE_WHATSAPP_NUMBER || '5511999999999').replace(/\D/g, '')
+  whatsapp: (import.meta.env.VITE_WHATSAPP_NUMBER ?? '').replace(/\D/g, '')
 };

@@ -1,11 +1,14 @@
-import { MapPin, Code2, Share2, Github, Linkedin, Mail, ArrowRight, MessageCircle } from 'lucide-react';
+import { MapPin, Code2, Share2, Github, Linkedin, Mail, ArrowRight, MessageCircle, Download } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { person } from '../data/person';
+import cvVersion from '../data/cv-version.json';
 
-const technologies = ['TypeScript', 'NestJS', 'React', 'PostgreSQL', 'RabbitMQ', 'Docker', 'Kubernetes', 'OpenTelemetry'];
+const technologies = ['TypeScript', 'NestJS', 'PostgreSQL', 'RabbitMQ', 'Redis', 'Docker', 'OpenTelemetry', 'GitHub Actions'];
 
 export function Hero() {
   const { t, i18n } = useTranslation();
+  const isPt = i18n.resolvedLanguage?.startsWith('pt') ?? false;
+  const cvHref = isPt ? `/cv/?v=${cvVersion.version}` : `/cv/en.html?v=${cvVersion.version}`;
 
   return (
     <section className="relative overflow-hidden pt-24 pb-20 min-h-screen flex items-center">
@@ -37,6 +40,13 @@ export function Hero() {
                 className="rounded-full border border-neutral-300 dark:border-neutral-600 px-8 py-3 font-medium hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
               >
                 {t('hero.cta2')}
+              </a>
+              <a
+                href={cvHref}
+                className="inline-flex items-center gap-2 rounded-full border border-neutral-300 dark:border-neutral-600 px-6 py-3 font-medium hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+              >
+                <Download size={16} />
+                {t('hero.cta3')}
               </a>
             </div>
           </div>
@@ -105,15 +115,17 @@ export function Hero() {
               >
                 <Mail size={20} className="text-neutral-700 dark:text-neutral-300" />
               </a>
-              <a
-                href={`https://wa.me/${person.whatsapp}?text=${encodeURIComponent(t('contact.whatsappMessage'))}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2 rounded-full bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-colors"
-                aria-label="WhatsApp"
-              >
-                <MessageCircle size={20} className="text-neutral-700 dark:text-neutral-300" />
-              </a>
+              {person.whatsapp && (
+                <a
+                  href={`https://wa.me/${person.whatsapp}?text=${encodeURIComponent(t('contact.whatsappMessage'))}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2 rounded-full bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-colors"
+                  aria-label="WhatsApp"
+                >
+                  <MessageCircle size={20} className="text-neutral-700 dark:text-neutral-300" />
+                </a>
+              )}
             </div>
             <p className="mt-6 flex items-center gap-2 text-neutral-600 dark:text-neutral-400">
               <ArrowRight size={16} />

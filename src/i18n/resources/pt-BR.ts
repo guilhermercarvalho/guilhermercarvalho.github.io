@@ -1,25 +1,27 @@
 export default {
   translation: {
     site: {
-      title: 'Guilherme Carvalho · Engenheiro de Software',
+      title: 'Guilherme Carvalho · Engenheiro de Software Sênior',
       description:
-        'Portfólio de Guilherme Carvalho, engenheiro de software com atuação de ponta a ponta em backend, full stack, DevOps e arquitetura: sistemas distribuídos, TypeScript/NestJS, React, PostgreSQL, RabbitMQ, Docker e observabilidade.',
+        'Portfólio de Guilherme Carvalho, engenheiro de software sênior focado em backend TypeScript/Node.js: sistemas distribuídos, monorepo e modernização de legado, com observabilidade e operação em produção.',
     },
     navigation: {
       work: 'Projetos',
+      stack: 'Ferramentas',
       contributions: 'Open Source',
       about: 'Sobre',
       contact: 'Contato',
     },
     hero: {
-      line1: 'Engenheiro de software',
-      line2: 'backend, full stack',
-      line3: 'e DevOps.',
+      line1: 'Backend TypeScript',
+      line2: 'para sistemas em',
+      line3: 'produção.',
       pitch:
-        'Arquitetura, desenvolvimento e operação de ponta a ponta: serviços que continuam corretos quando a mensagem duplica, o broker cai ou a reserva expira.',
-      availability: 'Aberto a vagas remotas · UTC-3',
+        'Sistemas distribuídos, monorepo e modernização de legado — com contratos explícitos, observabilidade e operação para manter tudo correto quando a mensagem duplica, o broker cai ou a reserva expira.',
+      availability: 'Sênior · aberto a vagas remotas · UTC-3',
       cta1: 'Ver projetos',
       cta2: 'Contato',
+      cta3: 'Baixar CV',
       location: 'Localização',
       remote: 'Atuação remota',
       stack: 'Stack principal',
@@ -55,9 +57,41 @@ export default {
       read: 'Ler post',
       viewAll: 'Ver todos os posts',
     },
+    cases: {
+      title: 'Estudos de caso',
+      subtitle: 'Contexto, decisões, trade-offs e limites por trás dos projetos — sem lista de features sem justificativa.',
+      open: 'Ver estudo de caso',
+      context: 'Contexto',
+      constraints: 'Restrições',
+      decisions: 'Decisões e trade-offs',
+      results: 'Resultados',
+      limits: 'Limites e próximos passos',
+      reflection: 'O que eu faria diferente',
+    },
+    toolbox: {
+      title: 'Ferramentas',
+      subtitle:
+        'O que eu uso de verdade no dia a dia — do editor e do terminal às dependências que aparecem nos meus projetos.',
+      method:
+        'Lista levantada do meu uso real no desktop (ActivityWatch, últimos 180 dias) e dos manifestos dos meus repositórios.',
+    },
     about: {
       title: 'Sobre Mim',
-      text: 'Atuo de ponta a ponta em sistemas em produção, conectando arquitetura, backend, frontend, DevOps e operação. No backend, construo serviços distribuídos em TypeScript/NestJS, Java e Python sobre PostgreSQL e RabbitMQ, cuidando do que costuma quebrar em produção: idempotência, outbox transacional, dead letters, reconciliação e contratos. Em DevOps, trabalho com containers, CI/CD, Linux e ambientes reproduzíveis; em observabilidade, com OpenTelemetry, Prometheus/Grafana e SLOs. Também construo interfaces em React, TypeScript e Tailwind e uso testes que pegam regressão de verdade: Testcontainers, Pact e k6. A arquitetura é o fio que conecta essas camadas: dados, mensageria, deploy e operação pensados em conjunto.',
+      text: 'Engenheiro de software sênior com 5+ anos de experiência e foco em backend TypeScript/Node.js/NestJS. Construo e opero sistemas em produção com PostgreSQL, RabbitMQ e Redis, cuidando do que costuma quebrar: idempotência, outbox transacional, dead letters, reconciliação e contratos. Trabalho com monorepo Turborepo/pnpm e com integração e modernização de legado — pontes HTTP, filas idempotentes e automação controlada onde não existe API. Também atuo com React e com operação em Docker/Ansible, com testes que pegam regressão de verdade: Testcontainers, Pact e k6.',
+      experienceTitle: 'Trajetória',
+      educationLabel: 'Formação',
+      languagesLabel: 'Idiomas',
+      recommendations: 'Ver recomendações no LinkedIn',
+      cvCta: 'Baixar CV completo',
+    },
+    now: {
+      title: 'Agora',
+      focusLabel: 'Foco',
+      focus: 'Sistemas distribuídos, monorepo e modernização de legado.',
+      buildingLabel: 'Construindo',
+      building: 'Laboratório de arquitetura Track Land e estudo de SaaS multi-tenant com agenda, billing e operação enxuta.',
+      writingLabel: 'Escrevendo',
+      writing: 'Artigos sobre sistemas distribuídos, validação de conteúdo e engenharia no blog.',
     },
     contact: {
       title: 'Vamos conversar',

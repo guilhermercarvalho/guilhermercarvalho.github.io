@@ -6,7 +6,9 @@ import { Reveal } from '../components/Reveal';
 
 export function Contact() {
   const { t, i18n } = useTranslation();
-  const whatsappHref = `https://wa.me/${person.whatsapp}?text=${encodeURIComponent(t('contact.whatsappMessage'))}`;
+  const whatsappHref = person.whatsapp
+    ? `https://wa.me/${person.whatsapp}?text=${encodeURIComponent(t('contact.whatsappMessage'))}`
+    : '';
   const cvHref = i18n.language.startsWith('pt')
     ? `/cv/?v=${cvVersion.version}`
     : `/cv/en.html?v=${cvVersion.version}`;
@@ -37,22 +39,24 @@ export function Contact() {
             </span>
           </a>
 
-          <a
-            href={whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group rounded-3xl border border-neutral-200/70 dark:border-neutral-700/70 bg-white dark:bg-neutral-900 p-6 text-left hover:border-blue-500/60 dark:hover:border-blue-400/60 hover:shadow-md transition-all"
-          >
-            <MessageCircle size={22} className="text-blue-600 dark:text-blue-400" />
-            <span className="mt-4 block text-sm text-neutral-500 dark:text-neutral-400">WhatsApp</span>
-            <span className="mt-1 flex items-center justify-between gap-3 font-medium text-neutral-900 dark:text-white">
-              {t('contact.whatsappCta')}
-              <ArrowUpRight
-                size={16}
-                className="shrink-0 text-blue-600 dark:text-blue-400 opacity-0 group-hover:opacity-100 transition-opacity"
-              />
-            </span>
-          </a>
+          {whatsappHref && (
+            <a
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group rounded-3xl border border-neutral-200/70 dark:border-neutral-700/70 bg-white dark:bg-neutral-900 p-6 text-left hover:border-blue-500/60 dark:hover:border-blue-400/60 hover:shadow-md transition-all"
+            >
+              <MessageCircle size={22} className="text-blue-600 dark:text-blue-400" />
+              <span className="mt-4 block text-sm text-neutral-500 dark:text-neutral-400">WhatsApp</span>
+              <span className="mt-1 flex items-center justify-between gap-3 font-medium text-neutral-900 dark:text-white">
+                {t('contact.whatsappCta')}
+                <ArrowUpRight
+                  size={16}
+                  className="shrink-0 text-blue-600 dark:text-blue-400 opacity-0 group-hover:opacity-100 transition-opacity"
+                />
+              </span>
+            </a>
+          )}
         </div>
 
         <a

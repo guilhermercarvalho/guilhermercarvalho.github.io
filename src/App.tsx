@@ -4,8 +4,10 @@ import { Header } from './pages/Header';
 import { Hero } from './pages/Hero';
 import { About } from './pages/About';
 import { Projects } from './pages/Projects';
+import { CaseStudies } from './pages/CaseStudies';
 import { Contributions } from './pages/Contributions';
 import { BlogPosts } from './pages/BlogPosts';
+import { Toolbox } from './pages/Toolbox';
 import { Contact } from './pages/Contact';
 import { Footer } from './pages/Footer';
 import { initGA, trackPageView } from './lib/analytics';
@@ -59,8 +61,10 @@ function App() {
         <main>
           <Hero />
           <Projects />
+          <CaseStudies />
           <Contributions />
           <BlogPosts />
+          <Toolbox />
           <About />
           <Contact />
         </main>
