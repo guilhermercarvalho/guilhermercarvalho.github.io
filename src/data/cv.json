@@ -18,7 +18,7 @@
   },
   "skills": {
     "pt-BR": [
-      { "label": "Backend", "value": "TypeScript, Node.js, NestJS, Express, Fastify, Prisma, Drizzle, TypeORM, Zod, Java (Spring Boot), Python (Flask/FastAPI), REST, RabbitMQ" },
+      { "label": "Backend", "value": "TypeScript, Node.js, NestJS, Express, Fastify, Prisma, Drizzle, TypeORM, Zod, Java (Spring Boot), Python (Flask/FastAPI), Go, REST, RabbitMQ" },
       { "label": "Arquitetura", "value": "Sistemas distribuídos, microsserviços, outbox, idempotência, DLQ, DDD, monorepo (Turborepo/pnpm), contratos Zod/OpenAPI" },
       { "label": "Dados", "value": "PostgreSQL, Redis, MySQL, SQL Server, Oracle, MongoDB" },
       { "label": "Observabilidade", "value": "OpenTelemetry, Prometheus, Grafana, Loki, SLOs e alertas" },
@@ -30,7 +30,7 @@
       { "label": "Produto & operação", "value": "SaaS multi-tenant, assinaturas/billing, MRR/break-even, runbooks" }
     ],
     "en": [
-      { "label": "Backend", "value": "TypeScript, Node.js, NestJS, Express, Fastify, Prisma, Drizzle, TypeORM, Zod, Java (Spring Boot), Python (Flask/FastAPI), REST, RabbitMQ" },
+      { "label": "Backend", "value": "TypeScript, Node.js, NestJS, Express, Fastify, Prisma, Drizzle, TypeORM, Zod, Java (Spring Boot), Python (Flask/FastAPI), Go, REST, RabbitMQ" },
       { "label": "Architecture", "value": "Distributed systems, microservices, outbox, idempotency, DLQ, DDD, monorepo (Turborepo/pnpm), Zod/OpenAPI contracts" },
       { "label": "Data", "value": "PostgreSQL, Redis, MySQL, SQL Server, Oracle, MongoDB" },
       { "label": "Observability", "value": "OpenTelemetry, Prometheus, Grafana, Loki, SLOs and alerting" },
@@ -155,13 +155,15 @@
           "Dois microsserviços com banco próprio, integrados exclusivamente por eventos: criar ordem de serviço, reservar estoque, alocar ou deixar pendente e cancelar.",
           "Outbox transacional nos dois lados, idempotência, DLQ, reconciliação e expiração de reservas; concorrência segura com FOR UPDATE SKIP LOCKED e advisory lock por ordem.",
           "RBAC por escopo de cliente, rotação de refresh token com detecção de reuso, auditoria persistente e API versionada com Idempotency-Key.",
-          "31 arquivos de teste, cobertura de linhas de ~95%, contratos Pact, Testcontainers, k6 e 4 pipelines no GitHub Actions (CI, E2E, performance noturna e CD)."
+          "31 arquivos de teste, cobertura de linhas de ~95%, contratos Pact, Testcontainers, k6 e 4 pipelines no GitHub Actions (CI, E2E, performance noturna e CD).",
+          "Manutenção contínua: changelog 0.2.2 com overrides de semver para ReDoS, 11 PRs do Dependabot integrados e 0 advisories no pnpm audit."
         ],
         "en": [
           "Two microservices, each with its own database, integrated only through events: create a service order, reserve stock, allocate or backorder, cancel.",
           "Transactional outbox on both sides, idempotency, DLQ, reconciliation and reservation expiry; safe concurrency with FOR UPDATE SKIP LOCKED and a per-order advisory lock.",
           "Client-scoped RBAC, refresh-token rotation with reuse detection, persistent audit trail and a versioned API with Idempotency-Key.",
-          "31 test files, ~95% line coverage, Pact contracts, Testcontainers, k6 and 4 GitHub Actions pipelines (CI, E2E, nightly performance and CD)."
+          "31 test files, ~95% line coverage, Pact contracts, Testcontainers, k6 and 4 GitHub Actions pipelines (CI, E2E, nightly performance and CD).",
+          "Ongoing maintenance: 0.2.2 changelog with semver overrides for ReDoS, 11 Dependabot PRs merged and 0 advisories in pnpm audit."
         ]
       }
     },
@@ -198,12 +200,14 @@
   ],
   "openSource": {
     "pt-BR": [
+      { "title": "Opt-in local Git hooks with lefthook", "repo": "LibreSign/libresign", "num": "#9960", "meta": "+77 / −1 · 2 arquivos · dez 2026" },
       { "title": "Setup check flow", "repo": "LibreSign/libresign", "num": "#7070", "meta": "+2.782 / −707 · 32 arquivos · jun 2026" },
       { "title": "Pull request template refactor", "repo": "LibreSign/libresign", "num": "#7072", "meta": "+85 / −27 · mar 2026" },
       { "title": "Task list ordering in the UI session", "repo": "LibreSign/libresign", "num": "#7086", "meta": "+4 / −4 · mar 2026" },
       { "title": "SSRF DNS validation off the event loop", "repo": "vesaias/JobNavigator", "num": "#59", "meta": "+95 / −9 · nov 2026" }
     ],
     "en": [
+      { "title": "Opt-in local Git hooks with lefthook", "repo": "LibreSign/libresign", "num": "#9960", "meta": "+77 / −1 · 2 files · Dec 2026" },
       { "title": "Setup check flow", "repo": "LibreSign/libresign", "num": "#7070", "meta": "+2,782 / −707 · 32 files · Jun 2026" },
       { "title": "Pull request template refactor", "repo": "LibreSign/libresign", "num": "#7072", "meta": "+85 / −27 · Mar 2026" },
       { "title": "Task list ordering in the UI session", "repo": "LibreSign/libresign", "num": "#7086", "meta": "+4 / −4 · Mar 2026" },

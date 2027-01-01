@@ -42,7 +42,7 @@ export default {
         simulator: {
           title: 'Produtor–Consumidor',
           description:
-            'Simulador interativo de concorrência: fila, bloqueio e backpressure visíveis em tempo real.',
+            'Monorepo com API Flask/Socket.IO, frontend React e demo standalone no navegador com modo manual, métricas e explicações didáticas.',
         },
       },
     },
@@ -89,9 +89,11 @@ export default {
       focusLabel: 'Foco',
       focus: 'Sistemas distribuídos, monorepo e modernização de legado.',
       buildingLabel: 'Construindo',
-      building: 'Laboratório de arquitetura Track Land e estudo de SaaS multi-tenant com agenda, billing e operação enxuta.',
+      building:
+        'Laboratório Track Land (manutenção de segurança 0.2.2), demo interativa de produtor-consumidor, PR aberto no shell Linux do Stremio (#208) e release do Rivulet Engine (v0.38.2-rivulet.1) no fork.',
       writingLabel: 'Escrevendo',
-      writing: 'Artigos sobre sistemas distribuídos, validação de conteúdo e engenharia no blog.',
+      writing:
+        'Seis posts recentes sobre RBAC, catálogo offline, ledgers de estoque e crédito, caixa, Prometheus e webhooks assinados.',
     },
     contact: {
       title: 'Vamos conversar',

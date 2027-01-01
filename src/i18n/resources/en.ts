@@ -42,7 +42,7 @@ export default {
         simulator: {
           title: 'Producer–Consumer',
           description:
-            'Interactive concurrency simulator: queueing, blocking and backpressure visible in real time.',
+            'Monorepo with a Flask/Socket.IO API, React frontend and a standalone browser demo with manual step mode, metrics and didactic explanations.',
         },
       },
     },
@@ -89,9 +89,11 @@ export default {
       focusLabel: 'Focus',
       focus: 'Distributed systems, monorepos and legacy modernization.',
       buildingLabel: 'Building',
-      building: 'The Track Land architecture lab and a multi-tenant SaaS study covering scheduling, billing and lean operations.',
+      building:
+        'The Track Land lab (0.2.2 security maintenance), the Producer–Consumer interactive demo, an open PR in the Stremio Linux shell (#208) and a Rivulet Engine fork release (v0.38.2-rivulet.1).',
       writingLabel: 'Writing',
-      writing: 'Articles on distributed systems, content validation and engineering on the blog.',
+      writing:
+        'Six recent posts on RBAC, offline catalog, stock and credit ledgers, cash register, Prometheus and signed webhooks.',
     },
     contact: {
       title: 'Get in touch',

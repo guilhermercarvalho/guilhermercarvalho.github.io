@@ -8,7 +8,7 @@
   {
     "repo": "producer-consumer-hid",
     "imageUrl": "/covers/simulator.svg",
-    "stack": ["React", "TypeScript", "Python"],
+    "stack": ["React", "TypeScript", "Python", "Flask"],
     "demo": "https://guilhermercarvalho.github.io/producer-consumer-hid/"
   }
 ]

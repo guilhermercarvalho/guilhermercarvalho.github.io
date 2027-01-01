@@ -1,11 +1,24 @@
 {
-  "generatedAt": "2026-12-13T03:36:19.742Z",
+  "generatedAt": "2027-01-01T04:56:12.112Z",
   "user": "guilhermercarvalho",
   "source": "github-search",
   "windowYears": 3,
-  "since": "2023-12-13T03:36:18.068Z",
-  "count": 4,
+  "since": "2024-01-01T04:55:57.725Z",
+  "count": 5,
   "items": [
+    {
+      "repo": "LibreSign/libresign",
+      "repoUrl": "https://github.com/LibreSign/libresign",
+      "title": "ci(hooks): add opt-in local Git hooks with lefthook",
+      "number": 9960,
+      "url": "https://github.com/LibreSign/libresign/pull/9960",
+      "mergedAt": "2026-12-29T18:31:08Z",
+      "additions": 77,
+      "deletions": 1,
+      "changedFiles": 2,
+      "language": "PHP",
+      "stars": 852
+    },
     {
       "repo": "vesaias/JobNavigator",
       "repoUrl": "https://github.com/vesaias/JobNavigator",
@@ -17,7 +30,7 @@
       "deletions": 9,
       "changedFiles": 5,
       "language": "Python",
-      "stars": 213
+      "stars": 231
     },
     {
       "repo": "LibreSign/libresign",
@@ -30,7 +43,7 @@
       "deletions": 707,
       "changedFiles": 32,
       "language": "PHP",
-      "stars": 850
+      "stars": 852
     },
     {
       "repo": "LibreSign/libresign",
@@ -43,7 +56,7 @@
       "deletions": 4,
       "changedFiles": 1,
       "language": "PHP",
-      "stars": 850
+      "stars": 852
     },
     {
       "repo": "LibreSign/libresign",
@@ -56,7 +69,7 @@
       "deletions": 27,
       "changedFiles": 1,
       "language": "PHP",
-      "stars": 850
+      "stars": 852
     }
   ]
 }

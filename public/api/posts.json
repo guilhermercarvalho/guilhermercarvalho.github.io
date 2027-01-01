@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-15T03:17:59.784Z",
+  "generatedAt": "2027-01-01T04:55:49.906Z",
   "source": "blog-rss",
   "count": 6,
   "items": [
     {
       "lang": "pt",
-      "title": "exports, types e tsconfig: pacotes reutilizáveis no monorepo",
-      "summary": "Como o campo exports do package.json conversa com Node.js e TypeScript, a diferença entre pacote just-in-time, compilado e publicável e um tsconfig base que funciona bem com Turborepo e futuros pacotes npm privados.",
-      "url": "https://guilhermercarvalho.github.io/blog/posts/exports-field-do-package-json/",
-      "date": "2026-12-15"
+      "title": "Caixa do dia: abertura, movimentos automáticos e fechamento sem surpresa",
+      "summary": "Como modelar caixa por unidade ou por operador, registrar movimentos automáticos e manuais na mesma transação da venda e calcular a diferença de fechamento com trilha de auditoria.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/caixa-do-dia-e-fechamento/",
+      "date": "2026-12-19"
     },
     {
       "lang": "pt",
-      "title": "pnpm workspace e o protocolo workspace:*",
-      "summary": "Como o protocolo workspace:* do pnpm conecta apps e pacotes internos no monorepo, o que muda no lockfile e no publish e por que ele prepara pacotes para um registry npm privado no futuro.",
-      "url": "https://guilhermercarvalho.github.io/blog/posts/workspace-protocol/",
-      "date": "2026-12-15"
+      "title": "Catálogo offline no atendimento: snapshot local, busca sem acento e reconciliação",
+      "summary": "Como permitir buscar e adicionar itens sem conexão usando um snapshot compacto do catálogo, IndexedDB versionado, delta com tombstones e reconciliação canônica no sync.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/catalogo-offline-no-atendimento/",
+      "date": "2026-12-19"
     },
     {
       "lang": "pt",
-      "title": "Scrum solo: rotina semanal e sprints de 5 dias",
-      "summary": "Como adaptar os eventos e artefatos do Scrum para trabalhar sozinho: planejamento na segunda, daily curta, revisão e retrospectiva na sexta, com limite de trabalho em andamento e definição de pronto por incremento.",
-      "url": "https://guilhermercarvalho.github.io/blog/posts/scrum-solo-rotina-semanal/",
-      "date": "2026-12-15"
+      "title": "Estoque e crédito do cliente: dois ledgers, uma transação",
+      "summary": "Como registrar estoque e crédito como extratos imutáveis, serializar concorrência com locks e tratar venda, backorder e cancelamento com estorno sem saldo solto.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/estoque-e-credito-com-ledger/",
+      "date": "2026-12-19"
     },
     {
       "lang": "pt",
-      "title": "Turborepo: estruturando o monorepo para pacotes reutilizáveis",
-      "summary": "Anatomia de um workspace com pnpm e Turborepo: apps, packages, lockfile, fronteiras de código, estratégias de compilação e o caminho para publicar pacotes privados no futuro.",
-      "url": "https://guilhermercarvalho.github.io/blog/posts/turborepo/",
-      "date": "2026-12-15"
+      "title": "Prometheus e prom-client no ambiente local: métricas, dashboards e alertas testáveis",
+      "summary": "Como instrumentar uma API NestJS com prom-client, montar Prometheus e Grafana em Docker sem PII e validar regras de alerta com promtool, smoke e cenários live controlados.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/prometheus-e-prom-client/",
+      "date": "2026-12-19"
     },
     {
       "lang": "en",

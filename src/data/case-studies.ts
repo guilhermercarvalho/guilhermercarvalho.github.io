@@ -125,12 +125,14 @@ export const caseStudies: CaseStudy[] = [
         'Reservas com três estados (reservada, pendente, expirada) e concorrência segura sob carga; outbox, idempotência, DLQ, reconciliação e expiração funcionando de ponta a ponta.',
         'RBAC com escopo por cliente, rotação de refresh token com detecção de reuso, auditoria persistente e API versionada com Idempotency-Key.',
         'OpenTelemetry com traces, Prometheus/Grafana, SLOs, Alertmanager, Loki e correlação por request id; OpenAPI/Swagger em cada serviço.',
+        'Manutenção contínua: changelog 0.2.2 com overrides de semver para corrigir ReDoS, 11 PRs do Dependabot integrados e 0 advisories no pnpm audit.',
       ],
       en: [
         '31 unit test files and Pact contracts across both services, ~95% line coverage and 4 GitHub Actions pipelines: CI, E2E, nightly performance and CD to GHCR.',
         'Three-state reservations (reserved, pending, expired) and safe concurrency under load; outbox, idempotency, DLQ, reconciliation and expiry working end to end.',
         'Client-scoped RBAC, refresh-token rotation with reuse detection, persistent audit trail and a versioned API with Idempotency-Key.',
         'OpenTelemetry traces, Prometheus/Grafana, SLOs, Alertmanager, Loki and request-id correlation; OpenAPI/Swagger on each service.',
+        'Ongoing maintenance: 0.2.2 changelog with semver overrides to fix a ReDoS, 11 Dependabot PRs merged and 0 advisories in pnpm audit.',
       ],
     },
     limits: {
@@ -417,5 +419,112 @@ export const caseStudies: CaseStudy[] = [
         'Eu teria começado por um mapa de regras e ADRs curtos para registrar o que foi descoberto sobre o legado, além de um teste de contrato mais forte entre a ponte e o novo domínio. A maior lição foi que modernização de legado é tanto engenharia de contrato e operação quanto código novo.',
       en: 'I would have started with a rules map and short ADRs to capture what was discovered about legacy, plus a stronger contract test between the bridge and the new domain. The biggest lesson was that legacy modernization is as much contract and operations engineering as new code.',
     },
+  },
+  {
+    id: 'stremio-rivulet',
+    tag: {
+      'pt-BR': 'Open source e sistemas Linux',
+      en: 'Open source and Linux systems',
+    },
+    title: {
+      'pt-BR': 'Stremio Linux shell e Rivulet Engine: corrigindo o que eu uso',
+      en: 'Stremio Linux shell and Rivulet Engine: fixing what I use',
+    },
+    summary: {
+      'pt-BR':
+        'Dois bugs que atrapalhavam meu próprio fluxo no Linux: a tela apagando durante a reprodução no Stremio em X11 e a UI web do Rivulet Engine em branco atrás do /proxy. Correções pequenas, cirúrgicas e testadas, com PR upstream em revisão e release no fork.',
+      en: 'Two bugs that got in my own way on Linux: the screen blanking during playback in Stremio on X11, and the Rivulet Engine web UI going blank behind /proxy. Small, surgical, tested fixes, with an upstream PR under review and a release in my fork.',
+    },
+    stack: ['Rust', 'X11', 'libXss', 'Flatpak', 'Go', 'CSP', 'HLS'],
+    context: {
+      'pt-BR':
+        'Uso Stremio e Rivulet Engine no dia a dia no Linux. No Stremio, o pedido de inibição de idle via desktop portal nem sempre é implementado no X11 (por exemplo no i3), então a tela apagava ou bloqueava durante o vídeo. No Rivulet Engine, o proxy legado servia a UI web do Stremio na mesma origem, mas o CSP de sandbox bloqueava a execução de scripts e deixava a janela em branco.',
+      en: 'I use Stremio and Rivulet Engine day to day on Linux. In Stremio, the desktop portal Inhibit request is not always implemented on X11 (for example on i3), so the screen could blank or lock during video playback. In Rivulet Engine, the legacy proxy served the Stremio web UI as a same-origin document, but the sandbox CSP blocked script execution and left the window blank.',
+    },
+    constraints: {
+      'pt-BR': [
+        'Manter a inibição via portal para Wayland e desktops que a implementam, sem quebrar o comportamento existente.',
+        'Não adicionar novas permissões ao Flatpak e usar apenas bibliotecas já presentes no runtime.',
+        'No Rivulet, preservar o isolamento dos demais destinos do proxy em vez de afrouxar a política de CSP inteira.',
+      ],
+      en: [
+        'Keep portal-based inhibition for Wayland and desktops that implement it, without breaking existing behavior.',
+        'Add no new Flatpak permissions and rely only on libraries already present in the runtime.',
+        'In Rivulet, preserve the isolation of other proxy targets instead of loosening the whole CSP policy.',
+      ],
+    },
+    decisions: [
+      {
+        title: {
+          'pt-BR': 'Fallback X11 com XScreenSaverSuspend',
+          en: 'X11 fallback with XScreenSaverSuspend',
+        },
+        detail: {
+          'pt-BR':
+            'A extensão MIT-SCREEN-SAVER suspende protetor de tela e DPMS enquanto a conexão X11 está ativa. Carrego libX11 e libXss dinamicamente com libloading, seguro o Display* durante o playback e libero em enable_idling()/drop; o servidor X também libera se o processo sair. O portal continua sendo chamado, então Wayland e desktops compatíveis não mudam. O custo é mais um caminho específico de X11 para manter e testar.',
+          en: 'The MIT-SCREEN-SAVER extension suspends the screen saver and the DPMS timer while the X11 connection is alive. I load libX11 and libXss dynamically with libloading, hold the Display* during playback and release it on enable_idling()/drop; the X server also releases it if the process exits. The portal request is still performed, so Wayland and compatible desktops are unchanged. The cost is another X11-specific path to maintain and test.',
+        },
+      },
+      {
+        title: {
+          'pt-BR': 'CSP cirúrgica no /proxy',
+          en: 'Surgical CSP at /proxy',
+        },
+        detail: {
+          'pt-BR':
+            'A correção mantém nosniff para a origem WEB_UI_LOCATION e remove só o CSP de sandbox dessa origem configurada, que precisa rodar como documento same-origin da UI. Os outros destinos do proxy continuam isolados. O trade-off é uma exceção explícita na política, documentada em docs/PROXY.md e docs/SECURITY.md e coberta por teste dos headers de segurança.',
+          en: 'The fix keeps nosniff for the configured WEB_UI_LOCATION origin and omits only the sandbox CSP for that origin, which must run as a same-origin UI document. Other proxy targets stay sandboxed. The trade-off is an explicit exception in the policy, documented in docs/PROXY.md and docs/SECURITY.md and covered by security-header tests.',
+        },
+      },
+      {
+        title: {
+          'pt-BR': 'Correções pequenas e isoladas, cada uma no seu branch',
+          en: 'Small, isolated fixes, each on its own branch',
+        },
+        detail: {
+          'pt-BR':
+            'No Stremio, o PR #208 concentra a inibição de idle; o branch fix/x11-idle-and-render traz duas correções separadas: display X11 nativo para o libmpv (caminho de decodificação por hardware) e página de retry no webview quando o carregamento falha. No Rivulet, a correção de proxy virou release no fork. O custo é acompanhar o upstream em branches e forks; o ganho é escopo pequeno para revisar e menor risco de regressão.',
+          en: 'In Stremio, PR #208 holds the idle-inhibition change; branch fix/x11-idle-and-render adds two separate fixes: a native X11 display for libmpv (hardware-decoding path) and a retry page in the webview when loading fails. In Rivulet, the proxy fix shipped as a fork release. The cost is tracking upstream across branches and forks; the gain is a small reviewable scope and lower regression risk.',
+        },
+      },
+    ],
+    results: {
+      'pt-BR': [
+        'Stremio/stremio-linux-shell#208 aberto com 1 commit, 3 arquivos (+129/−3): cargo fmt/clippy, build Flatpak em release e teste em Linux Mint, i3 e X11; o portal continua ativo e o fallback é liberado ao pausar/parar ou encerrar.',
+        'Branch pública fix/x11-idle-and-render com display X11 nativo para o libmpv (+14/−5 em Cargo/libmpv) e página de retry no webview (+58).',
+        'Fork do Rivulet Engine: commit 8b93a6b (+112/−3 em 4 arquivos, incluindo testes de headers de segurança) e release v0.38.2-rivulet.1 em 27/12/2026.',
+      ],
+      en: [
+        'Stremio/stremio-linux-shell#208 open with 1 commit, 3 files (+129/−3): cargo fmt/clippy, Flatpak release build and testing on Linux Mint, i3 and X11; the portal remains active and the fallback is released on pause/stop or exit.',
+        'Public branch fix/x11-idle-and-render with a native X11 display for libmpv (+14/−5 in Cargo/libmpv) and a webview retry page (+58).',
+        'Rivulet Engine fork: commit 8b93a6b (+112/−3 across 4 files, including security-header tests) and release v0.38.2-rivulet.1 on 2026-12-27.',
+      ],
+    },
+    limits: {
+      'pt-BR':
+        'O PR #208 ainda está em revisão e o patch do Rivulet não foi enviado upstream: o release é apenas do fork. O fallback de tela acesa cobre X11; no Wayland a inibição continua dependendo do portal. As mudanças de render/webview foram validadas manualmente e ainda não têm suíte automatizada.',
+      en: 'PR #208 is still under review and the Rivulet patch was not sent upstream: the release is fork-only. The wake-lock fallback covers X11; on Wayland inhibition still depends on the portal. The render/webview changes were manually validated and do not have an automated suite yet.',
+    },
+    reflection: {
+      'pt-BR':
+        'Pequenos bugs de sistema operacional foram um bom exercício de leitura de código alheio, validação manual e escopo: a maior parte do tempo foi entender o ciclo de vida da conexão X11 e o comportamento do proxy, não escrever o patch. Se repetisse, levaria um teste automatizado para o caminho de inibição desde o início, mesmo que fosse um teste de integração simples.',
+      en: 'Small operating-system bugs were a good exercise in reading someone else’s code, manual validation and scoping: most of the time went into understanding the X11 connection lifecycle and proxy behavior, not writing the patch. If I did it again, I would add an automated test for the inhibition path from the start, even a simple integration test.',
+    },
+    links: [
+      {
+        label: {
+          'pt-BR': 'PR no Stremio #208',
+          en: 'Stremio PR #208',
+        },
+        href: 'https://github.com/Stremio/stremio-linux-shell/pull/208',
+      },
+      {
+        label: {
+          'pt-BR': 'Release do Rivulet no fork',
+          en: 'Rivulet fork release',
+        },
+        href: 'https://github.com/guilhermercarvalho/rivulet-engine/releases/tag/v0.38.2-rivulet.1',
+      },
+    ],
   },
 ];

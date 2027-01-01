@@ -138,7 +138,7 @@
     <section>
       <h2>Skills</h2>
       <dl>
-        <dt>Backend</dt><dd>TypeScript, Node.js, NestJS, Express, Fastify, Prisma, Drizzle, TypeORM, Zod, Java (Spring Boot), Python (Flask/FastAPI), REST, RabbitMQ</dd>
+        <dt>Backend</dt><dd>TypeScript, Node.js, NestJS, Express, Fastify, Prisma, Drizzle, TypeORM, Zod, Java (Spring Boot), Python (Flask/FastAPI), Go, REST, RabbitMQ</dd>
         <dt>Architecture</dt><dd>Distributed systems, microservices, outbox, idempotency, DLQ, DDD, monorepo (Turborepo/pnpm), Zod/OpenAPI contracts</dd>
         <dt>Data</dt><dd>PostgreSQL, Redis, MySQL, SQL Server, Oracle, MongoDB</dd>
         <dt>Observability</dt><dd>OpenTelemetry, Prometheus, Grafana, Loki, SLOs and alerting</dd>
@@ -161,6 +161,7 @@
           <li>Transactional outbox on both sides, idempotency, DLQ, reconciliation and reservation expiry; safe concurrency with FOR UPDATE SKIP LOCKED and a per-order advisory lock.</li>
           <li>Client-scoped RBAC, refresh-token rotation with reuse detection, persistent audit trail and a versioned API with Idempotency-Key.</li>
           <li>31 test files, ~95% line coverage, Pact contracts, Testcontainers, k6 and 4 GitHub Actions pipelines (CI, E2E, nightly performance and CD).</li>
+          <li>Ongoing maintenance: 0.2.2 changelog with semver overrides for ReDoS, 11 Dependabot PRs merged and 0 advisories in pnpm audit.</li>
         </ul>
         <p class="project-link"><a href="https://github.com/guilhermercarvalho/technical-test_track-land">github.com/guilhermercarvalho/technical-test_track-land</a></p>
       </article>
@@ -185,6 +186,8 @@
     <section>
       <h2>Open source (merged into third-party repositories)</h2>
       <ul class="oss">
+        <li><strong>Opt-in local Git hooks with lefthook</strong> — LibreSign/libresign #9960
+        <span class="meta">+77 / −1 · 2 files · Dec 2026</span></li>
         <li><strong>Setup check flow</strong> — LibreSign/libresign #7070
         <span class="meta">+2,782 / −707 · 32 files · Jun 2026</span></li>
         <li><strong>Pull request template refactor</strong> — LibreSign/libresign #7072
@@ -227,7 +230,7 @@
   </main>
 
   <div class="actions">
-    <a class="pdf-btn" href="guilherme-carvalho-cv-en.pdf?v=ba2a37ae" download>Download PDF</a>
+    <a class="pdf-btn" href="guilherme-carvalho-cv-en.pdf?v=8481289c" download>Download PDF</a>
     <button class="print-btn" type="button" onclick="window.print()">Save PDF</button>
   </div>
 </body>
