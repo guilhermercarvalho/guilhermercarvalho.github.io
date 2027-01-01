@@ -93,7 +93,7 @@ export default {
         'The Track Land lab (0.2.2 security maintenance), the Producer–Consumer interactive demo, an open PR in the Stremio Linux shell (#208) and a Rivulet Engine fork release (v0.38.2-rivulet.1).',
       writingLabel: 'Writing',
       writing:
-        'Six recent posts on RBAC, offline catalog, stock and credit ledgers, cash register, Prometheus and signed webhooks.',
+        'Recent posts on opt-in Git hooks with Lefthook, Nextcloud/LibreSign setup checks, SSRF and the event loop in JobNavigator, X11 screen inhibition and an overview of open-source PRs.',
     },
     contact: {
       title: 'Get in touch',

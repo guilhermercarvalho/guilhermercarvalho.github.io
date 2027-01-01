@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2027-01-01T04:55:49.906Z",
+  "generatedAt": "2027-01-01T06:15:51.265Z",
   "source": "blog-rss",
   "count": 6,
   "items": [
     {
       "lang": "pt",
-      "title": "Caixa do dia: abertura, movimentos automáticos e fechamento sem surpresa",
-      "summary": "Como modelar caixa por unidade ou por operador, registrar movimentos automáticos e manuais na mesma transação da venda e calcular a diferença de fechamento com trilha de auditoria.",
-      "url": "https://guilhermercarvalho.github.io/blog/posts/caixa-do-dia-e-fechamento/",
-      "date": "2026-12-19"
+      "title": "Hooks de Git opt-in com Lefthook: DCO, Conventional Commits e paridade com o CI",
+      "summary": "Como um hook local pode evitar rodadas de CI sem virar bloqueio em containers: Lefthook opt-in, DCO, Conventional Commits, escopo alinhado ao Stylelint do CI e limitações reais da API de hooks do Git.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/hooks-git-opt-in-com-lefthook/",
+      "date": "2027-01-01"
     },
     {
       "lang": "pt",
-      "title": "Catálogo offline no atendimento: snapshot local, busca sem acento e reconciliação",
-      "summary": "Como permitir buscar e adicionar itens sem conexão usando um snapshot compacto do catálogo, IndexedDB versionado, delta com tombstones e reconciliação canônica no sync.",
-      "url": "https://guilhermercarvalho.github.io/blog/posts/catalogo-offline-no-atendimento/",
-      "date": "2026-12-19"
+      "title": "JobNavigator: SSRF fora do event loop, Podman rootless com HTTPS e auditoria determinística de perfil",
+      "summary": "Um fix de disponibilidade que tirou DNS síncrono do event loop do uvicorn, um RFC aberto para Podman rootless e HTTPS-first, e uma ferramenta determinística para auditar currículos gerados contra o perfil-fonte.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/jobnavigator-ssrf-event-loop-podman-https-auditoria/",
+      "date": "2027-01-01"
     },
     {
       "lang": "pt",
-      "title": "Estoque e crédito do cliente: dois ledgers, uma transação",
-      "summary": "Como registrar estoque e crédito como extratos imutáveis, serializar concorrência com locks e tratar venda, backorder e cancelamento com estorno sem saldo solto.",
-      "url": "https://guilhermercarvalho.github.io/blog/posts/estoque-e-credito-com-ledger/",
-      "date": "2026-12-19"
+      "title": "Panorama de PRs open source: o que foi mergeado, o que ficou aberto e o que foi fechado",
+      "summary": "Análise técnica de 15 pull requests enviados a projetos open source e ao portfólio próprio: LibreSign, JobNavigator, Stremio Linux shell, contribuições antigas e casos de PRs fechados sem merge.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/panorama-prs-open-source-2026/",
+      "date": "2027-01-01"
     },
     {
       "lang": "pt",
-      "title": "Prometheus e prom-client no ambiente local: métricas, dashboards e alertas testáveis",
-      "summary": "Como instrumentar uma API NestJS com prom-client, montar Prometheus e Grafana em Docker sem PII e validar regras de alerta com promtool, smoke e cenários live controlados.",
-      "url": "https://guilhermercarvalho.github.io/blog/posts/prometheus-e-prom-client/",
-      "date": "2026-12-19"
+      "title": "Setup checks nativos no Nextcloud: refatorando as verificações do LibreSign",
+      "summary": "De um serviço próprio de checagens a classes ISetupCheck: integração com a visão de administração e occ setupchecks:check, testes com funções de namespace, compatibilidade e os cuidados de revisão.",
+      "url": "https://guilhermercarvalho.github.io/blog/posts/setup-check-nativo-nextcloud-libresign/",
+      "date": "2027-01-01"
     },
     {
       "lang": "en",

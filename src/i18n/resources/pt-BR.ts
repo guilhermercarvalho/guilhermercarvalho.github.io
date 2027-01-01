@@ -93,7 +93,7 @@ export default {
         'Laboratório Track Land (manutenção de segurança 0.2.2), demo interativa de produtor-consumidor, PR aberto no shell Linux do Stremio (#208) e release do Rivulet Engine (v0.38.2-rivulet.1) no fork.',
       writingLabel: 'Escrevendo',
       writing:
-        'Seis posts recentes sobre RBAC, catálogo offline, ledgers de estoque e crédito, caixa, Prometheus e webhooks assinados.',
+        'Posts recentes sobre hooks de Git opt-in com Lefthook, setup checks no Nextcloud/LibreSign, SSRF e event loop no JobNavigator, inibição de tela no X11 e um panorama de PRs open source.',
     },
     contact: {
       title: 'Vamos conversar',
